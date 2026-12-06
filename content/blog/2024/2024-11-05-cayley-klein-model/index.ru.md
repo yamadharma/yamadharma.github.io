@@ -2,7 +2,7 @@
 title: "Модель Кэли–Кляйна"
 author: ["Dmitry S. Kulyabov"]
 date: 2024-11-05T18:40:00+03:00
-lastmod: 2024-11-07T17:04:00+03:00
+lastmod: 2026-11-11T18:56:00+03:00
 tags: ["research", "relativity"]
 categories: ["science"]
 draft: false
@@ -16,16 +16,20 @@ slug: "cayley-klein-model"
 {{< toc >}}
 
 
-## <span class="section-num">1</span> Общая информация {#общая-информация}
+## <span class="section-num">1</span> Персоналии {#персоналии}
 
--   [Кляйн, Феликс Христиан]({{< relref "2024-11-04-klein-felix-christian" >}})
+-   Артур Кэли (Arthur Cayley, 1859)
+    -   Английский математик первым построил эту модель как один из примеров в рамках проективной геометрии.
+    -   Однако, по-видимому, он не увидел её связи с неевклидовой геометрией Лобачевского.
+-   Феликс Клейн (Felix Klein, 1871)
+    -   [Кляйн, Феликс Христиан]({{< relref "../notes/public/2024/20241104194300-кляин_феликс_христиан.md" >}})
 
 
 ## <span class="section-num">2</span> Модельная структура теории {#модельная-структура-теории}
 
 <a id="figure--fig:model-generic"></a>
 
-{{< figure src="/ox-hugo/20241105184000--model-generic.svg" caption="<span class=\"figure-number\">&#1056;&#1080;&#1089;. 1.: </span>Модельная структура теории" >}}
+{{< figure src="20241105184000--model-generic.svg" caption="<span class=\"figure-number\">&#1056;&#1080;&#1089;. 1.: </span>Модельная структура теории" >}}
 
 -   Пуанкаре: Везде один и тот же математический аппарат (Евклидова геометрия)
 -   Пенроуз: В каждой части --- свой формализм
@@ -49,7 +53,7 @@ slug: "cayley-klein-model"
 
 <a id="figure--fig:length:elliptic"></a>
 
-{{< figure src="/ox-hugo/20241105184000--length-elliptic.svg" caption="<span class=\"figure-number\">&#1056;&#1080;&#1089;. 2.: </span>Эллиптическое мероопределение длин" >}}
+{{< figure src="20241105184000--length-elliptic.svg" caption="<span class=\"figure-number\">&#1056;&#1080;&#1089;. 2.: </span>Эллиптическое мероопределение длин" >}}
 
 -   Эллиптическое мероопределение длин задаётся на прямой \\(o\\) следующим образом.
 -   Зададим вне \\(o\\) некоторую точку \\(Q\\) и положим, что расстояние между точками \\(A\\) и \\(B\\) прямой \\(o\\) равно углу \\(\angle AQB\\):
@@ -70,7 +74,7 @@ slug: "cayley-klein-model"
 <a id="table--tab:ck-model"></a>
 <div class="table-caption">
   <span class="table-number"><a href="#table--tab:ck-model">&#1058;&#1072;&#1073;&#1083;&#1080;&#1094;&#1072; 1</a>:</span>
-  Геометрии Кэли&#x2013;Кляйна на плоскости
+  Геометрии Кэли&ndash;Кляйна на плоскости
 </div>
 
 |           | Угол (-)                               | Угол (0)                      | Угол (+)                                        |
@@ -450,7 +454,7 @@ x + \iip y \leftrightarrow
 
 ### <span class="section-num">6.3</span> Умножение на число {#умножение-на-число}
 
--   Рассмотрим умножение вектора скорости на число \\(k \in \mathbb{R}\\) в предложенном представлении (сравните с [<a href="#citeproc_bib_item_12">12</a>; <a href="#citeproc_bib_item_13">13</a>]):
+-   Рассмотрим умножение вектора скорости на число \\(k \in \mathbb{R}\\) в предложенном представлении (сравните с [NO_ITEM_DATA:ungar_2007_velocity-addition-law-hyperbolic-geometry; NO_ITEM_DATA:ungar_2009_special-relativity-hyperbolic-geometric-viewpoint]):
 
 \begin{equation}
 \begin{gathered}
@@ -625,6 +629,6 @@ x + \iip y \leftrightarrow
   <div class="csl-entry"><a id="citeproc_bib_item_9"></a>9.	Varićak, V. Anwendung der Lobatschefskijschen Geometrie in der Relativtheorie / V. Varićak // Physikalische Zeitschrift. – 1910. – Т. 11. – Сс. 93–96.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_10"></a>10.	Baker, G.A. Jr. Einstein Numbers / G.A. Baker Jr // The American Mathematical Monthly. – 1954. – Т. 61. – № 1. – Сс. 39–41. DOI: <a href="https://doi.org/10.2307/2306894">10.2307/2306894</a>.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_11"></a>11.	Gregor, T. Generalizations of Einstein Numbers by Adding New Dimensions to Domains Preserving Commutativity and Associativity / T. Gregor, J. Haluška // Journal of Advanced Mathematics and Applications. – 2015. – Т. 4. – № 1. – Сс. 3–10. DOI: <a href="https://doi.org/10.1166/jama.2015.1067">10.1166/jama.2015.1067</a>.</div>
-  <div class="csl-entry"><a id="citeproc_bib_item_12"></a>12.	Ungar, A.A. Einstein’s velocity addition law and its hyperbolic geometry / A.A. Ungar // Computers and Mathematics with Applications. – 2007. – Т. 53. – № 8. – Сс. 1228–1250. DOI: <a href="https://doi.org/10.1016/j.camwa.2006.05.028">10.1016/j.camwa.2006.05.028</a>.</div>
-  <div class="csl-entry"><a id="citeproc_bib_item_13"></a>13.	Ungar, A.A. <a href="https://arxiv.org/abs/1302.6961">Einstein’s Special Relativity: the Hyperbolic Geometric Viewpoint</a> / A.A. Ungar // Conference on Mathematics, Physics and Philosophy on the Interpretations of Relativity. – Budapest, 2009. – Einstein’s Special Relativity. – Сс. 1–35.</div>
+  <div class="csl-entry">NO_ITEM_DATA:ungar_2007_velocity-addition-law-hyperbolic-geometry</div>
+  <div class="csl-entry">NO_ITEM_DATA:ungar_2009_special-relativity-hyperbolic-geometric-viewpoint</div>
 </div>

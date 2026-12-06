@@ -2,7 +2,7 @@
 title: "DHCP. Установка сервера DHCP Kea"
 author: ["Dmitry S. Kulyabov"]
 date: 2024-05-07T11:39:00+03:00
-lastmod: 2026-09-13T20:52:00+03:00
+lastmod: 2026-12-03T11:49:00+03:00
 tags: ["network", "linux", "sysadmin"]
 categories: ["computer-science"]
 draft: false
@@ -177,7 +177,7 @@ slug: "dhcp-server-installation"
 
 ## <span class="section-num">3</span> Установка {#установка}
 
--   Устанавливаем сервер Linux (см. [Rocky Linux. Установка сервера]({{< relref "2022-08-12-rockylinux-server-installation" >}})).
+-   Устанавливаем сервер Linux (см. [Rocky Linux. Установка сервера]({{< relref "../notes/public/2022/20220812135700-rocky_linux_9_установка_сервера.md" >}})).
 
 
 ### <span class="section-num">3.1</span> Установка из репозитория дистрибутива {#установка-из-репозитория-дистрибутива}
@@ -557,44 +557,127 @@ slug: "dhcp-server-installation"
 
 ### <span class="section-num">6.4</span> Конфигурация базы данных для Kea {#конфигурация-базы-данных-для-kea}
 
--   Добавим конфигурацию базы данных:
-    ```json
-    "Dhcp4": {
-        "lease-database": {
-            "type": "postgresql",
-            "name": "database_name",
-            "host" : "localhost",
-            "user": "user_name",
-            "password": "password"
-        },
 
-        "hosts-database": {
-            "type": "postgresql",
-            "name": "database_name",
-            "host" : "localhost",
-            "user": "user_name",
-            "password": "password"
-        },
-    }
-    ```
--   В kea-3 нужно подключить хук для PostgreSQL:
-    ```json
-    {
-      "Dhcp4": {
-        "hooks-libraries": [
-          {
-            "library": "/usr/lib64/kea/hooks/libdhcp_pgsql.so"
+#### <span class="section-num">6.4.1</span> Postgres {#postgres}
+
+<!--list-separator-->
+
+1.  Через TCP
+
+    -   Хорошо, если база находится на другом хосте.
+    -   Добавим конфигурацию базы данных:
+        ```json
+        "Dhcp4": {
+            "lease-database": {
+                "type": "postgresql",
+                "name": "database_name",
+                "host" : "localhost",
+                "user": "user_name",
+                "password": "password"
+            },
+
+            "hosts-database": {
+                "type": "postgresql",
+                "name": "database_name",
+                "host" : "localhost",
+                "user": "user_name",
+                "password": "password"
+            },
+        }
+        ```
+    -   В kea-3 нужно подключить хук для PostgreSQL:
+        ```json
+        {
+          "Dhcp4": {
+            "hooks-libraries": [
+              {
+                "library": "/usr/lib64/kea/hooks/libdhcp_pgsql.so"
+              }
+            ],
+            // ... остальные настройки
           }
-        ],
-        // ... остальные настройки
-      }
+        }
+        ```
+
+<!--list-separator-->
+
+2.  Через unix-сокет
+
+    -   В конфиге Kea поле `host` должно указывать на каталог unix-сокета Postgres.
+    -   Обычно это `/var/run/postgresql` (Debian/Ubuntu, RHEL-пакеты) или `/tmp` (сборка из исходников).
+    -   Проверить точно:
+        ```shell
+        sudo -u postgres psql -c "SHOW unix_socket_directories;"
+        ls -Al /var/run/postgresql/
+        ```
+
+    <!--list-separator-->
+
+    1.  Конфигурация
+
+        ```json
+        "Dhcp4": {
+            "lease-database": {
+                "type": "postgresql",
+                "name": "database_name",
+                "host" : "/var/run/postgresql",
+                "user": "user_name",
+                "password": "password"
+            },
+
+            "hosts-database": {
+                "type": "postgresql",
+                "name": "database_name",
+                "host" : "/var/run/postgresql",
+                "user": "user_name",
+                "password": "password"
+            },
+        }
+        ```
+
+    <!--list-separator-->
+
+    2.  Проверить `pg_hba.conf`
+
+        -   Сокетные соединения задаются строками с типом `local` (не `host`):
+            ```conf-unix
+            local   kea   kea   scram-sha-256
+            ```
+
+        -   Если там стоит `peer`, работать не будет.
+        -   `peer` требует, чтобы системный пользователь процесса совпадал с именем базы
+        -   То есть Kea придётся запускать от пользователя `kea`.
+
+        -   Проверить соединение (для простоты базу и пользователя назвал kea):
+            ```shell
+            psql -h /var/run/postgresql -U kea -d kea -c "select 1"
+            ```
+
+
+#### <span class="section-num">6.4.2</span> Memfiles для leases {#memfiles-для-leases}
+
+-   Лизы в memfile, резервация в postgres.
+-   memfile хранит лизы в памяти и периодически сбрасывает на диск.
+-   Это самый быстрый режим kea.
+-   При переезде на другой сервер нужно переносить файлы `kea-leases4.csv`.
+
+<!--list-separator-->
+
+1.  Конфигурация
+
+    ```json
+    "lease-database": {
+        "type": "memfile",
+        "persist": true,
+        "name": "/var/lib/kea/kea-leases4.csv",
+        "lfc-interval": 3600
     }
     ```
 
 
 ## <span class="section-num">7</span> Виртуальные интерфейсы {#виртуальные-интерфейсы}
 
--   Для подключения к сети использовал интерфейсы VLAN (см. [Linux. Настройка vlan]({{< relref "2024-05-13-linux-vlan-configuration" >}}))
+-   Для подключения к сети использовал интерфейсы VLAN (см. [Linux. Настройка vlan]({{< relref "../notes/public/2024/20240513103400-linux_настроика_vlan.md" >}}))
 
 
 ### <span class="section-num">7.1</span> Миграция интерфейсов {#миграция-интерфейсов}
@@ -675,19 +758,26 @@ slug: "dhcp-server-installation"
 ## <span class="section-num">8</span> Управляющий агент kea-ctrl-agent {#управляющий-агент-kea-ctrl-agent}
 
 
-### <span class="section-num">8.1</span> По умолчанию {#по-умолчанию}
+### <span class="section-num">8.1</span> Общая информация {#общая-информация}
+
+-   Начиная с версии 3.0 Control Agent считается устаревшим.
+-   Все демоны Kea начиная с 3.0 умеют принимать HTTP-команды напрямую.
+-   В версии 3.2 агента удалили из поставки.
+
+
+### <span class="section-num">8.2</span> По умолчанию {#по-умолчанию}
 
 -   По умолчанию агент устанавливает unix-сокеты и доступ по сети для локального хоста.
 -   Если ничего другого не надо, то дополнительной настройки не требуется.
 
 
-### <span class="section-num">8.2</span> Доступ по сети {#доступ-по-сети}
+### <span class="section-num">8.3</span> Доступ по сети {#доступ-по-сети}
 
 -   Для доступа к управляющему агенту из вне необходимо настроить сетевой доступ.
--   Например, это может понадобиться для интеграции с Netbox (см. [NetBox. Плагин netbox-kea]({{< relref "2024-07-22-netbox-plugin-netbox-kea" >}})).
+-   Например, это может понадобиться для интеграции с Netbox (см. [NetBox. Плагин netbox-kea]({{< relref "../notes/public/2024/20240722183400-netbox_плагин_netbox_kea.md" >}})).
 
 
-#### <span class="section-num">8.2.1</span> Брандмауэр {#брандмауэр}
+#### <span class="section-num">8.3.1</span> Брандмауэр {#брандмауэр}
 
 -   Сконфигурируем брандмауэр:
     ```shell
@@ -696,13 +786,13 @@ slug: "dhcp-server-installation"
     ```
 
 
-#### <span class="section-num">8.2.2</span> Сертификаты {#сертификаты}
+#### <span class="section-num">8.3.2</span> Сертификаты {#сертификаты}
 
 -   В качестве сертификатов можно использовать сертификаты ACME.
 -   Если сертификаты не установлены, то используется протокол `http`.
 
 
-#### <span class="section-num">8.2.3</span> Конфигурационный файл {#конфигурационный-файл}
+#### <span class="section-num">8.3.3</span> Конфигурационный файл {#конфигурационный-файл}
 
 -   Конфигурация в файле будет будет иметь вид:
     ```js-json
@@ -729,12 +819,62 @@ slug: "dhcp-server-installation"
     ```
 
 
-#### <span class="section-num">8.2.4</span> Пример запроса {#пример-запроса}
+#### <span class="section-num">8.3.4</span> Пример запроса {#пример-запроса}
 
 -   Пример запроса с использованием RESTful API:
     ```shell
     curl -u admin:1234 -X POST -H "Content-Type: application/json" -d '{ "command": "config-get", "service": [ "dhcp4" ] }' http://10.20.30.40:8000/
     ```
+
+
+### <span class="section-num">8.4</span> Перенос конфигурации в dhcp4 {#перенос-конфигурации-в-dhcp4}
+
+-   С версии 3.0 секция называется `control-sockets` (множественное число).
+-   Является списком.
+-   Можно держать и unix-сокет для локальной работы, и HTTP для сет:
+
+<!--listend-->
+
+```json
+"control-sockets": [
+    {
+        "socket-type": "unix",
+        "socket-name": "/var/run/kea/kea4-ctrl-socket"
+    },
+    {
+        "socket-type": "http",
+        "socket-address": "10.10.10.2",
+        "socket-port": 8000,
+        "authentication": {
+            "type": "basic",
+            "realm": "kea-control-agent",
+            "clients": [
+                {
+                    "user": "kea",
+                    "password-file": "/etc/kea/kea-api-password"
+                }
+            ]
+        }
+    }
+],
+```
+
+
+#### <span class="section-num">8.4.1</span> Порядок переключения {#порядок-переключения}
+
+-   Правите `kea-dhcp4.conf`. Старую секцию `"control-socket"` (единственное число) убираете.
+-   `kea-dhcp4 -t /etc/kea/kea-dhcp4.conf`
+-   `systemctl stop kea-ctrl-agent` (порт 8000 освободится, и dhcp4 сможет его занять).
+-   `systemctl restart kea-dhcp4`
+-   Отключить автозапуск агента: `systemctl disable kea-ctrl-agent`
+-   Проверка:
+
+<!--listend-->
+
+```shell
+curl -s -u 'kea:пароль' -X POST -H 'Content-Type: application/json' \
+  -d '{"command":"status-get"}' http://10.130.64.2:8000/ | jq
+```
 
 
 ## <span class="section-num">9</span> Запуск {#запуск}
@@ -753,16 +893,71 @@ slug: "dhcp-server-installation"
     ```
 
 
-## <span class="section-num">10</span> Утилиты {#утилиты}
+## <span class="section-num">10</span> Тьюнинг скриптов запуска {#тьюнинг-скриптов-запуска}
+
+-   У меня время от времени падал postgres.
+-   Почему, не понял.
+-   Поставил перезагрузку постгреса и dhcp при падении.
 
 
-### <span class="section-num">10.1</span> Просмотр арендованных адресов {#просмотр-арендованных-адресов}
+### <span class="section-num">10.1</span> Postgres {#postgres}
+
+-   добавим оверлей к скрипту запуска:
+    ```shell
+    sudo systemctl edit postgresql
+    ```
+-   Откроется файл в редакторе. Вставьте в него следующий блок:
+    ```conf-unix
+    [Service]
+    Restart=on-failure
+    RestartSec=10s
+    StartLimitIntervalSec=300
+    StartLimitBurst=5
+    ```
+-   Применение изменений:
+    ```shell
+    # Перезагрузить конфигурацию systemd, чтобы он увидел новый файл переопределения
+    sudo systemctl daemon-reload
+
+    # Перезапустить службу, чтобы применить новую политику
+    sudo systemctl restart postgresql
+    ```
+
+
+### <span class="section-num">10.2</span> kea-dhcp4 {#kea-dhcp4}
+
+-   добавим оверлей к скрипту запуска:
+    ```shell
+    sudo systemctl edit kea-dhcp4
+    ```
+-   Откроется файл в редакторе. Вставьте в него следующий блок:
+    ```conf-unix
+    [Service]
+    Restart=on-failure
+    RestartSec=10s
+    StartLimitIntervalSec=300
+    StartLimitBurst=5
+    ```
+-   Применение изменений:
+    ```shell
+    # Перезагрузить конфигурацию systemd, чтобы он увидел новый файл переопределения
+    sudo systemctl daemon-reload
+
+    # Перезапустить службу, чтобы применить новую политику
+    sudo systemctl restart kea-dhcp4
+    ```
+
+
+## <span class="section-num">11</span> Утилиты {#утилиты}
+
+
+### <span class="section-num">11.1</span> Просмотр арендованных адресов {#просмотр-арендованных-адресов}
 
 -   Арендованные адреса можно смотреть в базе данных.
 -   Для разных баз данных существуют конкретные утилиты.
 
 
-#### <span class="section-num">10.1.1</span> Postgres {#postgres}
+#### <span class="section-num">11.1.1</span> Postgres {#postgres}
 
 <!--list-separator-->
 
@@ -794,6 +989,6 @@ slug: "dhcp-server-installation"
             ```
 
 
-## <span class="section-num">11</span> После установки {#после-установки}
+## <span class="section-num">12</span> После установки {#после-установки}
 
--   Настройте DDNS (см. [Динамическое обновление DNS-сервера BIND при помощи Kea DHCP]({{< relref "2024-06-18-dynamically-updating-bind-dns-kea-dhcp" >}}))
+-   Настройте DDNS (см. [Динамическое обновление DNS-сервера BIND при помощи Kea DHCP]({{< relref "../notes/public/2024/20240618112300-динамическое_обновление_dns_сервера_bind_при_помощи_kea_dhcp.md" >}}))

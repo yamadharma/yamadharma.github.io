@@ -2,7 +2,7 @@
 title: "Практический сценарий использования git"
 author: ["Dmitry S. Kulyabov"]
 date: 2021-01-17T20:06:00+03:00
-lastmod: 2026-07-19T16:34:00+03:00
+lastmod: 2026-11-09T18:43:00+03:00
 tags: ["programming", "education"]
 categories: ["computer-science"]
 draft: false
@@ -19,14 +19,14 @@ slug: "git-practical-use-case"
 
 ## <span class="section-num">1</span> Используемые стандарты и программные продукты {#используемые-стандарты-и-программные-продукты}
 
--   Стандарт Git Flow (см. [Варианты Git Workflow]({{< relref "2020-10-30-git-workflow" >}})).
--   Стандарт [Семантическое версионирование]({{< relref "2020-12-11-semantic-versioning" >}}).
--   Стандарт [Общепринятые коммиты]({{< relref "2020-12-11-conventional-commits" >}}).
+-   Стандарт Git Flow (см. [Варианты Git Workflow]({{< relref "../notes/public/2020/20201030171800-варианты_git_workflow.md" >}})).
+-   Стандарт [Семантическое версионирование]({{< relref "../notes/public/2020/20201211191700-семантическое_версионирование.md" >}}).
+-   Стандарт [Общепринятые коммиты]({{< relref "../notes/public/2020/20201211193900-общепринятые_коммиты.md" >}}).
 
 
 ## <span class="section-num">2</span> Установка программного обеспечения {#установка-программного-обеспечения}
 
--   Для Windows используется пакетный менеджер Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})).
+-   Для Windows используется пакетный менеджер Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "../notes/public/2021/20210118112300-пакетныи_менеджер_для_windows_chocolatey.md" >}})).
 -   Для MacOS используется пакетный менеджер [Homebrew](https://brew.sh/).
 
 
@@ -40,7 +40,7 @@ slug: "git-practical-use-case"
         emerge nodejs
         emerge yarn
         ```
-    -   pnpm ставим из оверлея `guru` (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+    -   pnpm ставим из оверлея `guru` (см. [Gentoo. Дополнительные репозитории]({{< relref "../notes/public/2023/20231001134100-gentoo_дополнительные_репозитории.md" >}})):
         ```shell
         eselect repository enable guru
         emerge --sync guru
@@ -57,7 +57,7 @@ slug: "git-practical-use-case"
     sudo dnf -y install yarn pnpm
     ```
 -   Windows
-    -   Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})):
+    -   Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "../notes/public/2021/20210118112300-пакетныи_менеджер_для_windows_chocolatey.md" >}})):
         ```shell
         choco install nodejs
         choco install yarn
@@ -179,7 +179,7 @@ slug: "git-practical-use-case"
     ```shell
     git config --global core.quotepath false
     ```
--   Настройте верификацию и подписание коммитов git (см. [Верификация коммитов git с помощью GPG]({{< relref "2021-01-28-verifying-git-commits-gpg" >}})).
+-   Настройте верификацию и подписание коммитов git (см. [Верификация коммитов git с помощью GPG]({{< relref "../notes/public/2021/20210128184700-верификация_коммитов_git_с_помощью_gpg.md" >}})).
 -   Зададим имя начальной ветки (будем называть её `master`):
     ```shell
     git config --global init.defaultBranch master
@@ -273,13 +273,17 @@ slug: "git-practical-use-case"
     curl -L -s https://www.gitignore.io/api/c++ >> .gitignore
     ```
     Можно это же сделать через web-интерфейс на сайте <https://www.gitignore.io/>.
--   Добавим файл лицензии. В данном случае мы выбираем лицензию `CC-BY-4.0` (см. [Выбор лицензии для научной работы]({{< relref "2021-02-22-scientific-work-choosing-license" >}})):
+-   Добавим файл лицензии. В данном случае мы выбираем лицензию `CC-BY-4.0` (см. [Выбор лицензии для научной работы]({{< relref "../notes/public/2021/20210222152400-выбор_лицензии_для_научнои_работы.md" >}})):
     ```shell
     wget https://creativecommons.org/licenses/by/4.0/legalcode.txt -O LICENSE
     ```
 -   Если выбирается лицензия `CC-BY-SA-4.0`, то нужно выполнить:
     ```shell
     wget https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt -O LICENSE
+    ```
+-   Если выбираете лицензию GPL-3.0:
+    ```shell
+    curl -L https://www.gnu.org/licenses/gpl-3.0.txt -o LICENSE
     ```
 -   Инициализируем системы git:
     ```shell
@@ -386,7 +390,7 @@ slug: "git-practical-use-case"
     git push --all
     git push --tags
     ```
--   Создадим релиз на github. Для этого будем использовать утилиты работы с github (см. [github: утилиты командной строки]({{< relref "2021-08-04-github-command-line-utilities" >}})):
+-   Создадим релиз на github. Для этого будем использовать утилиты работы с github (см. [github: утилиты командной строки]({{< relref "../notes/public/2021/20210804144000-github_утилиты_команднои_строки.md" >}})):
     ```shell
     gh release create v1.0.0 -F CHANGELOG.md
     ```

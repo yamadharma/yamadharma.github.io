@@ -2,7 +2,7 @@
 title: "Менеджер паролей pass. Одноразовые пароли"
 author: ["Dmitry S. Kulyabov"]
 date: 2023-08-24T20:29:00+03:00
-lastmod: 2024-12-01T14:41:00+03:00
+lastmod: 2026-11-25T18:55:00+03:00
 tags: ["security", "sysadmin"]
 categories: ["computer-science"]
 draft: false
@@ -18,7 +18,7 @@ slug: "password-manager-pass-one-time-passwords"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [Одноразовые пароли]({{< relref "2023-08-24-one-time-passwords" >}})
+-   [Одноразовые пароли]({{< relref "20230824200900-одноразовые_пароли.md" >}})
 
 
 ## <span class="section-num">2</span> Формат файла {#формат-файла}

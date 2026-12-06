@@ -2,7 +2,7 @@
 title: "Linux. Установка в kvm"
 author: ["Dmitry S. Kulyabov"]
 date: 2024-12-28T18:27:00+03:00
-lastmod: 2026-04-30T18:53:00+03:00
+lastmod: 2026-11-26T10:26:00+03:00
 tags: ["linux", "sysadmin"]
 categories: ["computer-science"]
 draft: false
@@ -22,11 +22,13 @@ Linux. Установка в kvm.
     ```shell
     mkdir -p /var/vm/fedora-sway
     ```
--   Для примера будем устанавливать дистрибутив Fedora Sway (`Fedora-Sway-Live-44-1.7.x86_64.iso`):
+-   Для примера будем устанавливать дистрибутив Fedora Sway (`Fedora-Sway-Live-45-1.4.x86_64.iso`):
     ```shell
     cd /var/vm/fedora-sway
-    wget https://download.fedoraproject.org/pub/fedora/linux/releases/44/Spins/x86_64/iso/Fedora-Sway-Live-44-1.7.x86_64.iso
+    wget https://download.fedoraproject.org/pub/fedora/linux/releases/45/Spins/x86_64/iso/Fedora-Sway-Live-45-1.4.x86_64.iso
     ```
+-   Можно использовать зеркало:
+    -   <https://mirror.yandex.ru/fedora/linux/releases/45/Spins/x86_64/iso/Fedora-Sway-Live-45-1.4.x86_64.iso>
 
 
 ## <span class="section-num">2</span> Установка Linux на qemu {#установка-linux-на-qemu}
@@ -42,7 +44,7 @@ Linux. Установка в kvm.
 -   Запустите виртуальную машину:
     ```shell
     qemu-system-x86_64 -boot menu=on -m 2048 -cpu max -smp 2 \
-        -cdrom Fedora-Sway-Live-44-1.7.x86_64.iso \
+        -cdrom Fedora-Sway-Live-45-1.4.x86_64.iso \
         -drive file=fedora-sway.qcow2,format=qcow2,if=virtio,aio=native,cache=none \
         -bios /usr/share/edk2-ovmf/OVMF_CODE.fd \
         -enable-kvm -machine q35 -device intel-iommu \
@@ -53,7 +55,7 @@ Linux. Установка в kvm.
     ```
 
     -   Видео-устройств подключено на видеокарту компьютера.
--   Выберите `Start Fedora-Sway-Live 44`.
+-   Выберите `Start Fedora-Sway-Live 45`.
 -   Загрузится графический режим.
 -   Если вы запускаете из-под Sway, включите `Passthrough mode`.
 -   Также можно использовать режим захвата, переключая его по комбинации `Ctrl+Alt+g`.
@@ -126,7 +128,7 @@ Linux. Установка в kvm.
 
 ### <span class="section-num">3.1</span> Libvirt {#libvirt}
 
--   Можно использовать для управления образом libvirt (см. [Виртуализация. Libvirt]({{< relref "2024-11-26-virtualization-libvirt" >}}))
+-   Можно использовать для управления образом libvirt (см. [Виртуализация. Libvirt]({{< relref "../notes/public/2024/20241126133900-виртуализация_libvirt.md" >}}))
 
 
 ### <span class="section-num">3.2</span> Использование virt-install {#использование-virt-install}
@@ -135,10 +137,10 @@ Linux. Установка в kvm.
     ```shell
     virt-install \
         --connect qemu:///system \
-        --disk /var/lib/libvirt/images/Fedora-Sway-Live-44-1.7.x86_64.iso,device=cdrom \
+        --disk /var/lib/libvirt/images/Fedora-Sway-Live-45-1.4.x86_64.iso,device=cdrom \
         --disk pool=default,size=60,bus=virtio,format=qcow2 \
         --name fedora-sway \
-        --os-variant=fedora42 \
+        --os-variant=fedora44 \
         --machine q35 \
         --ram 4096 \
         --memballoon driver.iommu=on \
@@ -159,7 +161,7 @@ Linux. Установка в kvm.
 
     -   `--name fedora-sway` : название виртуальной машины;
     -   `--os-type=fedora42` : тип ОС;
-    -   `--cdrom /var/lib/libvirt/images/Fedora-Sway-Live-44-1.7.x86_64.iso` : путь к ISO-образу установочного диска ОС;
+    -   `--cdrom /var/lib/libvirt/images/Fedora-Sway-Live-45-1.4.x86_64.iso` : путь к ISO-образу установочного диска ОС;
     -   `--graphics spice` : графическая консоль;
     -   `--disk pool=default,size=60,bus=virtio,format=qcow2` : хранилище;
         -   образ виртуальной машины будет создана в пространстве хранения объёмом 60 ГБ, которое автоматически выделяется из пула хранилищ default;
@@ -174,7 +176,7 @@ Linux. Установка в kvm.
 
 ### <span class="section-num">3.3</span> Установка {#установка}
 
--   Выберите `Start Fedora-Sway-Live 44`.
+-   Выберите `Start Fedora-Sway-Live 45`.
 -   Загрузится графический режим.
 -   Если вы запускаете из-под Sway, включите `Passthrough mode`.
 -   Установите систему.
@@ -188,7 +190,11 @@ Linux. Установка в kvm.
 ### <span class="section-num">3.4</span> Общая папка {#общая-папка}
 
 -   Будем использовать встроенный метод создания общей папки с помощью _virt-manager_.
--   Делаем, если не настроили при установке.
+
+
+#### <span class="section-num">3.4.1</span> Добавление общей папки {#добавление-общей-папки}
+
+-   Делаем, _если не настроили при установке_.
 -   Нажмите на значок с надписью _Показать виртуальное оборудование_ (_Show virtual hardware details_) на панели инструментов.
 -   Нажмите _Память_ (_Memory_) на левой панели.
     -   Проверьте, что выбрана опция _Включить общую память_ (_Enable shared memory_).
@@ -198,6 +204,10 @@ Linux. Установка в kvm.
     -   Затем выберите _Driver=virtiofs_ на вкладке Подробности.
     -   Нажмите на _browse &gt; browse local_ и выберите путь к хосту из вашей системы Linux, например `/home`.
     -   В целевом пути укажите любое имя папки, например `hostshare`.
+
+
+#### <span class="section-num">3.4.2</span> Монтирование общей папки {#монтирование-общей-папки}
+
 -   Монтироваться будем, например, в `/mnt/hostshare`.
 
 -   Запустите гостя и смонтируйте внутри него:

@@ -2,7 +2,7 @@
 title: "Расписание занятий - 2025-2026"
 author: ["Dmitry S. Kulyabov"]
 date: 2025-12-21T20:39:00+03:00
-lastmod: 2026-09-16T12:53:00+03:00
+lastmod: 2026-11-14T21:17:00+03:00
 tags: ["education", "teaching", "rudn"]
 categories: ["science", "job"]
 draft: false
@@ -31,7 +31,7 @@ slug: "class-schedule-2025-2026"
 
 #### <span class="org-todo done DONE">DONE</span> <span class="section-num">1.1.2</span> Спецсеминар для аспирантов {#спецсеминар-для-аспирантов}
 
--   [Спецсеминар для аспирантов]({{< relref "2025-09-18--special-seminar-postgraduate-students" >}})
+-   [Спецсеминар для аспирантов]({{< relref "20250918T124800--спецсеминар_для_аспирантов.md" >}})
 
 
 #### <span class="org-todo done DONE">DONE</span> <span class="section-num">1.1.3</span> Computer Skills for Scientific Writing <code>[2/2]</code><code>[100%]</code> {#computer-skills-for-scientific-writing}
@@ -312,7 +312,7 @@ slug: "class-schedule-2025-2026"
     -   Ермолаева
 
 
-## <span class="org-todo todo TODO">TODO</span> <span class="section-num">2</span> 2025-2026 учебный год, промежуточные аттестации <code>[2/3]</code><code>[66%]</code> {#2025-2026-учебный-год-промежуточные-аттестации}
+## <span class="org-todo done DONE">DONE</span> <span class="section-num">2</span> 2025-2026 учебный год, промежуточные аттестации <code>[2/2]</code><code>[100%]</code> {#2025-2026-учебный-год-промежуточные-аттестации}
 
 
 ### <span class="org-todo done DONE">DONE</span> <span class="section-num">2.1</span> Сессия, семестр 1, 2025-2026 <code>[3/3]</code><code>[100%]</code> {#сессия-семестр-1-2025-2026}
@@ -424,7 +424,7 @@ slug: "class-schedule-2025-2026"
     2. <span class="org-todo done DONE">DONE</span>  Основы администрирования операционных систем. Переаттестация № 2
 
 
-### <span class="org-todo todo TODO">TODO</span> <span class="section-num">2.2</span> Сессия, семестр 2, 2025-2026 <code>[3/4]</code> {#сессия-семестр-2-2025-2026}
+### <span class="org-todo done DONE">DONE</span> <span class="section-num">2.2</span> Сессия, семестр 2, 2025-2026 <code>[4/4]</code> {#сессия-семестр-2-2025-2026}
 
 
 #### <span class="org-todo done DONE">DONE</span> <span class="section-num">2.2.1</span> Предложения по экзаменам {#предложения-по-экзаменам}
@@ -564,7 +564,7 @@ slug: "class-schedule-2025-2026"
     1. <span class="org-todo done DONE">DONE</span>  Имитационное моделирование, 2025-2026, экзамен
 
 
-#### <span class="org-todo todo TODO">TODO</span> <span class="section-num">2.2.4</span> Переаттестации, семестр 2, 2025-2026  <code>[1/2]</code> {#переаттестации-семестр-2-2025-2026}
+#### <span class="org-todo done DONE">DONE</span> <span class="section-num">2.2.4</span> Переаттестации, семестр 2, 2025-2026  <code>[2/2]</code> {#переаттестации-семестр-2-2025-2026}
 
 <!--list-separator-->
 
@@ -592,24 +592,24 @@ slug: "class-schedule-2025-2026"
 
 <!--list-separator-->
 
-2. <span class="org-todo todo TODO">TODO</span>  Переаттестация № 2, семестр 2, 2025-2026 <code>[0/5]</code>
+2. <span class="org-todo done DONE">DONE</span>  Переаттестация № 2, семестр 2, 2025-2026 <code>[5/5]</code>
 
     <!--list-separator-->
 
-    1. <span class="org-todo todo TODO">TODO</span>  Математическое моделирование, 2025-2026, Переаттестация № 2
+    1. <span class="org-todo done DONE">DONE</span>  Математическое моделирование, 2025-2026, Переаттестация № 2
 
     <!--list-separator-->
 
-    2. <span class="org-todo todo TODO">TODO</span>  Имитационное моделирование, 2025-2026, Переаттестация № 2
+    2. <span class="org-todo done DONE">DONE</span>  Имитационное моделирование, 2025-2026, Переаттестация № 2
 
     <!--list-separator-->
 
-    3. <span class="org-todo todo TODO">TODO</span>  Администрирование локальный сетей, 2025-2026, Переаттестация № 2
+    3. <span class="org-todo done DONE">DONE</span>  Администрирование локальный сетей, 2025-2026, Переаттестация № 2
 
     <!--list-separator-->
 
-    4. <span class="org-todo todo TODO">TODO</span>  Операционные системы, 2025-2026, Переаттестация № 2
+    4. <span class="org-todo done DONE">DONE</span>  Операционные системы, 2025-2026, Переаттестация № 2
 
     <!--list-separator-->
 
-    5. <span class="org-todo todo TODO">TODO</span>  Основы информационной безопасности, 2025-2026, Переаттестация № 2
+    5. <span class="org-todo done DONE">DONE</span>  Основы информационной безопасности, 2025-2026, Переаттестация № 2

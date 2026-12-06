@@ -2,7 +2,7 @@
 title: "LaTeX. Пакет pdfx"
 author: ["Dmitry S. Kulyabov"]
 date: 2021-07-30T11:25:00+03:00
-lastmod: 2023-07-14T17:41:00+03:00
+lastmod: 2026-11-10T21:21:00+03:00
 tags: ["tex"]
 categories: ["computer-science"]
 draft: false
@@ -16,73 +16,66 @@ slug: "latex-packages-pdfx"
 {{< toc >}}
 
 
-## <span class="section-num">1</span> Проблемы {#проблемы}
+## <span class="section-num">1</span> Общая информация {#общая-информация}
+
+-   CTAN: <https://ctan.org/pkg/pdfx>
+-   Не поддерживает тегированный pdf ([Тегированный pdf]({{< relref "../notes/public/2026/20260403T214100--тегированныи_pdf.md" >}})).
 
 
-### <span class="section-num">1.1</span> 2021-07 Совместимость с LaTeX2e, версия от 2021-06-01 {#2021-07-совместимость-с-latex2e-версия-от-2021-06-01}
+## <span class="section-num">2</span> Проблемы {#проблемы}
+
+
+### <span class="section-num">2.1</span> 2021-07 Совместимость с LaTeX2e, версия от 2021-06-01 {#2021-07-совместимость-с-latex2e-версия-от-2021-06-01}
 
 -   После закрытия ошибки 605 (см. <https://github.com/latex3/latex2e/issues/605>) пакет _pdfx_ перестал работать.
 -   В качестве временного решения предложено при компиляции откатиться на состояние до закрытия ошибки 605.
 -   Предложенный код (см. <https://tex.stackexchange.com/questions/605854/error-using-pdfx-on-tex-live-2021>):
-    ```latex
-    \ProvidesPackage{fixpdfx}[2021-07-22 A package that fixes pdfx errors on TeX Live 2021 in a quick and dirty way]
 
-    % temporarily reverts https://github.com/latex3/latex2e/commit/5fb2860f2fedc87b213730f06ec1d77bcab4814a
-    % resp. https://github.com/latex3/latex2e/commit/dd2ec509ec98e9c359a41e35aea6aade86485ca2
-    % as it breaks pdfx (see https://tex.stackexchange.com/questions/605854/error-using-pdfx-on-tex-live-2021)
 
-    \@ifpackageloaded{pdfx}{
-        \PackageError{fixpdfx}{pdfx is loaded}{This package must be loaded before pdfx}
-    }{}
+## <span class="section-num">3</span> Использование {#использование}
 
-    \ExplSyntaxOn
+-   Необходимо создать дополнительный файл с метаданными.
 
-    % this is the old implementation from base/ltpara.dtx, version 1.0g
-    \cs_new_protected:Npn \__old_para_end: {
-      % ltpara v1.0h as well as firstaid/latex2e-first-aid-for-external-files.dtx v1.0o inserted
-      % \scan_stop: here, which breaks pdfx
-      \mode_if_horizontal:TF {
-        \mode_if_inner:F {
-             \tex_unskip:D
-             \hook_use:n{para/end}
-             \@kernel@after@para@end
-             \mode_if_horizontal:TF {
-               \if_int_compare:w 0 < \tex_lastnodetype:D
-                 \tex_kern:D \c_zero_dim
-               \fi:
-               \tex_par:D
-               \hook_use:n{para/after}
-               \@kernel@after@para@after
-             }
-             { \msg_error:nnnn { hooks }{ para-mode }{end}{horizontal} }
-        }
-      }
-      \tex_par:D
-    }
 
-    \PackageWarning{fixpdfx}{Patching~\para_end:~implementation~to~fix~pdfx}
-    \cs_set_eq:NN \par     \__old_para_end:
-    % these two aren't actually required to fix pdfx, so we'll skip them...
-    %\cs_set_eq:NN \@@par   \__old_para_end:
-    %\cs_set_eq:NN \endgraf \__old_para_end:
+### <span class="section-num">3.1</span> Файл метаданных (`.xmpdata`) {#файл-метаданных--dot-xmpdata}
 
-    \AtBeginDocument{
-        \@ifpackageloaded{pdfx}{}{
-            \PackageError{fixpdfx}{pdfx~is~not~loaded}{You~did~not~load~pdfx~and~thus~do~not~need~this~package}
-        }
-        % pdfx v1.6.3 from 2019-02-27 is bad, so anything later is hopefully fixed...
-        \@ifpackagelater{pdfx}{2019/02/28}{
-            \PackageError{fixpdfx}{Please~check~whether~you~really~need~this~package.}{Your~pdfx~package~is~more~recent~than~2019-02-27~and~thus~might~not~require~this~package's~fix.}
-        }{}
+-   В той же папке, где находится `.tex` файл, создайте файл с расширением `.xmpdata`.
+-   Этот файл содержит обязательные метаданные, такие как заголовок, автор, язык и ключевые слова.
+-   Имя файла должно совпадать с именем основного `.tex` файла.
+-   Например, если ваш документ называется `thesis.tex`, файл метаданных должен называться `thesis.xmpdata`:
+    ```tex
+    \Title{Название вашего документа}
+    \Author{Имя Фамилия}
+    \Language{ru-RU}
+    \Keywords{ключевое слово1\sep ключевое слово2}
+    \Publisher{Название университета}
+    ```
 
-        \PackageWarning{fixpdf}{Restoring~old~\para_end:~implementation}
 
-        % restore additional definitions
-        \cs_set_eq:NN \par     \para_end:
-        % see above: as we didn't replace them, no need to restore them.
-        %\cs_set_eq:NN \@@par   \para_end:
-        %\cs_set_eq:NN \endgraf \para_end:
-    }
+### <span class="section-num">3.2</span> Преамбула `.tex`-документа {#преамбула-dot-tex-документа}
 
-    \ExplSyntaxOff
+-   Добавьте пакет `pdfx` в преамбулу вашего документа.
+-   Пакет `pdfx` должен быть загружен **до** пакета `hyperref`.
+-   Для создания PDF/A-2b или PDF/A-3b используйте соответствующие опции: `a-2b` или `a-3b`.
+    ```tex
+    \documentclass{article}
+
+    % Загружаем пакет pdfx для поддержки PDF/A.
+    % Опция 'a-1b' указывает на соответствие стандарту PDF/A-1b.
+    \usepackage[a-1b]{pdfx}
+
+    % Другие пакеты, например, для гиперссылок
+    \usepackage{hyperref}
+
+    \begin{document}
+    Привет, мир!
+    \end{document}
+    ```
+
+
+### <span class="section-num">3.3</span> Компиляция {#компиляция}
+
+-   Для компиляции можно использовать `pdflatex`.
+    ```shell
+    pdflatex -interaction=nonstopmode thesis.tex
     ```

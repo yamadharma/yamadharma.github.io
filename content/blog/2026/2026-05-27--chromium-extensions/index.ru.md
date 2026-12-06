@@ -2,7 +2,7 @@
 title: "Chromium. Расширения"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-05-27T09:11:00+03:00
-lastmod: 2026-07-12T19:01:00+03:00
+lastmod: 2026-11-25T21:23:00+03:00
 tags: ["sysadmin"]
 categories: ["computer-science"]
 draft: false
@@ -50,12 +50,12 @@ Chromium. Расширения, которые я использую.
 
 #### <span class="section-num">1.2.1</span> Bukubrow {#bukubrow}
 
--   [Менеджер закладок buku]({{< relref "2024-06-22-buku-bookmark-manager" >}})
+-   [Менеджер закладок buku]({{< relref "../notes/public/2024/20240622204300-менеджер_закладок_buku.md" >}})
 -   Репозиторий: <https://github.com/samhh/bukubrow-webext>
 -   Firefox: <https://addons.mozilla.org/en-US/firefox/addon/bukubrow/>
 -   Chrome/Chromium: <https://chrome.google.com/webstore/detail/bukubrow/ghniladkapjacfajiooekgkfopkjblpn>
 -   Переведён в неподдерживаемое состояние <span class="timestamp-wrapper"><span class="timestamp">[2024-09-07 Сб]</span></span>.
--   Предполагается замена на использование лаунчера (см. [Лаунчеры]({{< relref "2024-08-11-launcher" >}})).
+-   Предполагается замена на использование лаунчера (см. [Лаунчеры]({{< relref "../notes/public/2024/20240811120000-лаунчеры.md" >}})).
 
 
 ### <span class="section-num">1.3</span> Навигация {#навигация}
@@ -63,7 +63,7 @@ Chromium. Расширения, которые я использую.
 
 #### <span class="section-num">1.3.1</span> Vimium C {#vimium-c}
 
--   [Vim. Клавиатура. Броузеры]({{< relref "2023-08-19-vim-keyboard-browsers" >}})
+-   [Vim. Клавиатура. Броузеры]({{< relref "../notes/public/2023/20230819184700-vim_клавиатура_броузеры.md" >}})
 -   Навигация в стиле Vim.
 -   Репозиторий: <https://github.com/gdh1995/vimium-c>
 -   Firefox: <https://addons.mozilla.org/ru/firefox/addon/vimium-c/>
@@ -75,7 +75,7 @@ Chromium. Расширения, которые я использую.
 
 #### <span class="section-num">1.4.1</span> Browserpass {#browserpass}
 
--   [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}})
+-   [Менеджер паролей pass]({{< relref "../notes/public/2021/20210428185000-менеджер_паролеи_pass.md" >}})
 -   Работа с паролями через парольный менеджер _pass_.
 -   Репозиторий: <https://github.com/browserpass/browserpass-extension>
 -   Firefox: <https://github.com/browserpass/browserpass-extension>
@@ -84,7 +84,7 @@ Chromium. Расширения, которые я использую.
 
 #### <span class="section-num">1.4.2</span> Gopass Bridge {#gopass-bridge}
 
--   [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}})
+-   [Менеджер паролей pass]({{< relref "../notes/public/2021/20210428185000-менеджер_паролеи_pass.md" >}})
 -   Работа с паролями через парольный менеджер _gopass_.
 -   Репозиторий: <https://github.com/gopasspw/gopassbridge>
 -   Firefox: <https://addons.mozilla.org/en-US/firefox/addon/gopass-bridge/>
@@ -96,7 +96,7 @@ Chromium. Расширения, которые я использую.
 
 #### <span class="section-num">1.5.1</span> Wallabager {#wallabager}
 
--   [Отложенное чтение. Wallabag]({{< relref "2024-12-05-read-it-later-wallabag" >}})
+-   [Отложенное чтение. Wallabag]({{< relref "../notes/public/2024/20241205115800-отложенное_чтение_wallabag.md" >}})
 -   Репозиторий: <https://github.com/wallabag/wallabagger>
 -   Firefox: <https://addons.mozilla.org/en-US/firefox/addon/wallabagger/>
 -   Chrome: <https://chromewebstore.google.com/detail/wallabagger/gbmgphmejlcoihgedabhgjdkcahacjlj>
@@ -176,3 +176,13 @@ Chromium. Расширения, которые я использую.
         ```
 
     -   Затем загрузите каталог `dist/` как распакованное расширение.
+
+
+### <span class="section-num">1.7</span> Видео {#видео}
+
+
+#### <span class="section-num">1.7.1</span> Video Speed Controller {#video-speed-controller}
+
+-   Chrome: <https://chromewebstore.google.com/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk>
+-   Ускорение, замедление, перемотка вперед и назад HTML5 аудио/видео.
+-   Позволяет ставить скорость выше двукратной.

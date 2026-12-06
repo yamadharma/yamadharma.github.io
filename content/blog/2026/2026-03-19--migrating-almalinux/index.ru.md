@@ -2,7 +2,7 @@
 title: "Миграция на AlmaLinux"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-03-19T14:50:00+03:00
-lastmod: 2026-09-21T10:48:00+03:00
+lastmod: 2026-11-23T12:06:00+03:00
 tags: ["redhat", "sysadmin"]
 categories: ["computer-science"]
 draft: false
@@ -21,6 +21,7 @@ slug: "migrating-almalinux"
 -   Инструментарий: `almalinux-deploy`.
 -   Официальный скрипт от проекта AlmaLinux, предназначенный для автоматической конверсии систем, совместимых с Enterprise Linux (EL), в AlmaLinux.
 -   Репозиторий: <https://github.com/AlmaLinux/almalinux-deploy>
+-   Минимальное требование — EL8 (версия 8.4 или выше).
 
 
 ### <span class="section-num">1.1</span> Миграция {#миграция}
@@ -50,7 +51,7 @@ slug: "migrating-almalinux"
     ```
 
 -   Запуск скрипта: Выполните скрипт с правами root.
-    ```sh
+    ```shell
     sudo bash almalinux-deploy.sh
     ```
 
@@ -58,7 +59,8 @@ slug: "migrating-almalinux"
 #### <span class="section-num">1.1.3</span> Этап 3. Завершение и проверка {#этап-3-dot-завершение-и-проверка}
 
 -   Перезагрузка.
-    -   После успешного завершения скрипта (вы увидите сообщение "Migration to AlmaLinux is completed") необходимо перезагрузить систему для загрузки с ядром AlmaLinux.
+    -   После успешного завершения скрипта вы увидите сообщение "Migration to AlmaLinux is completed".
+    -   Необходимо перезагрузить систему для загрузки с ядром AlmaLinux.
         ```shell
         sudo reboot
         ```

@@ -2,7 +2,7 @@
 title: "Выбор лицензии для научной работы"
 author: ["Dmitry S. Kulyabov"]
 date: 2021-02-22T15:24:00+03:00
-lastmod: 2023-09-19T09:33:00+03:00
+lastmod: 2026-11-13T21:39:00+03:00
 tags: ["research"]
 categories: ["science"]
 draft: false
@@ -27,7 +27,7 @@ slug: "scientific-work-choosing-license"
 
 ## <span class="section-num">2</span> Лицензии Creative Commons {#лицензии-creative-commons}
 
--   Будем выбирать лицензию из пула Creative Commons (см. [Лицензии Creative Commons]({{< relref "2021-02-22-creative-commons-licenses" >}})).
+-   Будем выбирать лицензию из пула Creative Commons (см. [Лицензии Creative Commons]({{< relref "20210222122400-лицензии_creative_commons.md" >}})).
     -   Мы ходим закрепить приоритет за собой.
         -   Отметается лицензия **CC0**.
     -   О работе должно узнать как можно больше людей.
@@ -38,3 +38,37 @@ slug: "scientific-work-choosing-license"
         -   Лицензионное условие **SA** (распространение на тех же условиях) часто конфликтует с другими лицензиями.
 
 -   В результате, будет логичным выбрать базовую лицензию **CC-BY-4.0**.
+
+
+## <span class="section-num">3</span> Лицензия Creative Commons для программного продукта {#лицензия-creative-commons-для-программного-продукта}
+
+-   Использование Creative Commons для программного кода может создать юридические и практические проблемы.
+-   Эта лицензия не предназначена для программного обеспечения
+    -   Creative Commons создавалась для творческих произведений (статей, изображений, музыки).
+    -   Для исходного кода она не подходит, так как не содержит специфичных для софта положений, например, о распространении исходного кода или патентных правах.
+    -   Сама Creative Commons не рекомендует использовать свои лицензии для кода.
+
+-   Несовместимость с GNU GPL.
+    -   CC BY (особенно версии 3.0 и более ранние) считается несовместимой с GNU GPL.
+    -   Код под CC BY нельзя легально объединять с GPL-кодом.
+    -   CC BY 4.0 была доработана для лучшей совместимости с GPL.
+
+
+## <span class="section-num">4</span> Скачать лицензию {#скачать-лицензию}
+
+-   Скачаем лицензию `CC-BY-4.0`:
+    ```shell
+    wget https://creativecommons.org/licenses/by/4.0/legalcode.txt -O LICENSE
+    ```
+-   Если выбирается лицензия `CC-BY-SA-4.0`, то нужно выполнить:
+    ```shell
+    wget https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt -O LICENSE
+    ```
+-   Если выбираете лицензию GPL-3.0:
+    ```shell
+    curl -L https://www.gnu.org/licenses/gpl-3.0.txt -o LICENSE
+    ```
+-   Если выбираете лицензию LaTeX Project Public License (LPPL) ([Система LaTeX]({{< relref "../2024/20240101205200-система_latex.md" >}})):
+    ```shell
+    curl -L https://www.latex-project.org/lppl.txt -o LICENSE
+    ```

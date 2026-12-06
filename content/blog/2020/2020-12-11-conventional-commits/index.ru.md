@@ -2,7 +2,7 @@
 title: "Общепринятые коммиты"
 author: ["Dmitry S. Kulyabov"]
 date: 2020-12-11T19:39:00+03:00
-lastmod: 2023-07-19T16:01:00+03:00
+lastmod: 2026-12-05T22:15:00+03:00
 tags: ["education", "programming"]
 categories: ["computer-science"]
 draft: false
@@ -21,7 +21,7 @@ slug: "conventional-commits"
 Спецификация [Conventional Commits](https://www.conventionalcommits.org/ru/):
 
 -   Соглашение о том, как нужно писать сообщения commit'ов.
--   Совместимо с [SemVer](http://semver.org/) (см. [Семантическое версионирование]({{< relref "2020-12-11-semantic-versioning" >}})). Даже вернее сказать, сильно связано с семантическим версионированием.
+-   Совместимо с [SemVer](http://semver.org/) (см. [Семантическое версионирование]({{< relref "../notes/public/2020/20201211191700-семантическое_версионирование.md" >}})). Даже вернее сказать, сильно связано с семантическим версионированием.
 -   Регламентирует структуру и основные типы коммитов.
 
 
@@ -115,3 +115,173 @@ slug: "conventional-commits"
 
 
 ## <span class="section-num">2</span> Программное обеспечение {#программное-обеспечение}
+
+
+### <span class="section-num">2.1</span> На основе Node.js {#на-основе-node-dot-js}
+
+
+#### <span class="section-num">2.1.1</span> commitizen (cz-cli) {#commitizen--cz-cli}
+
+-   Репозиторий: <https://github.com/commitizen/cz-cli>
+-   Пакет: <https://www.npmjs.com/package/commitizen>
+
+
+### <span class="section-num">2.2</span> На основе Python {#на-основе-python}
+
+
+#### <span class="section-num">2.2.1</span> commitizen (commitizen-tools) {#commitizen--commitizen-tools}
+
+-   Репозиторий: <https://github.com/commitizen-tools/commitizen>
+-   Сайт: <https://commitizen-tools.github.io/commitizen/>
+
+<!--list-separator-->
+
+1.  Установка
+
+    -   В домашний каталог:
+        ```shell
+        # Install commitizen
+        uv tool install commitizen
+
+        # Keep it updated
+        uv tool upgrade commitizen
+        ```
+
+<!--list-separator-->
+
+2.  Инициализация
+
+    ```shell
+    cz init
+    ```
+
+    <!--list-separator-->
+
+    1.  Конфигурационный файл
+
+        -   Чаще всего удобны такие варианты:
+            -   `.cz.toml`
+                -   современный, читаемый, хорошо сочетается с `pyproject.toml` и другими конфигами в экосистеме Python;
+                -   если у тебя есть проекты на Python или ты любишь структурированные конфиги.
+            -   `.cz.json`
+                -   самый универсальный, его понимают почти все инструменты, синтаксис простой;
+                -   если хочешь максимальную совместимость.
+            -   `pyproject.toml`
+                -   если проект на Python и ты уже используешь этот файл для зависимостей и настроек;
+                -   тогда настройки commitizen попадают внутрь него.
+
+        -   Остальные варианты (`.cz.yaml`, `cz.yaml` и т. д.) чуть менее распространены.
+
+        -   Пример для `.cz.toml`:
+            ```toml
+            [tool.commitizen]
+            name = "cz_conventional_commits"
+            version = "0.0.1"
+            tag_format = "v$version"
+            ```
+
+        -   Пример для `.cz.json`:
+            ```json
+            {
+              "name": "cz_conventional_commits",
+              "version": "0.0.1",
+              "tag_format": "v$version"
+            }
+            ```
+
+        -   Фрагмент для `pyproject.toml`:
+            ```toml
+            [tool.commitizen]
+            name = "cz_conventional_commits"
+            version = "0.0.1"
+            tag_format = "v$version"
+            ```
+
+        -   Если проект не на Python, то рекомендую `.cz.toml`
+            -   чистый, понятный, легко версионируется в git
+        -   Если проект на Python, то `pyproject.toml`
+            -   чтобы держать все настройки в одном месте.
+
+    <!--list-separator-->
+
+    2.  Типы коммитов
+
+        -   После выбора `commitizen` создаст файл и предложит дальше настроить тип коммитов (например, conventional commits).
+        -   Выберите `conventional_commits`.
+
+    <!--list-separator-->
+
+    3.  Источник версии
+
+        -   Источник версии:
+            -   `commitizen: Fetch and set version in commitizen config` (по умолчанию)
+                -   самый простой вариант;
+                -   версия хранится прямо в `.cz.toml`;
+                -   удобно, если проект небольшой, без сложных систем сборки;
+                -   версия всегда на виду, легко править вручную, не зависит от других файлов.
+            -   `pep621` / `poetry` / `uv`
+                -   только если это полноценный Python‑пакет, который будет публиковаться как библиотека.
+            -   `npm` / `cargo` / `composer`
+                -   если используется Node/Rust/PHP‑проект.
+            -   `scm: Fetch the version from git`
+                -   версия берётся из git‑тегов;
+                -   придётся аккуратно работать с тегами (`git tag v1.2.3`).
+
+        -   Проще всего оставить по умолчанию: `commitizen`.
+        -   Версия будет в самом конфиге, её легко править, и она не зависит от тегов или сторонних менеджеров пакетов.
+        -   После выбора получается примерно такой файл:
+            ```toml
+            [tool.commitizen]
+            name = "cz_conventional_commits"
+            version = "0.1.0"
+            tag_format = "v$version"
+            ```
+
+        -   `tag_format = "v$version"` означает, что при релизе commitizen будет создавать теги вида `v0.1.0`, `v0.2.1`.
+            -   это стандарт для большинства репозиториев на GitVerse, Sourcecraft и GitHub.
+        -   Commitizen предложит задать начальную версию.
+            -   Можно начать с `0.0.1`.
+
+    <!--list-separator-->
+
+    4.  Схема версионирования
+
+        -   Лучше выбрать `semver` или `semver2`.
+        -   Что означает каждый вариант:
+            -   `pep440`
+                -   схема версионирования из мира Python (стандарт PEP 440).
+                -   версии вида `0.1.0`;
+                -   пост-релизы вида `0.1.0.post1`;
+                -   альфа-пререлизы `0.1.0a1`.
+            -   `semver`
+                -   классическое семантическое версионирование (`MAJOR.MINOR.PATCH`);
+                -   реализация допускает некоторые нестрогие форматы.
+            -   `semver2`
+                -   то же семантическое версионирование, но по строгой спецификации SemVer 2.0.0;
+                -   отличия проявятся только на пререлизах и метаданных: `0.2.0-rc.1`, `0.2.0+build.123`;
+                -   `semver2` их разбирает корректно, а `semver` в отдельных случаях может принять некорректные строки.
+
+        -   Безопаснее всего выбрать `semver2`.
+        -   После выбора commitizen запишет в `.cz.toml`:
+            ```toml
+            [tool.commitizen]
+            name = "cz_conventional_commits"
+            tag_format = "v$version"
+            version_scheme = "semver2"
+            version = "0.0.1"
+            update_changelog_on_bump = true
+            ```
+
+    <!--list-separator-->
+
+    5.  Формат версии
+
+        -   В ответ на вопрос _Please enter the correct version format_ введи `v$version`.
+        -   Commitizen берёт значение `version` из конфига (например, `0.1.0`) и подставляет его вместо `$version`.
+        -   С форматом `v$version` получится тег `v0.1.0` --- это стандарт и для git-flow, и для хостингов.
+
+<!--list-separator-->
+
+3.  Использование
+
+    -   Коммиты делаем через `cz commit`.

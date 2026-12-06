@@ -2,7 +2,7 @@
 title: "Лабораторная работа Установка ОС Linux"
 author: ["Dmitry S. Kulyabov"]
 date: 2022-04-04T13:40:00+03:00
-lastmod: 2025-10-28T19:05:00+03:00
+lastmod: 2026-11-26T09:46:00+03:00
 tags: ["linux", "education"]
 categories: ["computer-science"]
 draft: false
@@ -43,7 +43,7 @@ menu:
 -   Для установки в виртуальную машину используется дистрибутив Linux Fedora (<https://getfedora.org>), вариант с менеджером окон _sway_ (<https://fedoraproject.org/spins/sway/>).
 -   При выполнении лабораторной работы на своей технике вам необходимо скачать необходимый образ операционной системы (<https://fedoraproject.org/spins/sway/download/index.html>).
 -   В дисплейных классах можно воспользоваться образом в каталоге `/afs/dk.sci.pfu.edu.ru/common/files/iso`.
--   Для определённости в описании будем использовать версию `Fedora-Sway-Live-x86_64-43-1.6.iso`.
+-   Для определённости в описании будем использовать версию `Fedora-Sway-Live-45-1.4.x86_64.iso`.
 
 
 ### <span class="section-num">2.2</span> Соглашения об именовании {#соглашения-об-именовании}
@@ -106,7 +106,7 @@ menu:
 -   Запустите виртуальную машину:
     ```shell
     qemu-system-x86_64 -boot menu=on -m 2048 -cpu max -smp 4 \
-        -cdrom Fedora-Sway-Live-x86_64-43-1.6.iso \
+        -cdrom Fedora-Sway-Live-45-1.4.x86_64.iso \
         -drive file=fedora-sway.qcow2,format=qcow2,if=virtio,aio=native,cache=none \
         -bios /usr/share/edk2-ovmf/OVMF_CODE.fd \
         -enable-kvm -machine q35 -device intel-iommu \
@@ -264,7 +264,7 @@ menu:
             -   Перенесите установочный образ в папку `/var/tmp/имя_пользователя/iso`:
                 ```shell
                 mkdir -p "$(vboxmanage list systemproperties | grep 'Default machine folder:' | cut -d':' -f2 | tr -d ' ')/iso"
-                mv Fedora-Sway-Live-x86_64-43-1.6.iso "$(vboxmanage list systemproperties | grep 'Default machine folder:' | cut -d':' -f2 | tr -d ' ')/iso"
+                mv Fedora-Sway-Live-45-1.4.x86_64.iso "$(vboxmanage list systemproperties | grep 'Default machine folder:' | cut -d':' -f2 | tr -d ' ')/iso"
                 ```
 
 <!--list-separator-->
@@ -342,7 +342,7 @@ menu:
             ```
         -   Подключите к виртуальной машине ISO-файл:
             ```shell
-            vboxmanage storageattach "$(id -un)_os-intro" --storagectl "IDE Controller" --port 0 --device 1 --type dvddrive --medium "$(vboxmanage list systemproperties | grep 'Default machine folder:' | cut -d':' -f2 | tr -d ' ')/iso/Fedora-Sway-Live-x86_64-43-1.6.iso"
+            vboxmanage storageattach "$(id -un)_os-intro" --storagectl "IDE Controller" --port 0 --device 1 --type dvddrive --medium "$(vboxmanage list systemproperties | grep 'Default machine folder:' | cut -d':' -f2 | tr -d ' ')/iso/Fedora-Sway-Live-45-1.4.x86_64.iso"
             ```
 -   При установке на собственной технике используйте скачанный образ операционной системы Fedora.
 -   В качестве графического контроллера поставьте VMSVGA.
@@ -535,7 +535,7 @@ menu:
 
 #### <span class="section-num">3.5.4</span> Автоматическое обновление {#автоматическое-обновление}
 
--   При необходимости можно использовать автоматическое обновление (см. [Автообновление систем на базе деривативов RedHat]({{< relref "2022-09-25-redhat-based-systems-auto-update" >}})).
+-   При необходимости можно использовать автоматическое обновление (см. [Автообновление систем на базе деривативов RedHat]({{< relref "20220925094200-автообновление_систем_на_базе_деривативов_redhat.md" >}})).
 -   Установка программного обеспечения:
     ```shell
     sudo dnf -y install dnf-automatic
@@ -707,7 +707,7 @@ menu:
 
 #### <span class="section-num">3.8.2</span> texlive {#texlive}
 
--   Установим дистрибутив TeXlive (см. [Установка TeX Live]({{< relref "2021-04-23-install-texlive" >}})):
+-   Установим дистрибутив TeXlive (см. [Установка TeX Live]({{< relref "../2021/20210423180900-установка_tex_live.md" >}})):
     ```shell
     sudo dnf -y install texlive-scheme-full
     ```
@@ -816,7 +816,7 @@ menu:
 <div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>1.	Dash, P. Getting Started with Oracle VM VirtualBox / P. Dash. – Packt Publishing Ltd, 2013. – 86 сс.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_2"></a>2.	Colvin, H. VirtualBox: An Ultimate Guide Book on Virtualization with VirtualBox. VirtualBox / H. Colvin. – CreateSpace Independent Publishing Platform, 2015. – 70 сс.</div>
-  <div class="csl-entry"><a id="citeproc_bib_item_3"></a>3.	Vugt, S. van. Red Hat RHCSA/RHCE 7 cert guide : Red Hat Enterprise Linux 7 (EX200 and EX300) : Certification Guide. Red Hat RHCSA/RHCE 7 cert guide / S. van Vugt. – Pearson IT Certification, 2016. – 1008 сс.</div>
+  <div class="csl-entry">NO_ITEM_DATA:vugt_book_rhcsa-7_en</div>
   <div class="csl-entry"><a id="citeproc_bib_item_4"></a>4.	Робачевский, А. Операционная система UNIX / А. Робачевский, С. Немнюгин, О. Стесик. – 2-е изд. – Санкт-Петербург : БХВ-Петербург, 2010. – 656 сс.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_5"></a>5.	Немет, Э. Unix и Linux: руководство системного администратора. Unix и Linux / Э. Немет, Г. Снайдер, Т.Р. Хейн, Б. Уэйли. – 4-е изд. – Вильямс, 2014. – 1312 сс.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_6"></a>6.	Колисниченко, Д.Н. Самоучитель системного администратора Linux : Системный администратор / Д.Н. Колисниченко. – Санкт-Петербург : БХВ-Петербург, 2011. – 544 сс.</div>

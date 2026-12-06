@@ -2,7 +2,7 @@
 title: "Семинар Математическое моделирование, 2026-2027"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-09-30T19:49:00+03:00
-lastmod: 2026-11-01T18:50:00+03:00
+lastmod: 2026-12-03T19:26:00+03:00
 tags: ["modeling"]
 categories: ["science"]
 draft: false
@@ -223,7 +223,7 @@ The report is devoted to the RPn models of projective geometry. This model is co
 {{< /tabs >}}
 
 
-### <span class="org-todo todo TODO">TODO</span> <span class="section-num">1.6</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-11-05 Чт&gt;</span></span> Аррохо Э. Э. - Численное решение уравнения Моргана {#аррохо-э-dot-э-dot-численное-решение-уравнения-моргана}
+### <span class="org-todo done DONE">DONE</span> <span class="section-num">1.6</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-11-05 Чт&gt;</span></span> Аррохо Э. Э. - Численное решение уравнения Моргана {#аррохо-э-dot-э-dot-численное-решение-уравнения-моргана}
 
 
 #### <span class="section-num">1.6.1</span> Докладчик {#докладчик}
@@ -253,17 +253,67 @@ The report is devoted to the RPn models of projective geometry. This model is co
 The Morgan equation plays important role in the theory of gradient-index lenses, relating the variable refractive index and ray trajectories. This work examines the numerical solution of the Morgan equation for the design of a thin-film waveguide Luneberg lens with guaranteed accuracy, which is the focus of this work.  Solving Morgan equation requires a numerical calculation of the improper integral, which is calculated using the rectangle rule. The results obtained using the rectangle rule on progressively finer grids are refined using Aitken's delta-squared process. Aitken's method yields both the numerical value of the improper integral and the error. Morgan equation is solved using a modified bisection method, adapted to the fact that the improper integral on the right-hand side of the equation is known with a given accuracy.  In this work, a method for an approximate solution of the Morgan equation with guaranteed accuracy is developed, a series of calculations for various focal lengths is carried out, a guaranteed accuracy of solving Morgan equation does not exceed .
 
 
-### <span class="org-todo todo TODO">TODO</span> <span class="section-num">1.7</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-11-19 Чт&gt;</span></span> Бельхеева Р.К.  - Термодинамическое уравнение состояния для описания поведения пористой смеси {#бельхеева-р-dot-к-dot-термодинамическое-уравнение-состояния-для-описания-поведения-пористой-смеси}
+#### <span class="section-num">1.6.3</span> Видео {#видео}
+
+{{< tabs "Аррохо Э. Э. - Численное решение уравнения Моргана" >}}
+
+{{< tab "RuTube" >}}{{< rutube 4715b7b300577db9436716697c096dad >}}{{< /tab >}}
+
+{{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239710 hd=2 >}}{{< /tab >}}
+
+{{< /tabs >}}
+
+
+### <span class="org-todo done DONE">DONE</span> <span class="section-num">1.7</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-11-12 Чт&gt;</span></span> Кулябов Д. С. - Модель Кэли-Кляйна и комплексные числа {#кулябов-д-dot-с-dot-модель-кэли-кляйна-и-комплексные-числа}
 
 
 #### <span class="section-num">1.7.1</span> Докладчик {#докладчик}
+
+-   Кулябов, Дмитрий Сергеевич
+-   доктор физико-математических наук
+-   профессор кафедры ТВиК
+
+
+#### <span class="section-num">1.7.2</span> Информация {#информация}
+
+-   <https://events.rudn.ru/event/347/>
+-   Модель Кэли-Кляйна и гиперкомплексные числа
+-   Кулябов, Д. С.
+-   д.ф.м.-н., профессор кафедры ТВиК ФФМиЕН РУДН
+
+(Предпосылки) В проективной геометрии модель Кэли–Кляйна служит единым языком для описания евклидовой и неевклидовых геометрий, а её мероопределения естественно возникают в задачах классификации однородных метрических пространств. (Цель) Предполагается представить классификацию геометрий (эллиптический, параболический и гиперболический типы) на основе мероопределения и ввести    соответствующие комплексные числа. (Методы) Используется проективная модель с фиксированной квадрикой (абсолютом), отношение четырёх точек; тип мероопределения определяется сигнатурой абсолюта, точки параметризуются обычными комплексными, дуальными и двойными числами. (Результаты) Продемонстрировано, что эллиптическому случаю отвечает мнимый абсолют, параболическому --- вырожденный абсолют, гиперболическому --- вещественный абсолют. На плоскости возникает девять геометрий Кэли–Кляйна. (Выводы) Демонстрируется единое геометрико-алгебраическое описание трёх типов мероопределений, которое задает классификацию геометрий и комплексные числа, которые можно использовать для их описания.
+
+---
+
+-   The Cayley-Klein model and hypercomplex numbers
+-   Kulyabov, D. S.
+-   Doctor of Physical and Mathematical Sciences, Professor, Department of Probability Theory and Cybernetics, Faculty of Physics, Mathematics and Natural Sciences, RUDN University
+
+(Background) In projective geometry, the Cayley–Klein model serves as a unified language for describing both Euclidean and non-Euclidean geometries, with its associated metrics (metrical structures) arising naturally in the classification of homogeneous metric spaces. (Purpose) The aim is to present a classification of geometries—specifically, elliptic, parabolic, and hyperbolic types—based on their metrical structures, and to introduce the corresponding complex number systems. (Methods) A projective model with a fixed quadric (the "absolute") is employed, utilizing the cross-ratio of four points; the type of metric is determined by the signature of the absolute, while points are parameterized using standard complex, dual, and double numbers. (Results) It is demonstrated that the elliptic case corresponds to an imaginary absolute, the parabolic case to a degenerate absolute, and the hyperbolic case to a real absolute. In the plane, this yields nine distinct Cayley–Klein geometries. (Conclusions) A unified geometric-algebraic description of the three types of metrics is presented, which provides a classification of these geometries along with the complex number systems suitable for their description.
+
+
+#### <span class="section-num">1.7.3</span> Видео {#видео}
+
+{{< tabs "Кулябов Д. С. - Модель Кэли-Кляйна и комплексные числа" >}}
+
+{{< tab "RuTube" >}}{{< rutube 5aeb2b4942b9c54e6684bde5618ec132 >}}{{< /tab >}}
+
+{{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239714 hd=2 >}}{{< /tab >}}
+
+{{< /tabs >}}
+
+
+### <span class="org-todo done DONE">DONE</span> <span class="section-num">1.8</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-11-19 Чт&gt;</span></span> Бельхеева Р. К.  - Термодинамическое уравнение состояния для описания поведения пористой смеси {#бельхеева-р-dot-к-dot-термодинамическое-уравнение-состояния-для-описания-поведения-пористой-смеси}
+
+
+#### <span class="section-num">1.8.1</span> Докладчик {#докладчик}
 
 -   Бельхеева Р.К.
     -   доцент
     -   кафедра математического моделирования и искусственного интеллекта РУДН
 
 
-#### <span class="section-num">1.7.2</span> Информация {#информация}
+#### <span class="section-num">1.8.2</span> Информация {#информация}
 
 -   <https://events.rudn.ru/event/346/>
 -   Термодинамическое уравнение состояния для описания поведения пористой смеси
@@ -283,20 +333,31 @@ The Morgan equation plays important role in the theory of gradient-index lenses,
 This paper presents a development of the author's proposed method for constructing an equation of state for a thermodynamically equilibrium porous mixture of several condensed components, based on the hypothesis of additivity of the component volumes. Numerical calculations of shock-wave loading and isentropic unloading of solid and porous mixtures containing two and three condensed components are performed. A comparison of the calculated and experimental shock adiabats and unloading isentropes is conducted. It is shown that the resulting mixture equation, whose parameters are expressed in terms of the corresponding parameters and mass concentrations of the components, accurately describes the behavior of multicomponent media during the propagation of shock waves, unloading waves, and double compression waves.
 
 
-### <span class="org-todo todo TODO">TODO</span> <span class="section-num">1.8</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-11-26 Чт&gt;</span></span> Кислицына М. Ю. - Математическая модель коррекции ошибки статистической классификации текстов методом n-грамм {#кислицына-м-dot-ю-dot-математическая-модель-коррекции-ошибки-статистической-классификации-текстов-методом-n-грамм}
+#### <span class="section-num">1.8.3</span> Видео {#видео}
+
+{{< tabs "Бельхеева Р. К. - Термодинамическое уравнение состояния для описания поведения пористой смеси" >}}
+
+{{< tab "RuTube" >}}{{< rutube 9592b733585968931d1d0e228b8efcee >}}{{< /tab >}}
+
+{{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239717 hd=2 >}}{{< /tab >}}
+
+{{< /tabs >}}
 
 
-#### <span class="section-num">1.8.1</span> Докладчик {#докладчик}
+### <span class="org-todo done DONE">DONE</span> <span class="section-num">1.9</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-11-26 Чт&gt;</span></span> Кислицына М. Ю. - Математическая модель коррекции ошибки статистической классификации текстов методом n-грамм {#кислицына-м-dot-ю-dot-математическая-модель-коррекции-ошибки-статистической-классификации-текстов-методом-n-грамм}
+
+
+#### <span class="section-num">1.9.1</span> Докладчик {#докладчик}
 
 -   Кислицына Мария Юрьевна
     -   м.н.с.
     -   Институт прикладной математики им. М.В. Келдыша РАН
 
 
-#### <span class="section-num">1.8.2</span> Информация {#информация}
+#### <span class="section-num">1.9.2</span> Информация {#информация}
 
 -   <https://events.rudn.ru/event/345/>
--   Численное решение уравнения Моргана
+-   Математическая модель коррекции ошибки статистической классификации текстов методом n-грамм
 -   Кислицына Мария Юрьевна
     -   м.н.с.
     -   Институт прикладной математики им. М.В. Келдыша РАН
@@ -315,3 +376,61 @@ This paper presents a development of the author's proposed method for constructi
 This paper is devoted to the development and investigation of a mathematical model for correcting errors in nonparametric text recognition using the nearest profile method. The problem is particularly relevant when the number of classes is large. For increasing classification accuracy, it becomes necessary to identify objects that do not belong to any of the known classes. Hence, the paper proposes an approach for assessing the reliability of recognition results and correcting erroneous classification decisions. The aim of the study is to construct a mathematical model that enables such corrections and the detection of objects belonging to an open-set class. For the theoretical justification and experimental validation of the model, the task of authorship attribution for literary texts is considered, based on the frequency distributions of character n-grams.
 
 As part of the study, two nonparametric decision rules that do not require training on a specific sample were developed, and criteria were formulated for evaluating their effectiveness in closed-set and open-set settings. The proposed methods were implemented as algorithms and integrated into a software package, enabling an experimental study on a large-scale corpus comprising 8,287 authors and 108,518 texts, with a total volume of approximately 34 billion characters. The experimental results confirmed the effectiveness of the proposed model: its application substantially reduces the proportion of incorrect responses among accepted classification decisions. The findings are of theoretical significance for the development of nonparametric recognition and error-correction methods and may also be used to improve the reliability of automated text data classification.
+
+
+#### <span class="section-num">1.9.3</span> Видео {#видео}
+
+{{< tabs "Кислицына М. Ю. - Математическая модель коррекции ошибки статистической классификации текстов методом n-грамм" >}}
+
+{{< tab "RuTube" >}}{{< rutube 5d0d01a9eec864179546fd8d66aa5a28 >}}{{< /tab >}}
+
+{{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239721 hd=2 >}}{{< /tab >}}
+
+{{< /tabs >}}
+
+
+### <span class="org-todo done DONE">DONE</span> <span class="section-num">1.10</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-03 Чт&gt;</span></span> Кулябов Д. С. - Простая модель процесса подготовки документов к защите {#кулябов-д-dot-с-dot-простая-модель-процесса-подготовки-документов-к-защите}
+
+
+#### <span class="section-num">1.10.1</span> Докладчик {#докладчик}
+
+-   Кулябов, Дмитрий Сергеевич
+-   доктор физико-математических наук
+-   профессор кафедры ТВиК
+
+
+#### <span class="section-num">1.10.2</span> Информация {#информация}
+
+-   <https://events.rudn.ru/event/351/>
+-   Простая модель процесса подготовки документов к защите диссертации
+-   Кулябов, Д. С.
+-   д.ф.-м.н., профессор кафедры ТВиК ФФМиЕН РУДН
+
+В докладе показан способ упорядочить подготовку документов к защите диссертации с помощью простой процессной модели.
+Этапы привязаны к срокам и ответственным, зависимости между задачами отражены в диаграмме Ганта и схемах активности.
+На примере регламента РУДН разобраны типичные узкие места и риски.
+Предложен готовый набор чек-листов для контроля готовности.
+Материал может быть использован как шаблон для сопровождения аспирантов.
+
+---
+
+-   A simple model of the process of preparing documents for a thesis defense
+-   Kulyabov, D. S.
+-   Doctor of Physical and Mathematical Sciences, Professor, Department of Probability Theory and Cybernetics, Faculty of Physics, Mathematics and Natural Sciences, RUDN University
+
+The report presents a method for streamlining the preparation of documents for a dissertation defense using a simple process model.
+The stages are linked to specific deadlines and assigned responsibilities, while task dependencies are illustrated through a Gantt chart and activity diagrams.
+Drawing on the regulations of RUDN University, the report examines common bottlenecks and risks.
+A ready-to-use set of checklists for monitoring readiness is also provided.
+This material can be used as a template for supporting postgraduate students.
+
+
+#### <span class="section-num">1.10.3</span> Видео {#видео}
+
+{{< tabs "Кулябов Д. С. - Структура научного семинара" >}}
+
+{{< tab "RuTube" >}}{{< rutube 1b16f2199bb3e788cc5ddcbfc102959a >}}{{< /tab >}}
+
+{{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239726 hd=2 >}}{{< /tab >}}
+
+{{< /tabs >}}

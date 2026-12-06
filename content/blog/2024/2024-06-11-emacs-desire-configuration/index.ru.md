@@ -2,7 +2,7 @@
 title: "Emacs. Desire. Конфигурация"
 author: ["Dmitry S. Kulyabov"]
 date: 2024-06-11T18:55:00+03:00
-lastmod: 2026-10-30T18:29:00+03:00
+lastmod: 2026-11-10T19:25:00+03:00
 tags: ["emacs"]
 categories: ["computer-science"]
 draft: false
@@ -33,35 +33,32 @@ slug: "emacs-desire-configuration"
 
 ## <span class="section-num">4</span> Заголовок {#заголовок}
 
--   В файле `rc.packages.el` находится список используемых пакетов.
+-   В файле `packages.ecf` находится список используемых пакетов.
 -   Заголовок файла:
     ```emacs-lisp
     ;;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
-    ;;; rc.packages.el
+    ;;; packages.ecf --- master package list for desire
+
+    ;; SPDX-License-Identifier: GPL-3.0-or-later
+
+    ;; Copyright (C) 2002-2026 Dmitry S. Kulyabov
 
     ;;; Commentary:
-
     ;;
-    ;;  File id
+    ;; Master list of desired packages.  Loaded via (desire 'packages)
+    ;; from `default.el'.  Each (desire 'X) registers X as desirable;
+    ;; its configuration is discovered under `desire-load-path' and loaded
+    ;; lazily.
     ;;
-    ;;      Copyright (C)  2002-2026 Dmitry S. Kulyabov
-    ;;      Keywords:      rc.packages
-    ;;      Author:        Dmitry S. Kulyabov <yamadharma@gmail.com>
-    ;;      Maintainer:    Dmitry S. Kulyabov <yamadharma@gmail.com>
-    ;;
-    ;;      This code is free software in terms of GNU Gen. pub. Lic. v3 or later
-    ;;
-
-    ;;;  Description:
-
-    ;;; Change Log:
+    ;; This file is a configuration script, not an Emacs Lisp library:
+    ;; no `provide', no `require` semantics.  It is loaded with
+    ;; `load-file' from `desire-load-file'.
 
     ;;; Code:
-
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 1:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 -   Файл:
@@ -70,7 +67,8 @@ slug: "emacs-desire-configuration"
 
 ```emacs-lisp
 ;; (desire-conf 'tiny)
-(desire-conf 'personal)
+;; (desire-conf 'personal)
+(desire 'personal :no-precondition-check t :ensure nil)
 ;;
 ;; Mule
 ;;
@@ -89,7 +87,7 @@ slug: "emacs-desire-configuration"
 
 ## <span class="section-num">5</span> Управление пакетами {#управление-пакетами}
 
--   [Emacs. Управление пакетами]({{< relref "2023-12-18-emacs-package-management" >}})
+-   [Emacs. Управление пакетами]({{< relref "../notes/public/2023/20231218161900-emacs_управление_пакетами.md" >}})
 
 <!--listend-->
 
@@ -100,12 +98,12 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">5.1</span> Встроенный пакетный менеджер {#встроенный-пакетный-менеджер}
 
--   [Emacs. Управление пакетами. package]({{< relref "2025-01-25--emacs-package-management-package" >}})
+-   [Emacs. Управление пакетами. package]({{< relref "../notes/public/2025/20250125T141900--emacs_управление_пакетами_package.md" >}})
 
 
 #### <span class="section-num">5.1.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
 
 <!--listend-->
 
@@ -232,7 +230,15 @@ slug: "emacs-desire-configuration"
     ```
 
 
-### <span class="section-num">5.2</span> Пакетный менеджер quelpa {#пакетный-менеджер-quelpa}
+### <span class="section-num">5.2</span> Пакетный менеджер straight {#пакетный-менеджер-straight}
+
+```emacs-lisp
+;;; A declarative package management system with a command line interface
+(desire 'straight)
+```
+
+
+### <span class="section-num">5.3</span> Пакетный менеджер quelpa {#пакетный-менеджер-quelpa}
 
 -   Необходим для emacs-29 и старше.
 -   Начиная с emacs-30 можно использовать `package-vc.`
@@ -243,7 +249,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 2:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загружаем:
     ```emacs-lisp
@@ -292,14 +298,6 @@ slug: "emacs-desire-configuration"
     </div>
 
 
-### <span class="section-num">5.3</span> Пакетный менеджер straight {#пакетный-менеджер-straight}
-
-```emacs-lisp
-;;; A declarative package management system with a command line interface
-(desire 'straight)
-```
-
-
 ### <span class="section-num">5.4</span> Автообновление пакетов {#автообновление-пакетов}
 
 ```emacs-lisp
@@ -322,7 +320,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 6:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Настроим начальную конфигурацию:
     ```emacs-lisp
@@ -426,7 +424,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 9:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Подключение:
     ```emacs-lisp
@@ -647,7 +645,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 13:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка:
     ```emacs-lisp
@@ -677,18 +675,18 @@ slug: "emacs-desire-configuration"
 
 ## <span class="section-num">9</span> Поддержка LSP {#поддержка-lsp}
 
--   [Emacs. Поддержка LSP]({{< relref "2024-01-14-emacs-lsp" >}})
+-   [Emacs. Поддержка LSP]({{< relref "../notes/public/2024/20240114183500-emacs_поддержка_lsp.md" >}})
 
 
 ### <span class="section-num">9.1</span> Начало {#начало}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;; LSP mode {{{
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 15:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
@@ -700,7 +698,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 16:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
@@ -709,13 +707,13 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">9.3.1</span> Eglot {#eglot}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     (desire 'eglot)
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 17:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Начальная загрузка:
     ```emacs-lisp
@@ -822,7 +820,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 22:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Первоначальная конфигурация:
     ```emacs-lisp
@@ -1003,14 +1001,14 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">11.1</span> xclip {#xclip}
 
--   [Emacs. xclip]({{< relref "2025-03-12--emacs-xclip" >}})
+-   [Emacs. xclip]({{< relref "../notes/public/2025/20250312T142900--emacs_xclip.md" >}})
 -   Подключение:
     ```emacs-lisp
     (desire 'xclip)
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 30:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка:
     ```emacs-lisp
@@ -1081,7 +1079,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 35:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка:
     ```emacs-lisp
@@ -1208,7 +1206,7 @@ slug: "emacs-desire-configuration"
 
 ## <span class="section-num">12</span> Оформление интерфейса {#оформление-интерфейса}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
 
 <!--listend-->
 
@@ -1217,7 +1215,7 @@ slug: "emacs-desire-configuration"
 ```
 <div class="src-block-caption">
   <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 38:</span>
-  rc.packages.el
+  packages.ecf
 </div>
 
 
@@ -1226,13 +1224,13 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">12.1.1</span> Начало {#начало}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;;;; Modeline
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 39:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
@@ -1244,7 +1242,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 40:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 -   Заголовок файла:
@@ -1305,7 +1303,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">12.2</span> Темы {#темы}
 
--   Подключаем темы в файле `rc.packages.el`:
+-   Подключаем темы в файле `packages.ecf`:
     ```emacs-lisp
     ;;;;; Themes
 
@@ -1333,13 +1331,13 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">12.2.1</span> Doom-themes {#doom-themes}
 
--   [Emacs. Темы. Doom-themes]({{< relref "2023-02-15-emacs-themes-doom-themes" >}})
+-   [Emacs. Темы. Doom-themes]({{< relref "../notes/public/2023/20230215172100-emacs_темы_doom_themes.md" >}})
 
 <!--list-separator-->
 
 1.  Подключение
 
-    -   Подключаем темы в файле `rc.packages.el`:
+    -   Подключаем темы в файле `packages.ecf`:
         ```emacs-lisp
         (desire 'doom-themes)
         ```
@@ -1513,13 +1511,13 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">12.2.2</span> Modus-themes {#modus-themes}
 
--   [Emacs. Темы. Modus-themes]({{< relref "2023-02-15-emacs-themes-modus-themes" >}})
+-   [Emacs. Темы. Modus-themes]({{< relref "../notes/public/2023/20230215172600-emacs_темы_modus_themes.md" >}})
 
 <!--list-separator-->
 
 1.  Подключение
 
-    -   Подключаем темы в файле `rc.packages.el`:
+    -   Подключаем темы в файле `packages.ecf`:
         ```emacs-lisp
         ;; (desire 'modus-themes)
         ```
@@ -1643,8 +1641,8 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">12.2.3</span> Ef-themes {#ef-themes}
 
--   [Emacs. Темы. Ef-themes]({{< relref "2023-06-13-emacs-themes-ef-themes" >}})
--   Подключаем темы в файле `rc.packages.el`:
+-   [Emacs. Темы. Ef-themes]({{< relref "../notes/public/2023/20230613153800-emacs_темы_ef_themes.md" >}})
+-   Подключаем темы в файле `packages.ecf`:
     ```emacs-lisp
     ;; (desire 'ef-themes)
     ```
@@ -1652,7 +1650,7 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">12.2.4</span> Doric-themes {#doric-themes}
 
--   Подключаем темы в файле `rc.packages.el`:
+-   Подключаем темы в файле `packages.ecf`:
     ```emacs-lisp
     ;; (desire 'doric-themes)
     ```
@@ -1753,12 +1751,12 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">12.3</span> Шрифты {#шрифты}
 
--   [Emacs. Шрифты]({{< relref "2025-04-01--emacs-fonts" >}})
+-   [Emacs. Шрифты]({{< relref "../notes/public/2025/20250401T150400--emacs_шрифты.md" >}})
 
 
 #### <span class="section-num">12.3.1</span> Идентификатор раздела {#идентификатор-раздела}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     ;;;;; Fonts
     ```
@@ -1766,13 +1764,13 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">12.3.2</span> Шрифт Iosevka {#шрифт-iosevka}
 
--   [Шрифт. Iosevka]({{< relref "2024-04-11-font-iosevka" >}})
+-   [Шрифт. Iosevka]({{< relref "../notes/public/2024/20240411191500-шрифт_iosevka.md" >}})
 
 <!--list-separator-->
 
 1.  Подключение
 
-    -   Файл: `rc.packages.el`
+    -   Файл: `packages.ecf`
         ```emacs-lisp
         (desire-conf 'iosevka)
         ```
@@ -1865,7 +1863,7 @@ slug: "emacs-desire-configuration"
 
 1.  Подключение
 
-    -   Файл: `rc.packages.el`
+    -   Файл: `packages.ecf`
         ```emacs-lisp
         (desire 'ligature)
         ```
@@ -2009,7 +2007,7 @@ slug: "emacs-desire-configuration"
 
 1.  Подключение
 
-    -   Файл: `rc.packages.el`
+    -   Файл: `packages.ecf`
         ```emacs-lisp
         (desire 'fontset)
         ```
@@ -2284,7 +2282,7 @@ slug: "emacs-desire-configuration"
 
 1.  Подключение
 
-    -   Файл: `rc.packages.el`
+    -   Файл: `packages.ecf`
         ```emacs-lisp
         (desire 'mixed-pitch)
         ```
@@ -2330,7 +2328,7 @@ slug: "emacs-desire-configuration"
 
 1.  Подключение
 
-    -   Файл: `rc.packages.el`
+    -   Файл: `packages.ecf`
         ```emacs-lisp
         (desire 'fontaine)
         ```
@@ -2416,7 +2414,7 @@ slug: "emacs-desire-configuration"
 ```
 <div class="src-block-caption">
   <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 52:</span>
-  rc.packages.el
+  packages.ecf
 </div>
 
 
@@ -2459,7 +2457,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 53:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 <!--list-separator-->
@@ -2470,7 +2468,7 @@ slug: "emacs-desire-configuration"
 
     1.  tab-line
 
-        -   [Emacs. Пакет tab-line]({{< relref "2024-01-08-emacs-tab-line" >}})
+        -   [Emacs. Пакет tab-line]({{< relref "../notes/public/2024/20240108200200-emacs_пакет_tab_line.md" >}})
         -   Поддержка `nerd-icons` в `tab-line`:
             -   <https://github.com/lucius-martius/tab-line-nerd-icons>
         -   Пакет применяет иконки из `nerd-icons` к вкладкам `tab-line`.
@@ -2606,32 +2604,32 @@ slug: "emacs-desire-configuration"
 ```
 <div class="src-block-caption">
   <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 58:</span>
-  rc.packages.el
+  packages.ecf
 </div>
 
 
 #### <span class="section-num">12.5.1</span> centaur-tabs {#centaur-tabs}
 
--   [Emacs. Пакет Centaur tabs]({{< relref "2024-01-08-emacs-centaur-tabs" >}})
+-   [Emacs. Пакет Centaur tabs]({{< relref "../notes/public/2024/20240108202300-emacs_пакет_centaur_tabs.md" >}})
 -   Подключение:
     ```emacs-lisp
     ;; (desire 'centaur-tabs)
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 59:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
 #### <span class="section-num">12.5.2</span> tab-bar {#tab-bar}
 
--   [Emacs. Пакет tab-bar]({{< relref "2025-07-14--emacs-tab-bar" >}})
+-   [Emacs. Пакет tab-bar]({{< relref "../notes/public/2025/20250714T131000--emacs_пакет_tab_bar.md" >}})
 
 <!--list-separator-->
 
 1.  Подключение
 
-    -   Файл: `rc.packages.el`
+    -   Файл: `packages.ecf`
         ```emacs-lisp
         (desire 'tab-bar)
         ```
@@ -2776,7 +2774,7 @@ slug: "emacs-desire-configuration"
 
     1.  tab-bar-lost-commands
 
-        -   [Emacs. tab-bar. Пакет tab-bar-lost-commands]({{< relref "2025-10-18--emacs-tab-bar-lost-commands" >}})
+        -   [Emacs. tab-bar. Пакет tab-bar-lost-commands]({{< relref "../notes/public/2025/20251018T153100--emacs_tab_bar_пакет_tab_bar_lost_commands.md" >}})
         -   Файл: `packages/tab-bar/desire.ecd/tab-bar-lost-commands.ecf`
             ```emacs-lisp
             ;;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
@@ -2827,13 +2825,13 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">12.5.3</span> tab-line {#tab-line}
 
--   [Emacs. Пакет tab-line]({{< relref "2024-01-08-emacs-tab-line" >}})
+-   [Emacs. Пакет tab-line]({{< relref "../notes/public/2024/20240108200200-emacs_пакет_tab_line.md" >}})
 
 <!--list-separator-->
 
 1.  Подключение
 
-    -   Файл: `rc.packages.el`
+    -   Файл: `packages.ecf`
         ```emacs-lisp
         (desire 'tab-line)
         ```
@@ -2906,7 +2904,7 @@ slug: "emacs-desire-configuration"
 
 5.  Intuitive Tabs in Emacs
 
-    -   [Emacs. tab-line. Пакет intuitive-tab-line-mode]({{< relref "2025-10-16--emacs-intuitive-tab-line-mode" >}})
+    -   [Emacs. tab-line. Пакет intuitive-tab-line-mode]({{< relref "../notes/public/2025/20251016T091900--emacs_tab_line_пакет_intuitive_tab_line_mode.md" >}})
     -   Файл: `packages/tab-line/desire.ecd/intuitive-tab-line.ecf`
         ```emacs-lisp
         ;;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
@@ -2940,7 +2938,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">12.6</span> Нумерация строк {#нумерация-строк}
 
--   [Emacs. Нумерация строк]({{< relref "2024-11-28-emacs-line-numbering" >}})
+-   [Emacs. Нумерация строк]({{< relref "../notes/public/2024/20241128195000-emacs_нумерация_строк.md" >}})
 
 
 #### <span class="section-num">12.6.1</span> display-line-numbers {#display-line-numbers}
@@ -2951,7 +2949,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 60:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Файл настройки:
     ```emacs-lisp
@@ -2999,7 +2997,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 65:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка пакета:
     ```emacs-lisp
@@ -3066,7 +3064,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">12.8</span> shrface : функциональность Org-mode для eww {#shrface-функциональность-org-mode-для-eww}
 
--   [Emacs. Пакет shrface]({{< relref "2025-06-05--emacs-shrface" >}})
+-   [Emacs. Пакет shrface]({{< relref "../notes/public/2025/20250605T150200--emacs_пакет_shrface.md" >}})
 
 
 #### <span class="section-num">12.8.1</span> Основной пакет : shrface {#основной-пакет-shrface}
@@ -3077,7 +3075,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 71:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Объявления.
     ```emacs-lisp
@@ -3582,12 +3580,12 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">12.9</span> Universal Sidecar {#universal-sidecar}
 
--   [Emacs. Пакет universal sidecar]({{< relref "2026-10-12--emacs-package-universal-sidecar" >}})
+-   [Emacs. Пакет universal sidecar]({{< relref "../notes/public/2026/20261012T162000--emacs_пакет_universal_sidecar.md" >}})
 
 
 #### <span class="section-num">12.9.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     (desire 'universal-sidecar)
     ```
@@ -3708,7 +3706,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 83:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка:
     ```emacs-lisp
@@ -3781,7 +3779,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 87:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка:
     ```emacs-lisp
@@ -3868,7 +3866,7 @@ slug: "emacs-desire-configuration"
 
 ## <span class="section-num">13</span> Автодополнение {#автодополнение}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;;; Completion
 
@@ -3882,7 +3880,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">14.1</span> Начало {#начало}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;;; Minibuffer completion
     ```
@@ -3890,7 +3888,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">14.2</span> Ido {#ido}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;; (desire 'ido)
     ```
@@ -3898,7 +3896,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">14.3</span> Helm {#helm}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;; (desire 'helm-posframe)
     ;; (desire 'helm)
@@ -3907,7 +3905,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">14.4</span> Ivy {#ivy}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;; (desire 'ivy)
     ```
@@ -3915,7 +3913,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">14.5</span> Selectrum {#selectrum}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;; (desire 'selectrum)
     ```
@@ -3923,7 +3921,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">14.6</span> Vertico {#vertico}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     (desire 'vertico)
     ```
@@ -3934,7 +3932,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">15.1</span> transient {#transient}
 
--   [Emacs. Пакет transient]({{< relref "2024-10-26-emacs-transient" >}})
+-   [Emacs. Пакет transient]({{< relref "../notes/public/2024/20241026172400-emacs_пакет_transient.md" >}})
 -   Подключение:
     ```emacs-lisp
     ;;;;; Transient
@@ -3942,7 +3940,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 93:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Дополнительные объявления:
     ```emacs-lisp
@@ -3978,7 +3976,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">15.2</span> Casual Suite {#casual-suite}
 
--   [Emacs. Пакет casual]({{< relref "2024-10-26-emacs-casual" >}})
+-   [Emacs. Пакет casual]({{< relref "../notes/public/2024/20241026173500-emacs_пакет_casual.md" >}})
 
 
 #### <span class="section-num">15.2.1</span> Начало {#начало}
@@ -3990,7 +3988,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 96:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
@@ -4144,7 +4142,7 @@ slug: "emacs-desire-configuration"
 
 ## <span class="section-num">16</span> Разное {#разное}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
 
 <!--listend-->
 
@@ -4177,7 +4175,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 102:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
@@ -4189,7 +4187,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 103:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка:
     ```emacs-lisp
@@ -4245,31 +4243,31 @@ slug: "emacs-desire-configuration"
 
 ## <span class="section-num">18</span> Навигация по окнам {#навигация-по-окнам}
 
--   [Emacs. Окна]({{< relref "2024-10-15-emacs-window" >}})
+-   [Emacs. Окна]({{< relref "../notes/public/2024/20241015155800-emacs_окна.md" >}})
 
 
 ### <span class="section-num">18.1</span> Начало {#начало}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;; Window navigation {{{
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 106:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
 ### <span class="section-num">18.2</span> Windmove {#windmove}
 
--   [Emacs. Окна. Windmove]({{< relref "2024-10-20-emacs-window-windmove" >}})
--   Файл `rc.packages.el`:
+-   [Emacs. Окна. Windmove]({{< relref "../notes/public/2024/20241020190800-emacs_окна_windmove.md" >}})
+-   Файл `packages.ecf`:
     ```emacs-lisp
     (desire 'windmove)
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 107:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Настройка пакета:
     ```emacs-lisp
@@ -4323,13 +4321,13 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">18.3</span> Конец {#конец}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;;}}}
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 113:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
@@ -4338,12 +4336,12 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">19.1</span> Apheleia {#apheleia}
 
--   [Emacs. Автоформатирование. apheleia]({{< relref "2025-11-15--emacs-autoformatting-apheleia" >}})
+-   [Emacs. Автоформатирование. apheleia]({{< relref "../notes/public/2025/20251115T135400--emacs_автоформатирование_apheleia.md" >}})
 
 
 #### <span class="section-num">19.1.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     (desire 'apheleia)
     ```
@@ -4383,7 +4381,7 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">19.1.4</span> Форматер latex {#форматер-latex}
 
--   [Форматирование. LaTeX. tex-fmt]({{< relref "2025-11-15--formatting-latex-tex-fmt" >}})
+-   [Форматирование. LaTeX. tex-fmt]({{< relref "../notes/public/2025/20251115T140500--форматирование_latex_tex_fmt.md" >}})
 -   Файл: `packages/apheleia/desire.ecd/latex.ecf`
     ```emacs-lisp
     ;;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
@@ -4450,12 +4448,12 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">19.2</span> Tree-sitter {#tree-sitter}
 
--   [Emacs. Инкрементальный парсер tree-sitter]({{< relref "2025-11-27--emacs-tree-sitter" >}})
+-   [Emacs. Инкрементальный парсер tree-sitter]({{< relref "../notes/public/2025/20251127T171100--emacs_инкрементальныи_парсер_tree_sitter.md" >}})
 
 
 #### <span class="section-num">19.2.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     (desire 'tree-sitter)
     ```
@@ -4531,14 +4529,14 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">19.3</span> Пробелы {#пробелы}
 
--   [Emacs. Пробелы]({{< relref "2025-04-11--emacs-space" >}})
+-   [Emacs. Пробелы]({{< relref "../notes/public/2025/20250411T193500--emacs_пробелы.md" >}})
 -   Секция:
     ```emacs-lisp
     ;;;; Spaces
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 114:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
@@ -4550,7 +4548,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 115:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Подключение:
     ```emacs-lisp
@@ -4587,12 +4585,12 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">19.4</span> julia-formatter {#julia-formatter}
 
--   [Emacs. Пакет julia-formatter]({{< relref "2026-03-21--emacs-julia-formatter" >}})
+-   [Emacs. Пакет julia-formatter]({{< relref "../notes/public/2026/20260321T164300--emacs_пакет_julia_formatter.md" >}})
 
 
 #### <span class="section-num">19.4.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     ;; (desire 'julia-formatter)
     ```
@@ -4671,12 +4669,12 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">20.1</span> outline {#outline}
 
--   [Emacs. Пакет outline-mode]({{< relref "2025-01-28--emacs-outline-mode" >}})
+-   [Emacs. Пакет outline-mode]({{< relref "../notes/public/2025/20250128T115900--emacs_пакет_outline_mode.md" >}})
 
 
 #### <span class="section-num">20.1.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     ;; (desire 'outline)
     ```
@@ -4932,14 +4930,14 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">20.2</span> origami {#origami}
 
--   [Emacs. Сворачивание (folding)]({{< relref "2025-01-28--emacs-folding" >}})
+-   [Emacs. Сворачивание (folding)]({{< relref "../notes/public/2025/20250128T111800--emacs_сворачивание_folding.md" >}})
 -   Подключение:
     ```emacs-lisp
     ;; (desire 'origami)
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 117:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Подключение:
     ```emacs-lisp
@@ -4976,14 +4974,14 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">20.3</span> outli {#outli}
 
--   [Emacs. Пакет outli]({{< relref "2025-01-28--emacs-outli" >}})
+-   [Emacs. Пакет outli]({{< relref "../notes/public/2025/20250128T121000--emacs_пакет_outli.md" >}})
 -   Подключение:
     ```emacs-lisp
     (desire 'outli :recipe '(:fetcher github :repo "jdtsmith/outli" :branch "main"))
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 119:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка:
     ```emacs-lisp
@@ -5031,7 +5029,7 @@ slug: "emacs-desire-configuration"
 ```
 <div class="src-block-caption">
   <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 122:</span>
-  rc.packages.el
+  packages.ecf
 </div>
 
 
@@ -5122,7 +5120,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 125:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка:
     ```emacs-lisp
@@ -5178,7 +5176,7 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">20.6.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     (desire 'indent-bars)
     ```
@@ -5338,12 +5336,12 @@ slug: "emacs-desire-configuration"
 ### <span class="section-num">20.7</span> outline-indent {#outline-indent}
 
 -   Сворачивание и разворачивание разделов кода в зависимости от уровня отступа.
--   [Emacs. Пакет outline-indent]({{< relref "2026-02-11--emacs-outline-indent" >}})
+-   [Emacs. Пакет outline-indent]({{< relref "../notes/public/2026/20260211T173500--emacs_пакет_outline_indent.md" >}})
 
 
 #### <span class="section-num">20.7.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     ;; (desire 'outline-indent)
     ```
@@ -5666,7 +5664,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 128:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Начальная загрузка:
     ```emacs-lisp
@@ -5780,7 +5778,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 132:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Настройка:
     ```emacs-lisp
@@ -5813,14 +5811,14 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 134:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
 #### <span class="section-num">23.3.1</span> Расположение файлов {#расположение-файлов}
 
 -   Персональные настройки расположения файлов.
--   [Организация рабочего каталога]({{< relref "2021-08-01-organization-working-directory" >}})
+-   [Организация рабочего каталога]({{< relref "../notes/public/2021/20210801155100-организация_рабочего_каталога.md" >}})
     ```emacs-lisp
     ;;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
     ;;;
@@ -5889,7 +5887,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 139:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
@@ -5901,7 +5899,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 140:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
@@ -5915,7 +5913,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 141:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Настройка:
     ```emacs-lisp
@@ -5969,7 +5967,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 145:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 <!--listend-->
@@ -5993,7 +5991,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">25.3</span> move-text {#move-text}
 
--   [Emacs. Работа с текстом]({{< relref "2025-01-27--emacs-working-text" >}})
+-   [Emacs. Работа с текстом]({{< relref "../notes/public/2025/20250127T211000--emacs_работа_с_текстом.md" >}})
 -   Позволяет перемещать строки текста.
 -   Подключение:
     ```emacs-lisp
@@ -6001,7 +5999,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 146:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка:
     ```emacs-lisp
@@ -6068,7 +6066,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 150:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка:
     ```emacs-lisp
@@ -6100,7 +6098,7 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">25.6.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     (desire 'markdown-mode)
     ```
@@ -6112,7 +6110,7 @@ slug: "emacs-desire-configuration"
 
 1.  lsp-mode
 
-    -   [Emacs. LSP для Markdown]({{< relref "2025-08-11--emacs-lsp-markdown" >}})
+    -   [Emacs. LSP для Markdown]({{< relref "../notes/public/2025/20250811T135900--emacs_lsp_для_markdown.md" >}})
     -   Файл: `packages/markdown-mode/lsp-mode.ecf`
         ```emacs-lisp
         ;;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
@@ -6134,7 +6132,7 @@ slug: "emacs-desire-configuration"
 
 2.  eglot
 
-    -   [Emacs. LSP для Markdown]({{< relref "2025-08-11--emacs-lsp-markdown" >}})
+    -   [Emacs. LSP для Markdown]({{< relref "../notes/public/2025/20250811T135900--emacs_lsp_для_markdown.md" >}})
     -   Файл: `packages/markdown-mode/eglot.ecf`
         ```emacs-lisp
         ;;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
@@ -6156,14 +6154,14 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">25.7.1</span> Оглавление pdf {#оглавление-pdf}
 
--   [Emacs. Пакет doc-toc]({{< relref "2025-05-10--emacs-package-doc-toc" >}})
+-   [Emacs. Пакет doc-toc]({{< relref "../notes/public/2025/20250510T141500--emacs_пакет_doc_toc.md" >}})
 -   Подключение:
     ```emacs-lisp
     (desire 'doc-toc)
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 152:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Предварительные настройки:
     ```emacs-lisp
@@ -6203,14 +6201,14 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">25.7.2</span> Метаданные pdf {#метаданные-pdf}
 
--   [Emacs. Пакет pdf-meta-edit]({{< relref "2025-06-15--emacs-pdf-meta-edit" >}})
+-   [Emacs. Пакет pdf-meta-edit]({{< relref "../notes/public/2025/20250615T193100--emacs_пакет_pdf_meta_edit.md" >}})
 -   Подключение:
     ```emacs-lisp
     (desire 'pdf-meta-edit)
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 155:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Предварительные настройки:
     ```emacs-lisp
@@ -6252,7 +6250,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 158:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 -   Подключение doc-toc:
@@ -6297,7 +6295,7 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">25.8.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     ;;;; Quarto mode
     (desire 'quarto-mode)
@@ -6329,7 +6327,7 @@ slug: "emacs-desire-configuration"
 
 1.  lsp-mode
 
-    -   [Emacs. LSP для Markdown]({{< relref "2025-08-11--emacs-lsp-markdown" >}})
+    -   [Emacs. LSP для Markdown]({{< relref "../notes/public/2025/20250811T135900--emacs_lsp_для_markdown.md" >}})
     -   Файл: `packages/quarto-mode/lsp-mode.ecf`
         ```emacs-lisp
         ;;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
@@ -6351,7 +6349,7 @@ slug: "emacs-desire-configuration"
 
 2.  eglot
 
-    -   [Emacs. LSP для Markdown]({{< relref "2025-08-11--emacs-lsp-markdown" >}})
+    -   [Emacs. LSP для Markdown]({{< relref "../notes/public/2025/20250811T135900--emacs_lsp_для_markdown.md" >}})
     -   Файл: `packages/markdown-mode/eglot.ecf`
         ```emacs-lisp
         ;;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
@@ -6370,7 +6368,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">25.9</span> calibredb {#calibredb}
 
--   Клиент для Calibre (см. [Каталогизатор книг Calibre]({{< relref "2025-02-04--calibre-book-cataloger" >}})).
+-   Клиент для Calibre (см. [Каталогизатор книг Calibre]({{< relref "../notes/public/2025/20250204T190900--каталогизатор_книг_calibre.md" >}})).
 -   <https://github.com/chenyanming/calibredb.el>
 -   Подключение:
     ```emacs-lisp
@@ -6378,7 +6376,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 160:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка:
     ```emacs-lisp
@@ -6479,18 +6477,18 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 166:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
 ### <span class="section-num">26.1</span> pomm {#pomm}
 
--   [Emacs. Метод pomodoro]({{< relref "2025-01-16--emacs-pomodoro-method" >}})
+-   [Emacs. Метод pomodoro]({{< relref "../notes/public/2025/20250116T173000--emacs_метод_pomodoro.md" >}})
 
 
 #### <span class="section-num">26.1.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     (desire 'pomm)
     ```
@@ -6652,7 +6650,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 167:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
@@ -6701,20 +6699,20 @@ slug: "emacs-desire-configuration"
 
 ## <span class="section-num">28</span> Инфраструктура Org-mode {#инфраструктура-org-mode}
 
--   [Org-mode]({{< relref "2021-10-14-org-mode" >}})
+-   [Org-mode]({{< relref "../notes/public/2021/20211014181100-org_mode.md" >}})
 -   Конфигурация для `org-mode`:
     ```emacs-lisp
     ;;;; Org-mode
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 172:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
 ### <span class="section-num">28.1</span> Babel {#babel}
 
--   [Emacs. Org Babel]({{< relref "2022-10-15-emacs-org-babel" >}})
+-   [Emacs. Org Babel]({{< relref "../notes/public/2022/20221015212100-emacs_org_babel.md" >}})
 -   Общие настройки babel:
     ```emacs-lisp
     ;;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
@@ -6854,7 +6852,7 @@ slug: "emacs-desire-configuration"
 
 1.  Подключение
 
-    -   Файл: `rc.packages.el`
+    -   Файл: `packages.ecf`
         ```emacs-lisp
         ;; (desire 'org-superstar)
         ```
@@ -6891,18 +6889,18 @@ slug: "emacs-desire-configuration"
 ```
 <div class="src-block-caption">
   <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 179:</span>
-  rc.packages.el
+  packages.ecf
 </div>
 
 
 ### <span class="section-num">28.4</span> org-transclusion {#org-transclusion}
 
--   [Emacs. Org-transclusion]({{< relref "2025-12-30--emacs-org-transclusion" >}})
+-   [Emacs. Org-transclusion]({{< relref "../notes/public/2025/20251230T144300--emacs_org_transclusion.md" >}})
 
 
 #### <span class="section-num">28.4.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
 
 <!--listend-->
 
@@ -7022,7 +7020,7 @@ slug: "emacs-desire-configuration"
 ```
 <div class="src-block-caption">
   <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 180:</span>
-  rc.packages.el
+  packages.ecf
 </div>
 
 
@@ -7034,7 +7032,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 181:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка:
     ```emacs-lisp
@@ -7125,12 +7123,12 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">28.7</span> org-habit-ng {#org-habit-ng}
 
--   [Org-mode. Пакет org-habit-ng]({{< relref "2026-01-28--org-mode-org-habit-ng" >}})
+-   [Org-mode. Пакет org-habit-ng]({{< relref "../notes/public/2026/20260128T210700--org_mode_пакет_org_habit_ng.md" >}})
 
 
 #### <span class="section-num">28.7.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     (desire 'org-habit-ng)
     ```
@@ -7195,12 +7193,12 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">28.8</span> org-window-habit {#org-window-habit}
 
--   [Org-mode. Пакет org-window-habit]({{< relref "2026-03-01--org-mode-org-window-habit" >}})
+-   [Org-mode. Пакет org-window-habit]({{< relref "../notes/public/2026/20260301T171600--org_mode_пакет_org_window_habit.md" >}})
 
 
 #### <span class="section-num">28.8.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     ;; (desire 'org-window-habit)
     ```
@@ -7255,12 +7253,12 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">28.9</span> org-gtd {#org-gtd}
 
--   [Emacs. Пакеты. Org-gtd]({{< relref "2023-07-31-emacs-packages-org-gtd" >}})
+-   [Emacs. Пакеты. Org-gtd]({{< relref "../notes/public/2023/20230731182400-emacs_пакеты_org_gtd.md" >}})
 
 
 #### <span class="section-num">28.9.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     ;;;; GTD
     (desire 'org-gtd)
@@ -7579,20 +7577,20 @@ slug: "emacs-desire-configuration"
 ```
 <div class="src-block-caption">
   <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 186:</span>
-  rc.packages.el
+  packages.ecf
 </div>
 
 
 ### <span class="section-num">28.11</span> org-download {#org-download}
 
--   [Emacs. Пакет org-download]({{< relref "2025-05-19--emacs-org-download" >}})
+-   [Emacs. Пакет org-download]({{< relref "../notes/public/2025/20250519T154900--emacs_пакет_org_download.md" >}})
 -   Объявление пакета:
     ```emacs-lisp
     (desire 'org-download)
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 187:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Подключение пакета:
     ```emacs-lisp
@@ -7722,7 +7720,7 @@ slug: "emacs-desire-configuration"
 ### <span class="section-num">28.12</span> org-mode {#org-mode}
 
 -   Собственно org-mode.
--   [Org-mode]({{< relref "2021-10-14-org-mode" >}})
+-   [Org-mode]({{< relref "../notes/public/2021/20211014181100-org_mode.md" >}})
 
 
 #### <span class="section-num">28.12.1</span> Подключение {#подключение}
@@ -7737,7 +7735,7 @@ slug: "emacs-desire-configuration"
 ```
 <div class="src-block-caption">
   <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 193:</span>
-  rc.packages.el
+  packages.ecf
 </div>
 
 
@@ -7848,7 +7846,7 @@ slug: "emacs-desire-configuration"
 ;; (advice-add 'org-export-output-file-name :around #'org-export-output-file-name-modified)
 ```
 
--   [Org-mode. Экспорт ссылок на видео в Hugo]({{< relref "2025-07-03--org-mode-video-export-hugo" >}})
+-   [Org-mode. Экспорт ссылок на видео в Hugo]({{< relref "../notes/public/2025/20250703T203000--org_mode_экспорт_ссылок_на_видео_в_hugo.md" >}})
 
 <!--listend-->
 
@@ -7979,7 +7977,7 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">28.12.8</span> Предпросмотр LaTeX {#предпросмотр-latex}
 
--   [Org-mode. Предпросмотр TeX]({{< relref "2024-01-06-org-mode-latex-preview" >}})
+-   [Org-mode. Предпросмотр TeX]({{< relref "../notes/public/2024/20240106193800-org_mode_предпросмотр_tex.md" >}})
     ```emacs-lisp
     ;;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
     ;;; Previewing LaTeX fragments
@@ -8077,7 +8075,7 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">28.12.9</span> Преобразование markdown ←→ org через буфер обмена {#преобразование-markdown-org-через-буфер-обмена}
 
--   [Emacs. Markdown в Org с помощью буфера обмена]({{< relref "2026-01-02--emacs-markdown-org-clipboard" >}})
+-   [Emacs. Markdown в Org с помощью буфера обмена]({{< relref "../notes/public/2026/20260102T202700--emacs_markdown_в_org_с_помощью_буфера_обмена.md" >}})
 -   Файл: `packages/org/desire.ecd/markdown-org-clipboard.ecf`
     ```emacs-lisp
     ;;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
@@ -8123,7 +8121,7 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">29.1.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     (desire 'vulpea-journal)
     ```
@@ -8262,7 +8260,7 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">29.2.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     (desire 'vulpea)
     ```
@@ -8465,12 +8463,12 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">30.1</span> org-workbench {#org-workbench}
 
--   [Emacs. Пакет org-workbench]({{< relref "2026-02-28--emacs-org-workbench" >}})
+-   [Emacs. Пакет org-workbench]({{< relref "../notes/public/2026/20260228T203800--emacs_пакет_org_workbench.md" >}})
 
 
 #### <span class="section-num">30.1.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     (desire 'org-workbench :recipe '(:fetcher github :repo "yibie/org-workbench" :branch "main"))
     ```
@@ -8552,7 +8550,7 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">30.2.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
 
 <!--listend-->
 
@@ -8624,12 +8622,12 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">30.3</span> folgezett {#folgezett}
 
--   [Нумерация Folgezettel]({{< relref "2025-02-08--folgezettel-numbering" >}})
+-   [Нумерация Folgezettel]({{< relref "../notes/public/2025/20250208T161600--нумерация_folgezettel.md" >}})
 
 
 #### <span class="section-num">30.3.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
 
 <!--listend-->
 
@@ -8747,7 +8745,7 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">30.4.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
 
 <!--listend-->
 
@@ -8763,7 +8761,7 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">30.5.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     (desire 'magit-section)
     (desire 'org-roam)
@@ -8892,7 +8890,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">30.6</span> Org-roam-dailies {#org-roam-dailies}
 
--   [Org-roam. Daily notes]({{< relref "2025-06-08--org-roam-daily-notes" >}})
+-   [Org-roam. Daily notes]({{< relref "../notes/public/2025/20250608T192100--org_roam_daily_notes.md" >}})
 -   Загрузка.
 -   Файл: `packages/org-roam/desire.ecd/dailies.ecf`
     ```emacs-lisp
@@ -8966,7 +8964,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">30.7</span> org-daily-reflection {#org-daily-reflection}
 
--   [Emacs. Пакет org-daily-reflection]({{< relref "2025-06-06--emacs-org-daily-reflection" >}})
+-   [Emacs. Пакет org-daily-reflection]({{< relref "../notes/public/2025/20250606T204800--emacs_пакет_org_daily_reflection.md" >}})
 -   Загрузка.
     ```emacs-lisp
     ;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
@@ -8988,14 +8986,14 @@ slug: "emacs-desire-configuration"
 
 ## <span class="section-num">31</span> Заметочники {#заметочники}
 
--   [Emacs. Персональная база знаний]({{< relref "2023-11-07-emacs-personal-knowledge-base" >}})
+-   [Emacs. Персональная база знаний]({{< relref "../notes/public/2023/20231107155400-emacs_персональная_база_знании.md" >}})
 -   Разные заметочники:
     ```emacs-lisp
     ;;; Notes
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 205:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
@@ -9017,7 +9015,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">32.1</span> Диаграммы Ганта {#диаграммы-ганта}
 
--   [Emacs. Диаграммы Ганта]({{< relref "2024-12-10-emacs-gantt-charts" >}})
+-   [Emacs. Диаграммы Ганта]({{< relref "../notes/public/2024/20241210170100-emacs_диаграммы_ганта.md" >}})
 
 
 #### <span class="section-num">32.1.1</span> org-gantt-mode {#org-gantt-mode}
@@ -9028,7 +9026,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 206:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка пакета:
     ```emacs-lisp
@@ -9056,7 +9054,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 208:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка пакета:
     ```emacs-lisp
@@ -9341,12 +9339,12 @@ slug: "emacs-desire-configuration"
 
 ## <span class="section-num">36</span> Организация рабочего пространства {#организация-рабочего-пространства}
 
--   [Emacs. Управление рабочим пространством]({{< relref "2026-02-20--emacs-managing-workspaces" >}})
+-   [Emacs. Управление рабочим пространством]({{< relref "../notes/public/2026/20260220T142300--emacs_управление_рабочим_пространством.md" >}})
 
 
 ### <span class="section-num">36.1</span> one-tab-per-project {#one-tab-per-project}
 
--   [Emacs. Пакет otpp]({{< relref "2025-02-03--emacs-otpp" >}})
+-   [Emacs. Пакет otpp]({{< relref "../notes/public/2025/20250203T195700--emacs_пакет_otpp.md" >}})
 -   Автоматическое создание вкладки для каждого проекта, обеспечивающее управление рабочим пространством на основе панели вкладок для Emacs.
 -   <https://github.com/abougouffa/one-tab-per-project>
 -   Подключение пакета:
@@ -9355,7 +9353,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 211:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Предварительные настройки:
     ```emacs-lisp
@@ -9437,12 +9435,12 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">36.3</span> tabspaces {#tabspaces}
 
--   [Emacs. Пакет Tabspaces]({{< relref "2026-02-20--emacs-tabspaces" >}})
+-   [Emacs. Пакет Tabspaces]({{< relref "../notes/public/2026/20260220T142900--emacs_пакет_tabspaces.md" >}})
 
 
 #### <span class="section-num">36.3.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     (desire 'tabspaces)
     ```
@@ -9545,7 +9543,7 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">36.4.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     ;; (desire 'bufler)
     ```
@@ -9765,7 +9763,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 216:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Подготовка:
     ```emacs-lisp
@@ -9876,7 +9874,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 222:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
@@ -9885,7 +9883,7 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">37.4.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     (desire 'project-x)
     ```
@@ -9974,12 +9972,12 @@ slug: "emacs-desire-configuration"
 ### <span class="section-num">39.1</span> browse-url {#browse-url}
 
 -   Настройка программы для открытия html.
--   [Emacs. Поддержка броузеров]({{< relref "2026-05-15--emacs-browser-support" >}})
+-   [Emacs. Поддержка броузеров]({{< relref "../notes/public/2026/20260515T172200--emacs_поддержка_броузеров.md" >}})
 
 
 #### <span class="section-num">39.1.1</span> Подключение {#подключение}
 
--   Файл: `rc.packages.el`
+-   Файл: `packages.ecf`
     ```emacs-lisp
     (desire 'browse-url)
     ```
@@ -10054,7 +10052,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 223:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Использование интерфейса transient:
     ```emacs-lisp
@@ -10116,25 +10114,14 @@ slug: "emacs-desire-configuration"
 ## <span class="section-num">42</span> Мессенджеры {#мессенджеры}
 
 ```emacs-lisp
-(desire 'telega)
+;; (desire 'telega)
 ```
 
 
 ## <span class="section-num">43</span> Отложенное чтение {#отложенное-чтение}
 
 
-### <span class="section-num">43.1</span> Pocket reader {#pocket-reader}
-
--   [Emacs. Pocket reader]({{< relref "2023-09-06-emacs_pocket_reader" >}})
-
-<!--listend-->
-
-```emacs-lisp
-(desire 'pocket-reader)
-```
-
-
-### <span class="section-num">43.2</span> Wallabag {#wallabag}
+### <span class="section-num">43.1</span> Wallabag {#wallabag}
 
 -   Подключение пакета:
     ```emacs-lisp
@@ -10142,7 +10129,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 225:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Начальные настройки:
     ```emacs-lisp
@@ -10206,7 +10193,7 @@ slug: "emacs-desire-configuration"
     </div>
 
 
-#### <span class="section-num">43.2.1</span> Интеграция с elfeed {#интеграция-с-elfeed}
+#### <span class="section-num">43.1.1</span> Интеграция с elfeed {#интеграция-с-elfeed}
 
 -   Подгружаем `wallabag`.
 
@@ -10239,16 +10226,16 @@ slug: "emacs-desire-configuration"
 ```
 
 
-### <span class="section-num">43.3</span> Elfeed {#elfeed}
+### <span class="section-num">43.2</span> Elfeed {#elfeed}
 
--   [Emacs. Чтение rss. Elfeed]({{< relref "2025-06-02--emacs-rss-elfeed" >}})
+-   [Emacs. Чтение rss. Elfeed]({{< relref "../notes/public/2025/20250602T154400--emacs_чтение_rss_elfeed.md" >}})
     Объявление:
     ```emacs-lisp
     (desire 'elfeed)
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 230:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Подключение:
     ```emacs-lisp
@@ -10306,7 +10293,7 @@ slug: "emacs-desire-configuration"
     </div>
 
 
-### <span class="section-num">43.4</span> Elfeed-protocol {#elfeed-protocol}
+### <span class="section-num">43.3</span> Elfeed-protocol {#elfeed-protocol}
 
 -   Поддержка серверов rss:
 
@@ -10358,7 +10345,7 @@ slug: "emacs-desire-configuration"
 </div>
 
 
-#### <span class="section-num">43.4.1</span> Fever протокол {#fever-протокол}
+#### <span class="section-num">43.3.1</span> Fever протокол {#fever-протокол}
 
 ```emacs-lisp
 ;;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
@@ -10410,7 +10397,7 @@ slug: "emacs-desire-configuration"
 ```
 
 
-#### <span class="section-num">43.4.2</span> Персональные настройки {#персональные-настройки}
+#### <span class="section-num">43.3.2</span> Персональные настройки {#персональные-настройки}
 
 ```emacs-lisp
 ;;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
@@ -10493,7 +10480,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">45.1</span> Начало {#начало}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;; Different program modes {{{
     ```
@@ -10501,8 +10488,8 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">45.2</span> Пакет csv-mode {#пакет-csv-mode}
 
--   [Emacs. cvs-mode]({{< relref "2024-09-04-emacs-cvs-mode" >}})
--   Файл `rc.packages.el`:
+-   [Emacs. cvs-mode]({{< relref "../notes/public/2024/20240904111600-emacs_cvs_mode.md" >}})
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;; csv-mode
     (desire 'csv-mode)
@@ -10545,14 +10532,14 @@ slug: "emacs-desire-configuration"
 ### <span class="section-num">45.3</span> Поддержка ebuild-файлов {#поддержка-ebuild-файлов}
 
 -   Сайт: <https://wiki.gentoo.org/wiki/Project:Emacs>
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;; Ebuild files
     (desire 'ebuild-mode :recipe '(:fetcher github :repo "emacsmirror/ebuild-mode" :branch "master"))
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 238:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Настроим загрузку:
     ```emacs-lisp
@@ -10609,14 +10596,14 @@ slug: "emacs-desire-configuration"
 #### <span class="section-num">45.4.1</span> Редактирование файлов Asymptote {#редактирование-файлов-asymptote}
 
 -   Поддержка редактирования файлов Asymptote.
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;; Asymptote
     (desire 'asy-mode :recipe '(:fetcher github :repo "vectorgraphics/asymptote" :branch "master" :files ("base/asy-mode.el")))
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 240:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Конфигурационный файл:
     ```emacs-lisp
@@ -10663,14 +10650,14 @@ slug: "emacs-desire-configuration"
 ### <span class="section-num">45.5</span> kmonad-файлы {#kmonad-файлы}
 
 -   Поддержка синтаксиса конфигурационных файлов kmonad.
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;; kbd-mode
     ;; (desire 'kbd-mode :recipe '(:fetcher github :repo "kmonad/kbd-mode" :branch "master"))
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 243:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Конфигурационный файл:
     ```emacs-lisp
@@ -10705,7 +10692,7 @@ slug: "emacs-desire-configuration"
 
 1.  Подключение
 
-    -   Файл: `rc.packages.el`
+    -   Файл: `packages.ecf`
 
     <!--listend-->
 
@@ -10964,7 +10951,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 245:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Настройка пакета:
     ```emacs-lisp
@@ -11015,7 +11002,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">45.9</span> Конец {#конец}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;;}}}
     ```
@@ -11023,12 +11010,12 @@ slug: "emacs-desire-configuration"
 
 ## <span class="section-num">46</span> Редактирование текста в броузере {#редактирование-текста-в-броузере}
 
--   [Emacs. Редактирование текста в броузере]({{< relref "2024-08-28-emacs-edit-text-area-browser" >}})
+-   [Emacs. Редактирование текста в броузере]({{< relref "../notes/public/2024/20240828210100-emacs_редактирование_текста_в_броузере.md" >}})
 
 
 ### <span class="section-num">46.1</span> Начало {#начало}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;; Edit text areas in browsers {{{
     ```
@@ -11036,7 +11023,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">46.2</span> Edit with Emacs {#edit-with-emacs}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     (desire 'edit-server)
     ```
@@ -11060,7 +11047,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">46.3</span> Ghost Text {#ghost-text}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;; (desire 'atomic-chrome)
     ```
@@ -11096,7 +11083,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">46.4</span> Конец {#конец}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;;}}}
     ```
@@ -11104,7 +11091,7 @@ slug: "emacs-desire-configuration"
 
 ## <span class="section-num">47</span> Навигация по файлам {#навигация-по-файлам}
 
--   [Emacs. Просмотр каталогов]({{< relref "2021-10-03-emacs-directory-browsing" >}})
+-   [Emacs. Просмотр каталогов]({{< relref "../notes/public/2021/20211003202500-emacs_просмотр_каталогов.md" >}})
 
 
 ### <span class="section-num">47.1</span> dired {#dired}
@@ -11112,7 +11099,7 @@ slug: "emacs-desire-configuration"
 
 #### <span class="section-num">47.1.1</span> dired {#dired}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;; Dired {{{
 
@@ -11140,14 +11127,14 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 247:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 
 
 ### <span class="section-num">47.2</span> Neotree {#neotree}
 
--   [Emacs. Neotree]({{< relref "2022-03-23-emacs-neotree" >}})
--   Файл `rc.packages.el`:
+-   [Emacs. Neotree]({{< relref "../notes/public/2022/20220323185200-emacs_neotree.md" >}})
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;; (desire 'neotree)
     ```
@@ -11155,12 +11142,12 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">47.3</span> Treemacs {#treemacs}
 
--   [Emacs. Пакет treemacs]({{< relref "2025-01-20--emacs-treemacs" >}})
+-   [Emacs. Пакет treemacs]({{< relref "../notes/public/2025/20250120T090900--emacs_пакет_treemacs.md" >}})
 
 
 #### <span class="section-num">47.3.1</span> Подключение {#подключение}
 
--   Файл `rc.packages.el`
+-   Файл `packages.ecf`
     ```emacs-lisp
     (desire 'treemacs)
     ```
@@ -11393,7 +11380,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">48.1</span> Начало {#начало}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;; Text navigation {{{
     ```
@@ -11402,12 +11389,12 @@ slug: "emacs-desire-configuration"
 ### <span class="section-num">48.2</span> line-reminder {#line-reminder}
 
 -   Line annotation for changed and saved lines: <https://github.com/emacs-vs/line-reminder>
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;; Line annotation for changed and saved lines
     (desire 'line-reminder)
     ```
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;; -*- mode: emacs-lisp; lexical-binding: t; coding: utf-8-unix; -*-
     ;;; Line annotation for changed and saved lines
@@ -11429,7 +11416,7 @@ slug: "emacs-desire-configuration"
 
 ### <span class="section-num">48.3</span> Конец {#конец}
 
--   Файл `rc.packages.el`:
+-   Файл `packages.ecf`:
     ```emacs-lisp
     ;;;}}}
     ```
@@ -11447,7 +11434,7 @@ slug: "emacs-desire-configuration"
     ```
     <div class="src-block-caption">
       <span class="src-block-number">&#1056;&#1072;&#1089;&#1087;&#1077;&#1095;&#1072;&#1090;&#1082;&#1072; 248:</span>
-      rc.packages.el
+      packages.ecf
     </div>
 -   Загрузка:
     ```emacs-lisp
@@ -11496,7 +11483,7 @@ slug: "emacs-desire-configuration"
 
 ## <span class="section-num">50</span> Финализирование {#финализирование}
 
--   Финализируем файл `rc.packages.el`:
+-   Финализируем файл `packages.ecf`:
     ```emacs-lisp
-    ;;; rc.packages.el ends here
+    ;;; packages.ecf ends here
     ```

@@ -2,7 +2,7 @@
 title: "Система LaTeX"
 author: ["Dmitry S. Kulyabov"]
 date: 2024-01-01T20:52:00+03:00
-lastmod: 2026-08-19T21:26:00+03:00
+lastmod: 2026-11-10T20:45:00+03:00
 tags: ["MOC", "tex", "latex"]
 categories: ["computer-science"]
 draft: false
@@ -19,83 +19,88 @@ slug: "latex"
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
 
-## <span class="section-num">2</span> Создание пакетов {#создание-пакетов}
+## <span class="section-num">2</span> Форматы {#форматы}
 
--   [LaTeX. Формат пакета dtx]({{< relref "2024-09-22-latex-dtx-format" >}})
-
-
-## <span class="section-num">3</span> Тонкости набора {#тонкости-набора}
+-   [LaTeX. Выходные форматы]({{< relref "../notes/public/2026/20261110T204300--latex_выходные_форматы.md" >}})
 
 
-### <span class="section-num">3.1</span> Тонкости набора {#тонкости-набора}
+## <span class="section-num">3</span> Создание пакетов {#создание-пакетов}
 
--   [LaTeX. Пакет extdash]({{< relref "2025-06-27--latex-extdash" >}})
-
-
-### <span class="section-num">3.2</span> Листинги {#листинги}
-
--   [LaTeX. Пакет minted]({{< relref "2024-11-05-latex-minted" >}})
--   [LaTeX. Греческие буквы в листингах]({{< relref "2022-07-15-latex-greek-letters-listings" >}})
+-   [LaTeX. Формат пакета dtx]({{< relref "../notes/public/2024/20240922161900-latex_формат_пакета_dtx.md" >}})
 
 
-### <span class="section-num">3.3</span> Математика {#математика}
-
--   [Правила ISO для набора математики]({{< relref "2021-01-05-iso-rules-typing-mathematics" >}})
--   [LaTeX. Пакет unicode-math]({{< relref "2025-07-11--latex-unicode-math" >}})
--   [LaTeX. Примеры набора математики]({{< relref "2026-01-29--latex-examples-mathematical-typesetting" >}})
--   [LaTeX. Пакет siunitx]({{< relref "2026-03-06--latex-siunitx" >}})
--   [LaTeX. Пакет derivative]({{< relref "2026-07-25--latex-derivative-package" >}})
--   [LaTeX. Пакет physics3]({{< relref "2026-07-25--latex-physics3-package" >}})
+## <span class="section-num">4</span> Тонкости набора {#тонкости-набора}
 
 
-### <span class="section-num">3.4</span> Символы {#символы}
+### <span class="section-num">4.1</span> Тонкости набора {#тонкости-набора}
 
--   [LaTeX. Греческие буквы в листингах]({{< relref "2022-07-15-latex-greek-letters-listings" >}})
-
-
-### <span class="section-num">3.5</span> Форматы {#форматы}
-
--   [LaTeX. Форматирование телефонных номеров]({{< relref "2024-10-31-latex-formatting-phone-numbers" >}})
+-   [LaTeX. Пакет extdash]({{< relref "../notes/public/2025/20250627T201500--latex_пакет_extdash.md" >}})
 
 
-### <span class="section-num">3.6</span> Типы публикаций {#типы-публикаций}
+### <span class="section-num">4.2</span> Листинги {#листинги}
 
--   [LaTeX. Авторы и аффилиации в статьях]({{< relref "2025-01-07--latex-authors-affiliations-articles" >}})
--   [LaTeX. Презентации. Beamer]({{< relref "2025-11-20--latex-presentations-beamer" >}})
-
-
-### <span class="section-num">3.7</span> Таблицы {#таблицы}
-
--   [LaTeX. Набор таблиц]({{< relref "2025-03-10--latex-tables-typeset" >}})
+-   [LaTeX. Пакет minted]({{< relref "../notes/public/2024/20241105120700-latex_пакет_minted.md" >}})
+-   [LaTeX. Греческие буквы в листингах]({{< relref "../notes/public/2022/20220715162000-latex_греческие_буквы_в_листингах.md" >}})
 
 
-### <span class="section-num">3.8</span> Организация работы {#организация-работы}
+### <span class="section-num">4.3</span> Математика {#математика}
 
--   [LaTeX. Использование git]({{< relref "2025-03-23--latex-git-workflow" >}})
-
-
-### <span class="section-num">3.9</span> Структура документа {#структура-документа}
-
--   [LaTeX. Гиперссылки]({{< relref "2025-05-08--latex-hyperref" >}})
--   [LaTeX. Перекрёстные ссылки]({{< relref "2025-05-30--latex-cross-referencing" >}})
--   [LaTeX. Титульная страница]({{< relref "2026-01-31--latex-title-page" >}})
+-   [Правила ISO для набора математики]({{< relref "../notes/public/2021/20210105145900-правила_iso_для_набора_математики.md" >}})
+-   [LaTeX. Пакет unicode-math]({{< relref "../notes/public/2025/20250711T202600--latex_пакет_unicode_math.md" >}})
+-   [LaTeX. Примеры набора математики]({{< relref "../notes/public/2026/20260129T172600--latex_примеры_набора_математики.md" >}})
+-   [LaTeX. Пакет siunitx]({{< relref "../notes/public/2026/20260306T213900--latex_пакет_siunitx.md" >}})
+-   [LaTeX. Пакет derivative]({{< relref "../notes/public/2026/20260725T202400--latex_пакет_derivative.md" >}})
+-   [LaTeX. Пакет physics3]({{< relref "../notes/public/2026/20260725T212400--latex_пакет_physics3.md" >}})
 
 
-### <span class="section-num">3.10</span> Сборка больших документов {#сборка-больших-документов}
+### <span class="section-num">4.4</span> Символы {#символы}
 
--   [LaTeX. Пакет pdfpages]({{< relref "2025-05-04--latex-pdfpages" >}})
--   [LaTeX. Пакет pax]({{< relref "2025-05-04--latex-pax" >}})
--   [LaTeX. Утилита latexmk]({{< relref "2025-07-12--latex-latexmk" >}})
+-   [LaTeX. Греческие буквы в листингах]({{< relref "../notes/public/2022/20220715162000-latex_греческие_буквы_в_листингах.md" >}})
 
 
-## <span class="section-num">4</span> Поддержка языков {#поддержка-языков}
+### <span class="section-num">4.5</span> Форматы {#форматы}
 
--   [LaTeX. babel vs polyglossia]({{< relref "2022-07-25-latex-babel-polyglossia" >}})
+-   [LaTeX. Форматирование телефонных номеров]({{< relref "../notes/public/2024/20241031155900-latex_форматирование_телефонных_номеров.md" >}})
 
 
-## <span class="section-num">5</span> Подготовка публикаций {#подготовка-публикаций}
+### <span class="section-num">4.6</span> Типы публикаций {#типы-публикаций}
 
--   [LaTeX. Шаблоны публикаций. Elsevier]({{< relref "2021-07-03-latex-publication-templates-elsevier" >}})
--   [LaTeX. Класс статьи quantumarticle]({{< relref "2025-01-07--latex-class-quantumarticle" >}})
--   [LaTeX. Классы для публикаций]({{< relref "2025-05-08--latex-classes-publications" >}})
--   [LaTeX. Классы для резюме]({{< relref "2026-07-16--latex-classes-cv" >}})
+-   [LaTeX. Авторы и аффилиации в статьях]({{< relref "../notes/public/2025/20250107T210800--latex_авторы_и_аффилиации_в_статьях.md" >}})
+-   [LaTeX. Презентации. Beamer]({{< relref "../notes/public/2025/20251120T183200--latex_презентации_beamer.md" >}})
+
+
+### <span class="section-num">4.7</span> Таблицы {#таблицы}
+
+-   [LaTeX. Набор таблиц]({{< relref "../notes/public/2025/20250310T095600--latex_набор_таблиц.md" >}})
+
+
+### <span class="section-num">4.8</span> Организация работы {#организация-работы}
+
+-   [LaTeX. Использование git]({{< relref "../notes/public/2025/20250323T200000--latex_использование_git.md" >}})
+
+
+### <span class="section-num">4.9</span> Структура документа {#структура-документа}
+
+-   [LaTeX. Гиперссылки]({{< relref "../notes/public/2025/20250508T202200--latex_гиперссылки.md" >}})
+-   [LaTeX. Перекрёстные ссылки]({{< relref "../notes/public/2025/20250530T115200--latex_перекрестные_ссылки.md" >}})
+-   [LaTeX. Титульная страница]({{< relref "../notes/public/2026/20260131T163900--latex_титульная_страница.md" >}})
+
+
+### <span class="section-num">4.10</span> Сборка больших документов {#сборка-больших-документов}
+
+-   [LaTeX. Пакет pdfpages]({{< relref "../notes/public/2025/20250504T202500--latex_пакет_pdfpages.md" >}})
+-   [LaTeX. Пакет pax]({{< relref "../notes/public/2025/20250504T205800--latex_пакет_pax.md" >}})
+-   [LaTeX. Утилита latexmk]({{< relref "../notes/public/2025/20250712T205200--latex_утилита_latexmk.md" >}})
+
+
+## <span class="section-num">5</span> Поддержка языков {#поддержка-языков}
+
+-   [LaTeX. babel vs polyglossia]({{< relref "../notes/public/2022/20220725171000-latex_babel_vs_polyglossia.md" >}})
+
+
+## <span class="section-num">6</span> Подготовка публикаций {#подготовка-публикаций}
+
+-   [LaTeX. Шаблоны публикаций. Elsevier]({{< relref "../notes/public/2021/20210703202600-latex_шаблоны_публикации_elsiever.md" >}})
+-   [LaTeX. Класс статьи quantumarticle]({{< relref "../notes/public/2025/20250107T205300--latex_класс_статьи_quantumarticle.md" >}})
+-   [LaTeX. Классы для публикаций]({{< relref "../notes/public/2025/20250508T205600--latex_классы_для_публикации.md" >}})
+-   [LaTeX. Классы для резюме]({{< relref "../notes/public/2026/20260716T210500--latex_классы_для_резюме.md" >}})

@@ -2,7 +2,7 @@
 title: "Работа с 1С в РУДН"
 author: ["Dmitry S. Kulyabov"]
 date: 2020-12-09T11:35:00+03:00
-lastmod: 2026-09-22T14:14:00+03:00
+lastmod: 2026-11-17T14:33:00+03:00
 tags: ["rudn", "sysadmin"]
 categories: ["computer-science"]
 draft: false
@@ -51,7 +51,7 @@ slug: "working-with-1c-rudn-university"
 
 1.  На веб-сервере
 
-    -   Расположение информационной базы на веб-сервере: <https://vuz.rudn.ru/VUZ_RUDN/>.
+    -   Расположение информационной базы на веб-сервере: <https://vuz.rudn.ru/VUZ_RUDN/ru/>.
 
 <!--list-separator-->
 
@@ -118,6 +118,7 @@ slug: "working-with-1c-rudn-university"
 -   Добавлена возможность обработки задач СЭД 2.1 — прямо в новой системе СЭД РУДН 3.0.
     -   В разделе «Мои задачи» СЭД РУДН 3.0 появился дополнительный список задач из СЭД 2.1 в котором можно полноценно обрабатывать задачи по старым документам.
 -   Создание новых документов в СЭД 2.1 будет запрещено. При этом в СЭД РУДН 3.0 будет доступен весь архив документов.
+-   С <span class="timestamp-wrapper"><span class="timestamp">[2026-11-16 Пн]</span></span> доступ заблокирован.
 
 
 #### <span class="section-num">3.4.2</span> Тонкий клиент {#тонкий-клиент}
@@ -171,9 +172,15 @@ slug: "working-with-1c-rudn-university"
 
 #### <span class="section-num">3.5.2</span> Web-клиент {#web-клиент}
 
--   Ссылка: <https://sed2.rudn.ru/>.
+-   Ссылка: .
 
 
 #### <span class="section-num">3.5.3</span> Мобильное приложение {#мобильное-приложение}
 
 -   Google Play: <https://play.google.com/store/apps/details?id=ru.rudn.sed>
+-   Rustore: <https://www.rustore.ru/catalog/app/ru.rudn.sed>
+
+
+#### <span class="section-num">3.5.4</span> Подключение извне сети Университета {#подключение-извне-сети-университета}
+
+-   Подключение извне корпоративной сети РУДН проводится с помощью VPN Континент ([Настройка vpn-клиента Континент АП]({{< relref "../notes/public/2025/20250205T183200--настроика_vpn_клиента_континент_ап.md" >}})).

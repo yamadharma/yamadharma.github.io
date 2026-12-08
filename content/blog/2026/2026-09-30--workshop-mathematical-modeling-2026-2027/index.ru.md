@@ -2,7 +2,7 @@
 title: "Семинар Математическое моделирование, 2026-2027"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-09-30T19:49:00+03:00
-lastmod: 2026-12-03T19:26:00+03:00
+lastmod: 2026-12-08T22:12:00+03:00
 tags: ["modeling"]
 categories: ["science"]
 draft: false
@@ -289,7 +289,7 @@ The Morgan equation plays important role in the theory of gradient-index lenses,
 -   Kulyabov, D. S.
 -   Doctor of Physical and Mathematical Sciences, Professor, Department of Probability Theory and Cybernetics, Faculty of Physics, Mathematics and Natural Sciences, RUDN University
 
-(Background) In projective geometry, the Cayley–Klein model serves as a unified language for describing both Euclidean and non-Euclidean geometries, with its associated metrics (metrical structures) arising naturally in the classification of homogeneous metric spaces. (Purpose) The aim is to present a classification of geometries—specifically, elliptic, parabolic, and hyperbolic types—based on their metrical structures, and to introduce the corresponding complex number systems. (Methods) A projective model with a fixed quadric (the "absolute") is employed, utilizing the cross-ratio of four points; the type of metric is determined by the signature of the absolute, while points are parameterized using standard complex, dual, and double numbers. (Results) It is demonstrated that the elliptic case corresponds to an imaginary absolute, the parabolic case to a degenerate absolute, and the hyperbolic case to a real absolute. In the plane, this yields nine distinct Cayley–Klein geometries. (Conclusions) A unified geometric-algebraic description of the three types of metrics is presented, which provides a classification of these geometries along with the complex number systems suitable for their description.
+(Background) In projective geometry, the Cayley–Klein model serves as a unified language for describing both Euclidean and non-Euclidean geometries, with its associated metrics (metrical structures) arising naturally in the classification of homogeneous metric spaces. (Purpose) The aim is to present a classification of geometries---specifically, elliptic, parabolic, and hyperbolic types---based on their metrical structures, and to introduce the corresponding complex number systems. (Methods) A projective model with a fixed quadric (the "absolute") is employed, utilizing the cross-ratio of four points; the type of metric is determined by the signature of the absolute, while points are parameterized using standard complex, dual, and double numbers. (Results) It is demonstrated that the elliptic case corresponds to an imaginary absolute, the parabolic case to a degenerate absolute, and the hyperbolic case to a real absolute. In the plane, this yields nine distinct Cayley–Klein geometries. (Conclusions) A unified geometric-algebraic description of the three types of metrics is presented, which provides a classification of these geometries along with the complex number systems suitable for their description.
 
 
 #### <span class="section-num">1.7.3</span> Видео {#видео}
@@ -426,6 +426,55 @@ This material can be used as a template for supporting postgraduate students.
 
 
 #### <span class="section-num">1.10.3</span> Видео {#видео}
+
+{{< tabs "Кулябов Д. С. - Структура научного семинара" >}}
+
+{{< tab "RuTube" >}}{{< rutube 1b16f2199bb3e788cc5ddcbfc102959a >}}{{< /tab >}}
+
+{{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239726 hd=2 >}}{{< /tab >}}
+
+{{< /tabs >}}
+
+
+### <span class="org-todo todo TODO">TODO</span> <span class="section-num">1.11</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-10 Чт&gt;</span></span> Кулябов Д. С. - Структура модельного подхода {#кулябов-д-dot-с-dot-структура-модельного-подхода}
+
+
+#### <span class="section-num">1.11.1</span> Докладчик {#докладчик}
+
+-   Кулябов, Дмитрий Сергеевич
+-   доктор физико-математических наук
+-   профессор кафедры ТВиК
+
+
+#### <span class="section-num">1.11.2</span> Информация {#информация}
+
+-   <https://events.rudn.ru/event/355/>
+-   Структура модельного подхода
+-   Кулябов, Д. С.
+-   д.ф.-м.н., профессор кафедры ТВиК ФФМиЕН РУДН
+
+Предлагается единая схема строения модельного подхода как целостной стратегии построения и использования моделей в научном исследовании.
+Любой модельный подход разложим на две части: операциональную и теоретическую.
+Операциональная часть включает процедуры приготовления системы и измерения и может быть описана в терминах входных и выходных данных; теоретическая часть имеет двухслойную структуру --- модельный слой, задающий собственно исследуемую модель, и слой реализации, описывающий конкретную структуру эволюции системы.
+Слой реализации выступает основным классификационным основанием.
+Дополнительно рассматриваются вторичные классификации внутри реализации.
+Предлагаемая структура позволяет описывать различные модельные стратегии.
+
+---
+
+-   Structure of the model-based approach
+-   Kulyabov, D. S.
+-   Doctor of Physical and Mathematical Sciences, Professor, Department of Probability Theory and Cybernetics, Faculty of Physics, Mathematics and Natural Sciences, RUDN University
+
+A unified framework for the "model-based approach"---conceived as a comprehensive strategy for constructing and employing models in scientific research---is proposed.
+Any model-based approach can be decomposed into two components: the operational and the theoretical.
+The operational component encompasses procedures for preparing the system and conducting measurements, and can be described in terms of input and output data. The theoretical component possesses a two-layered structure: a "model layer," which defines the model under investigation, and an "implementation layer," which describes the specific structure of the system's evolution.
+The implementation layer serves as the primary basis for classification.
+Additionally, secondary classifications within the implementation layer are considered.
+The proposed structure provides a means to describe various model-based strategies.
+
+
+#### <span class="section-num">1.11.3</span> Видео {#видео}
 
 {{< tabs "Кулябов Д. С. - Структура научного семинара" >}}
 

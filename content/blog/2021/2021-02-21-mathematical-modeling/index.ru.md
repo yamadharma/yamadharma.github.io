@@ -2,7 +2,7 @@
 title: "Математическое моделирование"
 author: ["Dmitry S. Kulyabov"]
 date: 2021-02-21T16:33:00+03:00
-lastmod: 2026-12-09T19:16:00+03:00
+lastmod: 2026-12-09T22:02:00+03:00
 tags: ["MOC", "modeling"]
 categories: ["science"]
 draft: false

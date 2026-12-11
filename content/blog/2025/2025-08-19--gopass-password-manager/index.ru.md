@@ -2,7 +2,7 @@
 title: "Менеджер паролей gopass"
 author: ["Dmitry S. Kulyabov"]
 date: 2025-08-19T14:45:00+03:00
-lastmod: 2026-07-27T17:18:00+03:00
+lastmod: 2026-12-11T21:02:00+03:00
 tags: ["sysadmin"]
 categories: ["computer-science"]
 draft: false
@@ -56,7 +56,7 @@ brew install gopass
 
 ### <span class="section-num">2.3</span> Windows {#windows}
 
--   С помощью Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})):
+-   С помощью Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "../2021/20210118112300-пакетныи_менеджер_для_windows_chocolatey.md" >}})):
 
 <!--listend-->
 
@@ -172,4 +172,15 @@ gopass clone git@github.com:yourteam/passwords.git
 
 -   Интеграция менеджера паролей Gopass с Git.
 -   Позволяет безопасно хранить и автоматически подставлять учётные данные (логины, пароли, токены) для работы с Git-репозиториями.
--   [gopass. Интеграция с git]({{< relref "2025-08-19--gopass-integration-git" >}})
+-   [gopass. Интеграция с git]({{< relref "20250819T155600--gopass_интеграция_с_git.md" >}})
+
+
+### <span class="section-num">8.3</span> Passkey {#passkey}
+
+-   [Технология passkey. Реализация passless]({{< relref "../2026/20260704T212000--технология_passkey_реализация_passless.md" >}})
+-   [gopass. Поддержка passkey]({{< relref "../2026/20261211T205900--gopass_поддержка_passkey.md" >}})
+
+
+### <span class="section-num">8.4</span> Secret Service API {#secret-service-api}
+
+-   [gopass. Поддержка Secret Service]({{< relref "../2026/20261211T210200--gopass_поддержка_secret_service.md" >}})

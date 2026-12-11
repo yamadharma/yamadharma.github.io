@@ -2,7 +2,7 @@
 title: "Семинар Математическое моделирование, 2026-2027"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-09-30T19:49:00+03:00
-lastmod: 2026-12-08T22:12:00+03:00
+lastmod: 2026-12-11T15:58:00+03:00
 tags: ["modeling"]
 categories: ["science"]
 draft: false
@@ -436,7 +436,7 @@ This material can be used as a template for supporting postgraduate students.
 {{< /tabs >}}
 
 
-### <span class="org-todo todo TODO">TODO</span> <span class="section-num">1.11</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-10 Чт&gt;</span></span> Кулябов Д. С. - Структура модельного подхода {#кулябов-д-dot-с-dot-структура-модельного-подхода}
+### <span class="org-todo done DONE">DONE</span> <span class="section-num">1.11</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-10 Чт&gt;</span></span> Кулябов Д. С. - Структура модельного подхода {#кулябов-д-dot-с-dot-структура-модельного-подхода}
 
 
 #### <span class="section-num">1.11.1</span> Докладчик {#докладчик}
@@ -476,10 +476,10 @@ The proposed structure provides a means to describe various model-based strategi
 
 #### <span class="section-num">1.11.3</span> Видео {#видео}
 
-{{< tabs "Кулябов Д. С. - Структура научного семинара" >}}
+{{< tabs "Кулябов Д. С. - Структура модельного подхода" >}}
 
-{{< tab "RuTube" >}}{{< rutube 1b16f2199bb3e788cc5ddcbfc102959a >}}{{< /tab >}}
+{{< tab "RuTube" >}}{{< rutube ade429c1c3d6390e53fe9c998e6327ee >}}{{< /tab >}}
 
-{{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239726 hd=2 >}}{{< /tab >}}
+{{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239735 hd=2 >}}{{< /tab >}}
 
 {{< /tabs >}}

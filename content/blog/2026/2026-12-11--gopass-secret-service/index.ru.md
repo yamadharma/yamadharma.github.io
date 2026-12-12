@@ -2,7 +2,7 @@
 title: "gopass. Поддержка Secret Service"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-12-11T21:02:00+03:00
-lastmod: 2026-12-11T21:46:00+03:00
+lastmod: 2026-12-12T21:03:00+03:00
 draft: false
 slug: "gopass-secret-service"
 ---
@@ -151,4 +151,18 @@ gopass. Поддержка Secret Service.
     ```shell
     echo ТЕСТ | secret-tool store --label=t service test app demo
     secret-tool lookup service test app demo
+    ```
+
+
+#### <span class="section-num">2.3.5</span> gpg-agent {#gpg-agent}
+
+-   Использую для хранения ssh и gpg-ключей gpg-agent ([Агент для ключей gpg-agent]({{< relref "../2024/20240823135500-агент_для_ключеи_gpg_agent.md" >}})).
+-   Проверить `pinentry` `~/.gnupg/gpg-agent.conf`.
+-   `pinentry-gnome3` в качестве кэша использует gnome-keyring.
+-   Поэтому может зависать, ожидая его.
+-   Следует заменить pinentry на другую реализацию.
+-   Или отключить кэширование в `~/.gnupg/gpg-agent.conf`, добавив `no-allow-external-cache`.
+-   Перестартуйте агента:
+    ```shell
+    gpgconf --kill gpg-agent
     ```

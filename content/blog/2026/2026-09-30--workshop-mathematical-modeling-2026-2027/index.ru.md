@@ -2,7 +2,7 @@
 title: "Семинар Математическое моделирование, 2026-2027"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-09-30T19:49:00+03:00
-lastmod: 2026-12-11T15:58:00+03:00
+lastmod: 2026-12-12T22:14:00+03:00
 tags: ["modeling"]
 categories: ["science"]
 draft: false
@@ -483,3 +483,55 @@ The proposed structure provides a means to describe various model-based strategi
 {{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239735 hd=2 >}}{{< /tab >}}
 
 {{< /tabs >}}
+
+
+### <span class="org-todo todo TODO">TODO</span> <span class="section-num">1.12</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-17 Чт&gt;</span></span> Кулябов Д. С. - Структура модельного подхода {#кулябов-д-dot-с-dot-структура-модельного-подхода}
+
+
+#### <span class="section-num">1.12.1</span> Докладчик {#докладчик}
+
+-   Кулябов, Дмитрий Сергеевич
+-   доктор физико-математических наук
+-   профессор кафедры ТВиК
+
+
+#### <span class="section-num">1.12.2</span> Информация {#информация}
+
+-   <https://events.rudn.ru/event/355/>
+-   Структура модельного подхода
+-   Кулябов, Д. С.
+-   д.ф.-м.н., профессор кафедры ТВиК ФФМиЕН РУДН
+
+Предлагается единая схема строения модельного подхода как целостной стратегии построения и использования моделей в научном исследовании.
+Любой модельный подход разложим на две части: операциональную и теоретическую.
+Операциональная часть включает процедуры приготовления системы и измерения и может быть описана в терминах входных и выходных данных; теоретическая часть имеет двухслойную структуру --- модельный слой, задающий собственно исследуемую модель, и слой реализации, описывающий конкретную структуру эволюции системы.
+Слой реализации выступает основным классификационным основанием.
+Дополнительно рассматриваются вторичные классификации внутри реализации.
+Предлагаемая структура позволяет описывать различные модельные стратегии.
+
+---
+
+-   Structure of the model-based approach
+-   Kulyabov, D. S.
+-   Doctor of Physical and Mathematical Sciences, Professor, Department of Probability Theory and Cybernetics, Faculty of Physics, Mathematics and Natural Sciences, RUDN University
+
+A unified framework for the "model-based approach"---conceived as a comprehensive strategy for constructing and employing models in scientific research---is proposed.
+Any model-based approach can be decomposed into two components: the operational and the theoretical.
+The operational component encompasses procedures for preparing the system and conducting measurements, and can be described in terms of input and output data. The theoretical component possesses a two-layered structure: a "model layer," which defines the model under investigation, and an "implementation layer," which describes the specific structure of the system's evolution.
+The implementation layer serves as the primary basis for classification.
+Additionally, secondary classifications within the implementation layer are considered.
+The proposed structure provides a means to describe various model-based strategies.
+
+
+#### <span class="section-num">1.12.3</span> Видео {#видео}
+
+{{< tabs "Кулябов Д. С. - Структура модельного подхода" >}}
+
+{{< tab "RuTube" >}}{{< rutube ade429c1c3d6390e53fe9c998e6327ee >}}{{< /tab >}}
+
+{{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239735 hd=2 >}}{{< /tab >}}
+
+{{< /tabs >}}
+
+
+## <span class="section-num">2</span> Семинар Математическое моделирование, 2027-1 {#семинар-математическое-моделирование-2027-1}

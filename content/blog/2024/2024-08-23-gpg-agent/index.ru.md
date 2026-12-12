@@ -2,7 +2,7 @@
 title: "Агент для ключей gpg-agent"
 author: ["Dmitry S. Kulyabov"]
 date: 2024-08-23T13:55:00+03:00
-lastmod: 2025-09-17T15:33:00+03:00
+lastmod: 2026-12-12T09:35:00+03:00
 tags: ["sysadmin", "security"]
 categories: ["computer-science"]
 draft: false

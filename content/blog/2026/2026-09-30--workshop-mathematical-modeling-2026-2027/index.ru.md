@@ -2,7 +2,7 @@
 title: "Семинар Математическое моделирование, 2026-2027"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-09-30T19:49:00+03:00
-lastmod: 2026-12-12T22:14:00+03:00
+lastmod: 2026-12-12T22:31:00+03:00
 tags: ["modeling"]
 categories: ["science"]
 draft: false
@@ -485,7 +485,7 @@ The proposed structure provides a means to describe various model-based strategi
 {{< /tabs >}}
 
 
-### <span class="org-todo todo TODO">TODO</span> <span class="section-num">1.12</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-17 Чт&gt;</span></span> Кулябов Д. С. - Структура модельного подхода {#кулябов-д-dot-с-dot-структура-модельного-подхода}
+### <span class="org-todo todo TODO">TODO</span> <span class="section-num">1.12</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-17 Чт&gt;</span></span> Кулябов Д. С. - Методический разбор паспорта специальности 1.2.2 {#кулябов-д-dot-с-dot-методический-разбор-паспорта-специальности-1-dot-2-dot-2}
 
 
 #### <span class="section-num">1.12.1</span> Докладчик {#докладчик}
@@ -497,41 +497,28 @@ The proposed structure provides a means to describe various model-based strategi
 
 #### <span class="section-num">1.12.2</span> Информация {#информация}
 
--   <https://events.rudn.ru/event/355/>
--   Структура модельного подхода
+-   <https://events.rudn.ru/event/356/>
+-   Методический разбор паспорта специальности 1.2.2
 -   Кулябов, Д. С.
 -   д.ф.-м.н., профессор кафедры ТВиК ФФМиЕН РУДН
 
-Предлагается единая схема строения модельного подхода как целостной стратегии построения и использования моделей в научном исследовании.
-Любой модельный подход разложим на две части: операциональную и теоретическую.
-Операциональная часть включает процедуры приготовления системы и измерения и может быть описана в терминах входных и выходных данных; теоретическая часть имеет двухслойную структуру --- модельный слой, задающий собственно исследуемую модель, и слой реализации, описывающий конкретную структуру эволюции системы.
-Слой реализации выступает основным классификационным основанием.
-Дополнительно рассматриваются вторичные классификации внутри реализации.
-Предлагаемая структура позволяет описывать различные модельные стратегии.
+Предпосылки. Специальность 1.2.2 унаследовала от 05.13.18 концепцию вычислительного эксперимента и триаду «модель---алгоритм---программа», однако в новом паспорте опущены существенные нормы: перечень областей, не входящих в специальность, требование соответствия не менее чем трём пунктам. Триада эксплицирует лишь часть методологического контура, и рецензенты лишены опоры для разграничения моделирования и работ о моделях конкретных предметных областей.
+Цель. Разработать методический разбор паспорта 1.2.2: восстановить утраченные нормы, предложить полную структуру исследования и проверяемые критерии соответствия.
+Методы. Сопоставительный анализ паспортов 1.2.2 и 05.13.18; реконструкция методологии вычислительного эксперимента по работам А. А. Самарского.
+Результаты. Предложена полная структура исследования: обобщённая экспериментальная схема «приготовление--- теория---вычислитель---измерение»: теоретическая часть охватывает содержательную модель и её математическую реализацию, вычислитель внутренне воспроизводит ту же схему. Показано, что триада Самарского есть свёртка этой структуры: содержательная модель и оба измерительных слоя в ней не эксплицированы. Сформулированы критерий разграничения методов и предметных моделей (новизна --- в методах и программной реализации), чек-лист рецензента, требования к комплексу программ.
+Выводы. Восстановленные нормы и структурная схема образуют целостную методическую рамку для экспертизы диссертаций и подготовки авторов.
 
 ---
 
--   Structure of the model-based approach
+-   A methodological analysis of the research field passport 1.2.2
 -   Kulyabov, D. S.
 -   Doctor of Physical and Mathematical Sciences, Professor, Department of Probability Theory and Cybernetics, Faculty of Physics, Mathematics and Natural Sciences, RUDN University
 
-A unified framework for the "model-based approach"---conceived as a comprehensive strategy for constructing and employing models in scientific research---is proposed.
-Any model-based approach can be decomposed into two components: the operational and the theoretical.
-The operational component encompasses procedures for preparing the system and conducting measurements, and can be described in terms of input and output data. The theoretical component possesses a two-layered structure: a "model layer," which defines the model under investigation, and an "implementation layer," which describes the specific structure of the system's evolution.
-The implementation layer serves as the primary basis for classification.
-Additionally, secondary classifications within the implementation layer are considered.
-The proposed structure provides a means to describe various model-based strategies.
-
-
-#### <span class="section-num">1.12.3</span> Видео {#видео}
-
-{{< tabs "Кулябов Д. С. - Структура модельного подхода" >}}
-
-{{< tab "RuTube" >}}{{< rutube ade429c1c3d6390e53fe9c998e6327ee >}}{{< /tab >}}
-
-{{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239735 hd=2 >}}{{< /tab >}}
-
-{{< /tabs >}}
+Background. Field 1.2.2 inherited from 05.13.18 the computational experiment concept and the triad “model---algorithm---program”, yet the new passport omits substantial norms: the list of excluded research areas and the requirement to match at least three passport items. The triad explicates only part of the methodological framework, leaving reviewers without a basis for distinguishing modeling proper from studies on models of specific subject domains.
+Objective. To develop a methodological analysis of the 1.2.2 passport: to restore the lost norms, propose a complete study structure, and formulate verifiable compliance criteria.
+Methods. Comparative analysis of the 1.2.2 and 05.13.18 passports; reconstruction of the computational experiment methodology from the works of A. A. Samarskii.
+Results. A complete study structure is proposed as a generalized experimental scheme “preparation---theory---computer---measurement”: the theoretical part covers a conceptual model and its mathematical representation, while the computer internally reproduces the same scheme. The Samarskii triad is shown to be a contraction of this structure, with the conceptual model and both measurement layers remaining unexplicated. The paper formulates a criterion for distinguishing modeling methods from subject-domain models (novelty lies in methods and software), a reviewer's checklist, and software requirements.
+Conclusion. The restored norms and structural scheme form a coherent methodological framework for dissertation review and author training.
 
 
 ## <span class="section-num">2</span> Семинар Математическое моделирование, 2027-1 {#семинар-математическое-моделирование-2027-1}

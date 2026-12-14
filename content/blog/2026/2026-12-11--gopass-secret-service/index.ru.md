@@ -2,7 +2,7 @@
 title: "gopass. Поддержка Secret Service"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-12-11T21:02:00+03:00
-lastmod: 2026-12-12T21:03:00+03:00
+lastmod: 2026-12-14T08:28:00+03:00
 draft: false
 slug: "gopass-secret-service"
 ---
@@ -161,6 +161,11 @@ gopass. Поддержка Secret Service.
 -   `pinentry-gnome3` в качестве кэша использует gnome-keyring.
 -   Поэтому может зависать, ожидая его.
 -   Следует заменить pinentry на другую реализацию.
+    -   Gentoo:
+        ```shell
+        sudo eselect pinentry list
+        sudo eselect pinentry set pinentry-qt6
+        ```
 -   Или отключить кэширование в `~/.gnupg/gpg-agent.conf`, добавив `no-allow-external-cache`.
 -   Перестартуйте агента:
     ```shell

@@ -56,7 +56,7 @@ brew install gopass
 
 ### <span class="section-num">2.3</span> Windows {#windows}
 
--   С помощью Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey](2021-01-18-package-manager-windows-chocolatey)):
+-   С помощью Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})):
 
 <!--listend-->
 
@@ -172,15 +172,15 @@ gopass clone git@github.com:yourteam/passwords.git
 
 -   Интеграция менеджера паролей Gopass с Git.
 -   Позволяет безопасно хранить и автоматически подставлять учётные данные (логины, пароли, токены) для работы с Git-репозиториями.
--   [gopass. Интеграция с git](2025-08-19--gopass-integration-git)
+-   [gopass. Интеграция с git]({{% relref "2025-08-19--gopass-integration-git" %}})
 
 
 ### <span class="section-num">8.3</span> Passkey {#passkey}
 
--   [Технология passkey. Реализация passless](2026-07-04--passkey-passless)
--   [gopass. Поддержка passkey](2026-12-11--gopass-passkey)
+-   [Технология passkey. Реализация passless]({{% relref "2026-07-04--passkey-passless" %}})
+-   [gopass. Поддержка passkey]({{% relref "2026-12-11--gopass-passkey" %}})
 
 
 ### <span class="section-num">8.4</span> Secret Service API {#secret-service-api}
 
--   [gopass. Поддержка Secret Service](2026-12-11--gopass-secret-service)
+-   [gopass. Поддержка Secret Service]({{% relref "2026-12-11--gopass-secret-service" %}})

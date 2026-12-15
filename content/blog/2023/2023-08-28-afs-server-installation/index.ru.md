@@ -18,7 +18,7 @@ slug: "afs-server-installation"
 
 ## <span class="section-num">1</span> Первоначальная установка {#первоначальная-установка}
 
--   [Rocky Linux. Установка сервера]({{< relref "2022-08-12-rockylinux-server-installation" >}})
+-   [Rocky Linux. Установка сервера]({{% relref "2022-08-12-rockylinux-server-installation" %}})
 
 
 ## <span class="section-num">2</span> Предварительные замечания {#предварительные-замечания}

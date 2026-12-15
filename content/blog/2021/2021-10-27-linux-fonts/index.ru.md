@@ -36,4 +36,4 @@ slug: "linux-fonts"
 
 ## <span class="section-num">2</span> Шрифты для программирования {#шрифты-для-программирования}
 
--   [Моноширинные шрифты]({{< relref "2021-05-21-monospace-fonts" >}})
+-   [Моноширинные шрифты]({{% relref "2021-05-21-monospace-fonts" %}})

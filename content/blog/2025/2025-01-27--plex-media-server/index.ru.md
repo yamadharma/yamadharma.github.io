@@ -25,7 +25,7 @@ Plex Media Server.
 
 ## <span class="section-num">2</span> Настройка {#настройка}
 
--   [Plex Media Server. Соглашения об именовании]({{< relref "2025-01-27--plex-media-server-naming-convention" >}})
+-   [Plex Media Server. Соглашения об именовании]({{% relref "2025-01-27--plex-media-server-naming-convention" %}})
 
 
 ## <span class="section-num">3</span> Дополнения {#дополнения}

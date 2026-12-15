@@ -43,4 +43,4 @@ slug: "emacs-window"
 
 ## <span class="section-num">3</span> Режим Windmove {#режим-windmove}
 
--   [Emacs. Окна. Windmove]({{< relref "2024-10-20-emacs-window-windmove" >}})
+-   [Emacs. Окна. Windmove]({{% relref "2024-10-20-emacs-window-windmove" %}})

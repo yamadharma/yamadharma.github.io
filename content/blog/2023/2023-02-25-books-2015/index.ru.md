@@ -17,8 +17,8 @@ slug: "books-2015"
 
 ## <span class="section-num">1</span> Список книг {#список-книг}
 
--   <span class="timestamp-wrapper"><span class="timestamp">[2015-10-26 Пн 08:47] </span></span> [Бетяев, С. К. (2009): Записки гидродинамика]({{< relref "2015-10-26-betyaev_book_notes-hydrodynamicist_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>].
--   <span class="timestamp-wrapper"><span class="timestamp">[2015-12-13 Вс 19:42] </span></span> [Каганов, М. И. (1998): Школа Ландау: что я о ней думаю]({{< relref "2015-12-13-kaganov_book_landau-school_ru" >}}) [<a href="#citeproc_bib_item_2">2</a>].
+-   <span class="timestamp-wrapper"><span class="timestamp">[2015-10-26 Пн 08:47] </span></span> [Бетяев, С. К. (2009): Записки гидродинамика]({{% relref "2015-10-26-betyaev_book_notes-hydrodynamicist_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>].
+-   <span class="timestamp-wrapper"><span class="timestamp">[2015-12-13 Вс 19:42] </span></span> [Каганов, М. И. (1998): Школа Ландау: что я о ней думаю]({{% relref "2015-12-13-kaganov_book_landau-school_ru" %}}) [<a href="#citeproc_bib_item_2">2</a>].
 
 
 ## <span class="section-num">2</span> Библиография {#библиография}

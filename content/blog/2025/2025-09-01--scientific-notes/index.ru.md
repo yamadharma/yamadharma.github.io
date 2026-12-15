@@ -17,4 +17,4 @@ slug: "scientific-notes"
 
 ## <span class="section-num">1</span> Алгебра {#алгебра}
 
--   [Алгебраические структуры]({{< relref "2025-09-01--algebraic-structures" >}})
+-   [Алгебраические структуры]({{% relref "2025-09-01--algebraic-structures" %}})

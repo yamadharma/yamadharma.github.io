@@ -32,7 +32,7 @@ slug: "window-manager-windows"
 
 ### <span class="section-num">2.1</span> b3 {#b3}
 
--   Вариант i3 (см. [Window manager i3]({{< relref "2021-05-14-window-manager-i3" >}})) для Windows.
+-   Вариант i3 (см. [Window manager i3]({{% relref "2021-05-14-window-manager-i3" %}})) для Windows.
 -   Репозиторий: <https://github.com/ritschmaster/b3>
 
 
@@ -43,7 +43,7 @@ slug: "window-manager-windows"
 
 ### <span class="section-num">2.3</span> GlazeWM {#glazewm}
 
--   Вдохновлён i3 (см. [Window manager i3]({{< relref "2021-05-14-window-manager-i3" >}})) для Windows и Polybar.
+-   Вдохновлён i3 (см. [Window manager i3]({{% relref "2021-05-14-window-manager-i3" %}})) для Windows и Polybar.
 -   Репозиторий: <https://github.com/glazerdesktop/GlazeWM>
 -   Конфигурация в _yaml_.
 -   Установка:
@@ -81,7 +81,7 @@ slug: "window-manager-windows"
 -   Сайт: <https://workspacer.org/>
 -   Репозиторий: <https://github.com/workspacer/workspacer>
 -   Установка
-    -   Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})):
+    -   Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})):
         ```shell
         choco install workspacer
         ```

@@ -18,7 +18,7 @@ BibLaTeX. Отображение кода EDN.
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   Реализуется отображение кода eLibrary EDN (см. [EDN - идентификатор eLibrary.ru]({{< relref "2023-10-18-edn-elibrary-ru-identifier" >}})).
+-   Реализуется отображение кода eLibrary EDN (см. [EDN - идентификатор eLibrary.ru]({{% relref "2023-10-18-edn-elibrary-ru-identifier" %}})).
 
 
 ## <span class="section-num">2</span> Реализация {#реализация}

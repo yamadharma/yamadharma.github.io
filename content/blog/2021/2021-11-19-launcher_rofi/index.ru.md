@@ -86,4 +86,4 @@ slug: "launcher_rofi"
 
 ### <span class="section-num">5.1</span> rofi-pass {#rofi-pass}
 
--   Плагин для работы с _pass_ (см. [Менеджер паролей pass. Интеграция с другими программами]({{< relref "2021-11-20-password-manager-pass-integration" >}})).
+-   Плагин для работы с _pass_ (см. [Менеджер паролей pass. Интеграция с другими программами]({{% relref "2021-11-20-password-manager-pass-integration" %}})).

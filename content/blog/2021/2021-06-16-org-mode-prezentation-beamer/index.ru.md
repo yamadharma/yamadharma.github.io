@@ -18,7 +18,7 @@ slug: "org-mode-prezentation-beamer"
 
 ## <span class="section-num">1</span> Конфигурационный файл Emacs {#конфигурационный-файл-emacs}
 
--   Считаем, что экспорт в LaTeX уже настроен (см. [Org-mode. Экспорт в LaTeX]({{< relref "2020-12-14-org-mode-export-latex" >}})).
+-   Считаем, что экспорт в LaTeX уже настроен (см. [Org-mode. Экспорт в LaTeX]({{% relref "2020-12-14-org-mode-export-latex" %}})).
 -   Подключаем библиотеку экспорта:
 
 <!--listend-->
@@ -45,8 +45,8 @@ slug: "org-mode-prezentation-beamer"
 
 Общие опции экспорта:
 
--   [Org-mode. Экспорт]({{< relref "2020-12-10-org-mode-export" >}})
--   [Org-mode. Экспорт в LaTeX]({{< relref "2020-12-14-org-mode-export-latex" >}})
+-   [Org-mode. Экспорт]({{% relref "2020-12-10-org-mode-export" %}})
+-   [Org-mode. Экспорт в LaTeX]({{% relref "2020-12-14-org-mode-export-latex" %}})
 
 <a id="table--Опции экспорта для файла и поддерева"></a>
 

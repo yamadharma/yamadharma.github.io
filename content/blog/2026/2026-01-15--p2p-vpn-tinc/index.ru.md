@@ -61,12 +61,12 @@ slug: "p2p-vpn-tinc"
 
 ### <span class="section-num">3.2</span> VyOS {#vyos}
 
--   [VyOS. Установка tinc]({{< relref "2026-10-24--vyos-tinc-install" >}})
+-   [VyOS. Установка tinc]({{% relref "2026-10-24--vyos-tinc-install" %}})
 
 
 ## <span class="section-num">4</span> Настройка {#настройка}
 
--   [VPN. Настройка tinc]({{< relref "2026-10-25--vpn-tinc-configure" >}})
+-   [VPN. Настройка tinc]({{% relref "2026-10-25--vpn-tinc-configure" %}})
 
 
 ## <span class="section-num">5</span> Команды {#команды}

@@ -17,9 +17,9 @@ slug: "books-2020"
 
 ## Список книг {#список-книг}
 
--   <span class="timestamp-wrapper"><span class="timestamp">[2020-11-07 Сб 11:03] </span></span> [Грезнева О. Ю. - Научные школы (педагогический аспект)]({{< relref "2020-11-07-grezneva-scientific-schools" >}})
--   <span class="timestamp-wrapper"><span class="timestamp">[2020-12-31 Чт 21:55] </span></span> [Гаранина, М. Б. (2021): Записки исторической сплетницы]({{< relref "2021-01-01-garanina_book_notes-historical-gossip_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
--   <span class="timestamp-wrapper"><span class="timestamp">[2020-11-22 Вс 10:56] </span></span> [Лимончелли, Т. А. et al. (2018): Практика системного и сетевого администрирования]({{< relref "2024-01-27-limoncelli_book_practice-system-network-administration_ru" >}}) [<a href="#citeproc_bib_item_2">2</a>]
+-   <span class="timestamp-wrapper"><span class="timestamp">[2020-11-07 Сб 11:03] </span></span> [Грезнева О. Ю. - Научные школы (педагогический аспект)]({{% relref "2020-11-07-grezneva-scientific-schools" %}})
+-   <span class="timestamp-wrapper"><span class="timestamp">[2020-12-31 Чт 21:55] </span></span> [Гаранина, М. Б. (2021): Записки исторической сплетницы]({{% relref "2021-01-01-garanina_book_notes-historical-gossip_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   <span class="timestamp-wrapper"><span class="timestamp">[2020-11-22 Вс 10:56] </span></span> [Лимончелли, Т. А. et al. (2018): Практика системного и сетевого администрирования]({{% relref "2024-01-27-limoncelli_book_practice-system-network-administration_ru" %}}) [<a href="#citeproc_bib_item_2">2</a>]
 
 
 ## Библиография {#библиография}

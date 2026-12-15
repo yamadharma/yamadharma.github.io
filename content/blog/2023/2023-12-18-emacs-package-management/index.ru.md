@@ -68,7 +68,7 @@ slug: "emacs-package-management"
 ### <span class="section-num">2.1</span> package {#package}
 
 -   Встроенный пакет Emacs для управления пакетами.
--   [Emacs. Управление пакетами. package]({{< relref "2025-01-25--emacs-package-management-package" >}})
+-   [Emacs. Управление пакетами. package]({{% relref "2025-01-25--emacs-package-management-package" %}})
 
 
 ### <span class="section-num">2.2</span> quelpa {#quelpa}

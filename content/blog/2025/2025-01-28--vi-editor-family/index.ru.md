@@ -18,5 +18,5 @@ slug: "vi-editor-family"
 
 ## <span class="section-num">1</span> Клоны редактора vi {#клоны-редактора-vi}
 
--   [Редактор vim]({{< relref "2023-07-04-vim-editor" >}})
--   [Редактор NeoVim]({{< relref "2025-01-28--neovim-editor" >}})
+-   [Редактор vim]({{% relref "2023-07-04-vim-editor" %}})
+-   [Редактор NeoVim]({{% relref "2025-01-28--neovim-editor" %}})

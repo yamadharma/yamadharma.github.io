@@ -29,7 +29,7 @@ slug: "packer"
 
 ### <span class="section-num">1.1</span> Лицензия {#лицензия}
 
--   [Смена лицензии HashiCorp]({{< relref "2023-09-21-hashicorp-changes-license" >}})
+-   [Смена лицензии HashiCorp]({{% relref "2023-09-21-hashicorp-changes-license" %}})
 
 
 ## <span class="section-num">2</span> Необходимое программное обеспечение {#необходимое-программное-обеспечение}
@@ -37,7 +37,7 @@ slug: "packer"
 
 ### <span class="section-num">2.1</span> Virtualbox {#virtualbox}
 
--   [Система виртуализации VirtualBox]({{< relref "2021-09-17-virtualbox-virtualization-system" >}})
+-   [Система виртуализации VirtualBox]({{% relref "2021-09-17-virtualbox-virtualization-system" %}})
 -   Необходимо для создания образов для VirtualBox.
 -   Особенности: Использование драйверов под операционную систему (VBoxGuestAdditions)
 
@@ -68,7 +68,7 @@ slug: "packer"
 
 ### <span class="section-num">3.2</span> Windows {#windows}
 
--   Установка с помощью Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})):
+-   Установка с помощью Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})):
     ```shell
     choco install packer
     ```

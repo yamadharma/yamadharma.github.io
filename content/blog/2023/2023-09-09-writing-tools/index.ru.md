@@ -17,4 +17,4 @@ slug: "writing-tools"
 
 ## <span class="section-num">1</span> Ручки {#ручки}
 
--   [Перьевые ручки]({{< relref "2024-10-18-fountain-pens" >}})
+-   [Перьевые ручки]({{% relref "2024-10-18-fountain-pens" %}})

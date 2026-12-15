@@ -21,4 +21,4 @@ Emacs. Пакет Desire.
 
 ## <span class="section-num">2</span> Конфигурация {#конфигурация}
 
--   [Emacs. Desire. Конфигурация]({{< relref "2024-06-11-emacs-desire-configuration" >}})
+-   [Emacs. Desire. Конфигурация]({{% relref "2024-06-11-emacs-desire-configuration" %}})

@@ -32,7 +32,7 @@ slug: "ipfs-file-system"
 
 ## <span class="section-num">2</span> Реализации {#реализации}
 
--   [IPFS. Реализация kubo]({{< relref "2026-03-26--ipfs-implementation-kubo" >}})
+-   [IPFS. Реализация kubo]({{% relref "2026-03-26--ipfs-implementation-kubo" %}})
 
 
 ## <span class="section-num">3</span> Ресурсы {#ресурсы}

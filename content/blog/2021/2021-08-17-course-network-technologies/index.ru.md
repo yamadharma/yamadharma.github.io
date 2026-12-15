@@ -117,7 +117,7 @@ slug: "course-network-technologies"
     -   Научиться использовать анализатор протоколов Wireshark.
     -   Использовать анализатор протоколов Wireshark для анализа канального уровня.
 -   Содержание лабораторной работы:
-    -   Установка Wireshark (см. [Анализатор протоколов Wireshark]({{< relref "2021-08-18-wireshark-protocol-analyzer" >}})).
+    -   Установка Wireshark (см. [Анализатор протоколов Wireshark]({{% relref "2021-08-18-wireshark-protocol-analyzer" %}})).
     -   Интерфейс Wireshark
     -   Исследование канального уровня с Wireshark
 -   Ресурсы:
@@ -147,7 +147,7 @@ slug: "course-network-technologies"
 
 -   Уровень ISO/OSI: сетевой уровень
 -   Содержание лабораторной работы:
-    -   Знакомство с Packet Tracer (см. [Программное средство Cisco Packet Tracer]({{< relref "2021-08-18-cisco-packet-tracer-software" >}})).
+    -   Знакомство с Packet Tracer (см. [Программное средство Cisco Packet Tracer]({{% relref "2021-08-18-cisco-packet-tracer-software" %}})).
     -   Настройка коммутаторов
     -   Настройка сети с маршрутизаторами
     -   Моделирование простейшей сети. Протокол ICMP
@@ -386,8 +386,8 @@ slug: "course-network-technologies"
 
 ## <span class="section-num">2</span> Оценивание {#оценивание}
 
--   [Критериальное оценивание лабораторных работ]({{< relref "2020-10-12-criteria-based-assessment-laboratory-work" >}})
--   [Критериальное оценивание докладов]({{< relref "2020-12-08-criteria-assessment-presentation" >}})
+-   [Критериальное оценивание лабораторных работ]({{% relref "2020-10-12-criteria-based-assessment-laboratory-work" %}})
+-   [Критериальное оценивание докладов]({{% relref "2020-12-08-criteria-assessment-presentation" %}})
 
 
 ## <span class="section-num">3</span> Ресурсы {#ресурсы}

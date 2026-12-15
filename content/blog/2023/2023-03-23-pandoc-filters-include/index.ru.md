@@ -159,4 +159,4 @@ slug: "pandoc-filters-include"
 
 ## <span class="section-num">2</span> Quarto {#quarto}
 
--   В Quarto можно использовать стандартное сокращение для подключения файлов: [Quarto. Подключение файлов]({{< relref "2025-11-19--quarto-include-file" >}}).
+-   В Quarto можно использовать стандартное сокращение для подключения файлов: [Quarto. Подключение файлов]({{% relref "2025-11-19--quarto-include-file" %}}).

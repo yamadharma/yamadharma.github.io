@@ -29,7 +29,7 @@ slug: "keyboard-layout-kenkyo"
     -   Уменьшает движение рук за счёт слоёв и комбинаций.
     -   Совместима с любыми ANSI-клавиатурами (включая компактные 60-65%).
     -   Поддерживает «аккорды» (например, W+E = Esc, X+C = Tab).
--   Есть готовые конфигурационные файлы для kanata (см. [Раскладка клавиатуры. kanata]({{< relref "2024-11-13-keymap-control-kanata" >}})) и keyd.
+-   Есть готовые конфигурационные файлы для kanata (см. [Раскладка клавиатуры. kanata]({{% relref "2024-11-13-keymap-control-kanata" %}})) и keyd.
 
 
 ## <span class="section-num">2</span> Принципы дизайна {#принципы-дизайна}
@@ -41,9 +41,9 @@ slug: "keyboard-layout-kenkyo"
 
 ## <span class="section-num">3</span> Слои {#слои}
 
--   Main (основной): использует модификаторы на домашнем ряду (Home Row Modifiers) (см. [Клавиатура. Раскладка Home Row Mode]({{< relref "2025-04-25--keyboard-home-row-mode" >}})).
+-   Main (основной): использует модификаторы на домашнем ряду (Home Row Modifiers) (см. [Клавиатура. Раскладка Home Row Mode]({{% relref "2025-04-25--keyboard-home-row-mode" %}})).
     -   Использует макет `GASC` / `◆⎇⇧⎈`.
--   Extend: активируется пробелом (см. [Клавиатура. Концепция SpaceFN]({{< relref "2025-05-09--keyboard-concept-spacefn" >}})), предоставляет доступ к навигации, медиа-клавишам и редактированию.
+-   Extend: активируется пробелом (см. [Клавиатура. Концепция SpaceFN]({{% relref "2025-05-09--keyboard-concept-spacefn" %}})), предоставляет доступ к навигации, медиа-клавишам и редактированию.
 -   Fumbol: включает цифры на домашнем ряду, F1-F12 и дополнительные символы.
 
 
@@ -62,7 +62,7 @@ slug: "keyboard-layout-kenkyo"
 
 ### <span class="section-num">3.2</span> Слой Extend {#слой-extend}
 
--   Активируется удержанием пробела (см. [Клавиатура. Концепция SpaceFN]({{< relref "2025-05-09--keyboard-concept-spacefn" >}})).
+-   Активируется удержанием пробела (см. [Клавиатура. Концепция SpaceFN]({{% relref "2025-05-09--keyboard-concept-spacefn" %}})).
 -   Правая рука:
     -   H, J, K, L → ←, ↓, ↑, → (навигация).
     -   U, I, O → Home, PgUp, End.

@@ -21,7 +21,7 @@ slug: "books-geometry"
 
 ### <span class="section-num">1.1</span> 2023 {#2023}
 
--   <span class="timestamp-wrapper"><span class="timestamp">[2023-08-19 Сб]</span></span> [Хачатурян, А. В. (2005): Геометрия Галилея]({{< relref "2023-08-19-khachaturyan_book_geometry-galileo_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   <span class="timestamp-wrapper"><span class="timestamp">[2023-08-19 Сб]</span></span> [Хачатурян, А. В. (2005): Геометрия Галилея]({{% relref "2023-08-19-khachaturyan_book_geometry-galileo_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ## <span class="section-num">2</span> Темы {#темы}
@@ -29,18 +29,18 @@ slug: "books-geometry"
 
 ### <span class="section-num">2.1</span> Геометрия Галилея {#геометрия-галилея}
 
--   [Хачатурян, А. В. (2005): Геометрия Галилея]({{< relref "2023-08-19-khachaturyan_book_geometry-galileo_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Хачатурян, А. В. (2005): Геометрия Галилея]({{% relref "2023-08-19-khachaturyan_book_geometry-galileo_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ### <span class="section-num">2.2</span> Кватернионы {#кватернионы}
 
--   [Мисюра, Н. Е. Митюшов, Е. А. (2020): Кватернионные модели в кинематике и динамике твердого тела]({{< relref "2024-01-06-misyura_book_quaternion-models-kinematics-dynamics_ru" >}}) [<a href="#citeproc_bib_item_2">2</a>].
+-   [Мисюра, Н. Е. Митюшов, Е. А. (2020): Кватернионные модели в кинематике и динамике твердого тела]({{% relref "2024-01-06-misyura_book_quaternion-models-kinematics-dynamics_ru" %}}) [<a href="#citeproc_bib_item_2">2</a>].
 
 
 ### <span class="section-num">2.3</span> Проективная геометрия {#проективная-геометрия}
 
--   [Жижилкин, И. Д. (2023) Проективная геометрия для школьников]({{< relref "2026-10-18--zhizhilkin_book_projective-geometry-school_ru" >}}) [<a href="#citeproc_bib_item_3">3</a>]
--   [Вольберг, О. А. (1949) Основные идеи проективной геометрии]({{< relref "2026-10-18--volberg_book_fundamental-projective-geometry_ru" >}}) [<a href="#citeproc_bib_item_4">4</a>]
+-   [Жижилкин, И. Д. (2023) Проективная геометрия для школьников]({{% relref "2026-10-18--zhizhilkin_book_projective-geometry-school_ru" %}}) [<a href="#citeproc_bib_item_3">3</a>]
+-   [Вольберг, О. А. (1949) Основные идеи проективной геометрии]({{% relref "2026-10-18--volberg_book_fundamental-projective-geometry_ru" %}}) [<a href="#citeproc_bib_item_4">4</a>]
 
 
 ## <span class="section-num">3</span> Библиография {#библиография}

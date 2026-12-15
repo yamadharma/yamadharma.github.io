@@ -34,7 +34,7 @@ slug: "bittorrent-opentracker"
 
 -   Устанавливается из исходников.
 -   Установите окружение для разработки.
-    -   RockyLinux (см. [Rocky Linux. Установка сервера]({{< relref "2022-08-12-rockylinux-server-installation" >}})):
+    -   RockyLinux (см. [Rocky Linux. Установка сервера]({{% relref "2022-08-12-rockylinux-server-installation" %}})):
         ```shell
         dnf -y group install "Development Tools"
         dnf -y install git

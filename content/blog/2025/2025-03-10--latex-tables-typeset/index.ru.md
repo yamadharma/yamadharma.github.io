@@ -66,7 +66,7 @@ LaTeX. Набор таблиц.
 
 ### <span class="section-num">2.6</span> Пакет tabularray {#пакет-tabularray}
 
--   [LaTeX. Пакет tabularray]({{< relref "2025-07-13--latex_пакет_tabularray" >}})
+-   [LaTeX. Пакет tabularray]({{% relref "2025-07-13--latex_пакет_tabularray" %}})
 -   CTAN: <https://ctan.org/pkg/tabularray>
 -   Написан на LaTeX3.
 -   Напрямую использует функции LaTeX3 для разбора таблицы.

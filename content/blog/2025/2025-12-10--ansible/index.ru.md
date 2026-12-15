@@ -60,4 +60,4 @@ slug: "ansible"
 
 ## <span class="section-num">2</span> Дополнительное ПО {#дополнительное-по}
 
--   [Графические интерфейсы для управления Ansible]({{< relref "2025-07-31--ansible-graphical-interface" >}})
+-   [Графические интерфейсы для управления Ansible]({{% relref "2025-07-31--ansible-graphical-interface" %}})

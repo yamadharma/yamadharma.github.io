@@ -9,7 +9,7 @@ draft: false
 slug: "emacs-pomodoro-method"
 ---
 
-Emacs. Реализации метода pomodoro (см. [Метод pomodoro]({{< relref "2022-12-18-pomodoro" >}})).
+Emacs. Реализации метода pomodoro (см. [Метод pomodoro]({{% relref "2022-12-18-pomodoro" %}})).
 
 <!--more-->
 
@@ -29,11 +29,11 @@ Emacs. Реализации метода pomodoro (см. [Метод pomodoro]({
 
 ## <span class="section-num">3</span> pomm {#pomm}
 
--   [Emacs. Пакет pomm]({{< relref "2025-02-08--emacs-pomm" >}})
+-   [Emacs. Пакет pomm]({{% relref "2025-02-08--emacs-pomm" %}})
 -   Страница: <https://sqrtminusone.xyz/packages/pomm/>
 -   Репозиторий: <https://github.com/SqrtMinusOne/pomm.el>
 -   Реализация техник _Pomodoro_ и _Third Time_.
--   Управление на основе transient (см.  [Emacs. Пакет transient]({{< relref "2024-10-26-emacs-transient" >}})).
+-   Управление на основе transient (см.  [Emacs. Пакет transient]({{% relref "2024-10-26-emacs-transient" %}})).
 
 
 ## <span class="section-num">4</span> pomidor {#pomidor}

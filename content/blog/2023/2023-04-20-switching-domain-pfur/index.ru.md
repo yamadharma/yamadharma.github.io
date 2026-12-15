@@ -18,4 +18,4 @@ slug: "switching-domain-pfur"
 
 ## <span class="section-num">1</span> Данные пользователей {#данные-пользователей}
 
--   [Перенос настроек профиля пользователя Windows]({{< relref "2023-09-26-transferring-windows-user-profile" >}})
+-   [Перенос настроек профиля пользователя Windows]({{% relref "2023-09-26-transferring-windows-user-profile" %}})

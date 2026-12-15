@@ -20,7 +20,7 @@ project: ["misc-utils"]
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
 -   <https://swaywm.org/>
--   Создавался для замены i3 (см. [Window manager i3]({{< relref "2021-05-14-window-manager-i3" >}})) под Wayland.
+-   Создавался для замены i3 (см. [Window manager i3]({{% relref "2021-05-14-window-manager-i3" %}})) под Wayland.
 
 
 ## <span class="section-num">2</span> Установка `sway` {#установка-sway}
@@ -33,7 +33,7 @@ emerge -v gui-wm/sway
 ### <span class="section-num">2.1</span> Репозитории `gentoo` {#репозитории-gentoo}
 
 -   Программы для Wayland есть как в основном репозитории, так и дополнительных.
--   Хочу порекомендовать для просмотра следующие репозитории (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+-   Хочу порекомендовать для просмотра следующие репозитории (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
     -   [wayland-desktop](https://github.com/epsilon-0/wayland-desktop)
 
 <!--listend-->
@@ -129,7 +129,7 @@ emaint sync --repo guru
 
 #### <span class="section-num">4.2.1</span> Примеры модификации {#примеры-модификации}
 
--   [Клавиатура. xkb]({{< relref "2025-04-22--keyboard-xkb" >}})
+-   [Клавиатура. xkb]({{% relref "2025-04-22--keyboard-xkb" %}})
 -   _Caps Lock_ работает как _Escape_: `xkb_options caps:escape`.
 -   Поменять местами _Escape_ и _Caps Lock_: `xkb_options caps:swapescape`.
 -   _Caps Lock_ меняется с _Control_: `xkb_options ctrl:nocaps`.
@@ -174,4 +174,4 @@ emaint sync --repo guru
 
 ## <span class="section-num">6</span> Совместимость приложений {#совместимость-приложений}
 
--   [Sway. Совместимость приложений]({{< relref "2024-06-20-sway-application-compatibility" >}})
+-   [Sway. Совместимость приложений]({{% relref "2024-06-20-sway-application-compatibility" %}})

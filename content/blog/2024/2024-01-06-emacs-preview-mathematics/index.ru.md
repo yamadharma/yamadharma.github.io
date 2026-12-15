@@ -18,5 +18,5 @@ slug: "emacs-preview-mathematics"
 
 ## <span class="section-num">1</span> Org-mode {#org-mode}
 
--   [Org-mode. Предпросмотр TeX]({{< relref "2024-01-06-org-mode-latex-preview" >}})
+-   [Org-mode. Предпросмотр TeX]({{% relref "2024-01-06-org-mode-latex-preview" %}})
     -   Позволяет визуализировать математику в формате TeX посредством обработки системой LaTeX.

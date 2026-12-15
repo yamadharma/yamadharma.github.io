@@ -32,7 +32,7 @@ slug: "rudn"
 
 ### <span class="section-num">2.1</span> Аффилиация {#аффилиация}
 
--   [Оформление аффилиации РУДН]({{< relref "2023-04-27-rudn-affiliation" >}})
+-   [Оформление аффилиации РУДН]({{% relref "2023-04-27-rudn-affiliation" %}})
 
 
 ## <span class="section-num">3</span> Подразделения РУДН {#подразделения-рудн}
@@ -120,17 +120,17 @@ slug: "rudn"
 
 ## <span class="section-num">5</span> Ресурсы {#ресурсы}
 
--   [РУДН. Электроресурсы]({{< relref "2023-01-27-rudn-digital-resources" >}})
+-   [РУДН. Электроресурсы]({{% relref "2023-01-27-rudn-digital-resources" %}})
 
 
 ## <span class="section-num">6</span> Воспоминания {#воспоминания}
 
--   [Моя работа в Университете дружбы народов]({{< relref "2021-06-27-peoples-friendship-university" >}})
+-   [Моя работа в Университете дружбы народов]({{% relref "2021-06-27-peoples-friendship-university" %}})
 
 
 ## <span class="section-num">7</span> Работа {#работа}
 
--   [Преподавание в РУДН]({{< relref "2023-08-30-teaching-rudn-university" >}})
--   [Институт компьютерных наук и телекоммуникаций]({{< relref "2023-10-03-institute-computer-science-telecommunications" >}})
--   [Моя работа в Университете дружбы народов]({{< relref "2021-06-27-peoples-friendship-university" >}})
--   [Награды]({{< relref "2025-05-20--awards" >}})
+-   [Преподавание в РУДН]({{% relref "2023-08-30-teaching-rudn-university" %}})
+-   [Институт компьютерных наук и телекоммуникаций]({{% relref "2023-10-03-institute-computer-science-telecommunications" %}})
+-   [Моя работа в Университете дружбы народов]({{% relref "2021-06-27-peoples-friendship-university" %}})
+-   [Награды]({{% relref "2025-05-20--awards" %}})

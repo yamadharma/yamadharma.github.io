@@ -18,5 +18,5 @@ slug: "scientific-programming-languages"
 
 ## <span class="section-num">1</span> Список языков научного программирования {#список-языков-научного-программирования}
 
--   [Язык программирования Octave]({{< relref "2021-08-26-octave-programming-language" >}})
--   [Язык программирования Julia]({{< relref "2022-01-21-julia-programming-language" >}})
+-   [Язык программирования Octave]({{% relref "2021-08-26-octave-programming-language" %}})
+-   [Язык программирования Julia]({{% relref "2022-01-21-julia-programming-language" %}})

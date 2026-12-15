@@ -18,4 +18,4 @@ slug: "emacs-contacts"
 
 ## <span class="section-num">1</span> Системы управления контактами {#системы-управления-контактами}
 
--   [Emacs. Контакты. Google-contacts]({{< relref "2021-09-11-emacs-contacts-google-contacts" >}})
+-   [Emacs. Контакты. Google-contacts]({{% relref "2021-09-11-emacs-contacts-google-contacts" %}})

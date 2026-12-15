@@ -19,9 +19,9 @@ slug: "selecting-scientific-journal"
 ## <span class="section-num">1</span> Списки квалификационные {#списки-квалификационные}
 
 -   Для удовлетворения квалификационных требований требуется ориентироваться на следующие списки.
-    -   [Список журналов ВАК]({{< relref "2023-05-18-hac-list" >}})
-    -   [Квартили списка ВАК]({{< relref "2023-05-18-hac-list-quartiles" >}})
-    -   [Белый список журналов Минобрнауки]({{< relref "2023-05-18-white-list-journals" >}})
+    -   [Список журналов ВАК]({{% relref "2023-05-18-hac-list" %}})
+    -   [Квартили списка ВАК]({{% relref "2023-05-18-hac-list-quartiles" %}})
+    -   [Белый список журналов Минобрнауки]({{% relref "2023-05-18-white-list-journals" %}})
 
 
 ## <span class="section-num">2</span> Список иностранных издательств {#список-иностранных-издательств}
@@ -32,7 +32,7 @@ slug: "selecting-scientific-journal"
 -   SpringerNature (<https://link.springer.com/>).
 -   Wiley (<https://onlinelibrary.wiley.com/>).
 -   Taylor and Francis (<https://www.tandfonline.com/>).
--   MDPI (см. [Издательство MDPI]({{< relref "2022-01-17-mdpi-publishing-house" >}}))
+-   MDPI (см. [Издательство MDPI]({{% relref "2022-01-17-mdpi-publishing-house" %}}))
 
 
 ## <span class="section-num">3</span> Предварительный выбор списка журналов {#предварительный-выбор-списка-журналов}
@@ -60,7 +60,7 @@ slug: "selecting-scientific-journal"
 
 ### <span class="section-num">4.1</span> Назначение журнала {#назначение-журнала}
 
--   [Научные журналы. Типология. Россия]({{< relref "2023-11-24-scientific-journals-typology-russia" >}})
+-   [Научные журналы. Типология. Россия]({{% relref "2023-11-24-scientific-journals-typology-russia" %}})
 
 
 ### <span class="section-num">4.2</span> Импакт-фактор и другие метрики {#импакт-фактор-и-другие-метрики}
@@ -117,4 +117,4 @@ slug: "selecting-scientific-journal"
 
 ## <span class="section-num">5</span> Журналы по тематике {#журналы-по-тематике}
 
--   [Специальность 1.2.2. Где публиковаться]({{< relref "2023-11-22-specialty-1_2_2-where-publish" >}})
+-   [Специальность 1.2.2. Где публиковаться]({{% relref "2023-11-22-specialty-1_2_2-where-publish" %}})

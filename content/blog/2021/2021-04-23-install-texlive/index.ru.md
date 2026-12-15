@@ -65,7 +65,7 @@ slug: "install-texlive"
 
 ### <span class="section-num">3.2</span> Установка с помощью менеджера пакетов {#установка-с-помощью-менеджера-пакетов}
 
--   Windows. Используйте пакетный менеджер Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})).
+-   Windows. Используйте пакетный менеджер Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})).
     ```shell
     choco install texlive
     ```
@@ -192,7 +192,7 @@ slug: "install-texlive"
         [db]
             formats = ttf,otf
         ```
--   Также можно ограничить конкретные семейства шрифтов (например, как в [Шрифт. Iosevka]({{< relref "2024-04-11-font-iosevka" >}})).
+-   Также можно ограничить конкретные семейства шрифтов (например, как в [Шрифт. Iosevka]({{% relref "2024-04-11-font-iosevka" %}})).
 
 
 ### <span class="section-num">6.2</span> Проблемы с библиотеками (TeXlive 2026) {#проблемы-с-библиотеками--texlive-2026}

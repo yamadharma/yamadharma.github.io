@@ -77,7 +77,7 @@ slug: "course-simulation-data-networks"
 
 ### <span class="section-num">4.1</span> Лабораторные работы {#лабораторные-работы}
 
--   [Mininet. Лабораторные работы]({{< relref "_index" >}})
+-   [Mininet. Лабораторные работы]({{% relref "_index" %}})
 
 
 ### <span class="section-num">4.2</span> Лекции {#лекции}
@@ -167,8 +167,8 @@ slug: "course-simulation-data-networks"
 
 ## <span class="section-num">6</span> <span class="timestamp-wrapper"><span class="timestamp">[2026-07-10 Пт]</span></span> Переработка курса {#переработка-курса}
 
--   [Статья: Воспроизводимые исследования при моделировании сетей]({{< relref "2025-07-13--paper-reproducible-research-network-modeling" >}})
--   [Сети. Натурное моделирование]({{< relref "2025-07-20--networks-natural-modeling" >}})
+-   [Статья: Воспроизводимые исследования при моделировании сетей]({{% relref "2025-07-13--paper-reproducible-research-network-modeling" %}})
+-   [Сети. Натурное моделирование]({{% relref "2025-07-20--networks-natural-modeling" %}})
 -   Предложено отказаться от Mininet.
 -   Поскольку поддержка его оставляет желать лучшего.
 -   Также есть желание добавить имитационное моделирование.
@@ -442,8 +442,8 @@ slug: "course-simulation-data-networks"
 
 ## <span class="section-num">7</span> Оценивание {#оценивание}
 
--   [Критериальное оценивание лабораторных работ]({{< relref "2020-10-12-criteria-based-assessment-laboratory-work" >}})
--   [Критериальное оценивание докладов]({{< relref "2020-12-08-criteria-assessment-presentation" >}})
+-   [Критериальное оценивание лабораторных работ]({{% relref "2020-10-12-criteria-based-assessment-laboratory-work" %}})
+-   [Критериальное оценивание докладов]({{% relref "2020-12-08-criteria-assessment-presentation" %}})
 
 
 ## <span class="section-num">8</span> Ресурсы {#ресурсы}

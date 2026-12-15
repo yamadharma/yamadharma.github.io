@@ -19,8 +19,8 @@ slug: "vyos-build-repository"
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
 -   Репозиторий предназначен для хранения образов VyOS, собранных для обучения.
--   Образы собираются по стандартной методике (см. [GNS3. Образ VyOS]({{< relref "2022-07-14-gns3-vyos" >}})).
--   Сборка организуется по технологии непрерывной интеграции (см. [Непрерывная интеграция. GitHub Actions]({{< relref "2023-07-16-continuous-integration-github-actions" >}})).
+-   Образы собираются по стандартной методике (см. [GNS3. Образ VyOS]({{% relref "2022-07-14-gns3-vyos" %}})).
+-   Сборка организуется по технологии непрерывной интеграции (см. [Непрерывная интеграция. GitHub Actions]({{% relref "2023-07-16-continuous-integration-github-actions" %}})).
 
 
 ## <span class="section-num">2</span> Репозиторий {#репозиторий}
@@ -144,7 +144,7 @@ slug: "vyos-build-repository"
 
 ## <span class="section-num">4</span> Описание приложения для GNS3 {#описание-приложения-для-gns3}
 
--   Для установки образа VyOS в GNS3 (см. [Средство натурного моделирования сетей GNS3]({{< relref "2022-05-07-gns3-network-simulation-tool" >}})) необходимо создать файл приложения:
+-   Для установки образа VyOS в GNS3 (см. [Средство натурного моделирования сетей GNS3]({{% relref "2022-05-07-gns3-network-simulation-tool" %}})) необходимо создать файл приложения:
     ```js { linenos=true, linenostart=1 }
     {
         "appliance_id": "a5250e6e-be54-40d3-9082-0f0b601d3231",

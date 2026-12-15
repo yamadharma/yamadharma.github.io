@@ -25,12 +25,12 @@ SSL-сертификаты от _Let's Encrypt_.
 
 ## <span class="section-num">2</span> Провайдеры {#провайдеры}
 
--   [Провайдеры ACME]({{< relref "2022-05-02-acme-providers" >}})
+-   [Провайдеры ACME]({{% relref "2022-05-02-acme-providers" %}})
 
 
 ## <span class="section-num">3</span> Инструментарий {#инструментарий}
 
--   [Клиенты ACME]({{< relref "2022-05-02-acme-clients" >}})
+-   [Клиенты ACME]({{% relref "2022-05-02-acme-clients" %}})
 
 
 ## <span class="section-num">4</span> Тестирование работы выдачи сертификатов ACME {#тестирование-работы-выдачи-сертификатов-acme}

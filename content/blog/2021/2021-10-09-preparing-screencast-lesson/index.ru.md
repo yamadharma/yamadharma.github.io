@@ -21,17 +21,17 @@ slug: "preparing-screencast-lesson"
 
 ### <span class="section-num">1.1</span> Запись скринкаста {#запись-скринкаста}
 
--   [Видеозапись самостоятельной работы]({{< relref "2021-01-25-self-work-recording" >}})
+-   [Видеозапись самостоятельной работы]({{% relref "2021-01-25-self-work-recording" %}})
 
 
 ### <span class="section-num">1.2</span> Добавление заставки {#добавление-заставки}
 
--   [Видео. KDEnlive. Создание intro и outro]({{< relref "2021-07-23-video-kdenlive-creation-intro-outro" >}})
+-   [Видео. KDEnlive. Создание intro и outro]({{% relref "2021-07-23-video-kdenlive-creation-intro-outro" %}})
 
 
 ### <span class="section-num">1.3</span> Выкладывание в общий доступ {#выкладывание-в-общий-доступ}
 
--   [Публикация видеофайлов]({{< relref "2021-10-09-publishing-video-files" >}})
+-   [Публикация видеофайлов]({{% relref "2021-10-09-publishing-video-files" %}})
 
 
 ### <span class="section-num">1.4</span> Перекодирование {#перекодирование}

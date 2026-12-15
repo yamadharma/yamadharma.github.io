@@ -18,7 +18,7 @@ slug: "kapitsa-pyotr-leonidovich"
 
 ## <span class="section-num">1</span> Статьи о нём {#статьи-о-нём}
 
--   [Рютова, М. П. (1994) Есть ученый совет и семинар по средам. Этого достаточно]({{< relref "2025-10-14--ryutova_1994_scientific-council-wednesday-seminar_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>].
+-   [Рютова, М. П. (1994) Есть ученый совет и семинар по средам. Этого достаточно]({{% relref "2025-10-14--ryutova_1994_scientific-council-wednesday-seminar_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>].
 
 
 ## <span class="section-num">2</span> Библиография {#библиография}

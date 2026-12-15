@@ -55,4 +55,4 @@ slug: "diagrams-plantuml"
 
 ## <span class="section-num">3</span> Поддержка редактирования plantuml {#поддержка-редактирования-plantuml}
 
--   [Emacs. Plantuml]({{< relref "2022-10-20-emacs-plantuml" >}})
+-   [Emacs. Plantuml]({{% relref "2022-10-20-emacs-plantuml" %}})

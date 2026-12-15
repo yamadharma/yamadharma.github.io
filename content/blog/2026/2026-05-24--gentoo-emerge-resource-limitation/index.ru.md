@@ -26,7 +26,7 @@ Gentoo. emerge. Ограничение ресурсов.
 
 ### <span class="section-num">2.1</span> systemd {#systemd}
 
--   Используем `systemd-run` (см. [Параметры systemd-run]({{< relref "2026-05-24--systemd-run-parameters" >}})).
+-   Используем `systemd-run` (см. [Параметры systemd-run]({{% relref "2026-05-24--systemd-run-parameters" %}})).
 -   `systemd` сам позаботится о создании нужной cgroup и применении всех заданных в файле лимитов.
 -   Создайте файл, например, `/etc/systemd/system/emerge.slice`:
     ```shell

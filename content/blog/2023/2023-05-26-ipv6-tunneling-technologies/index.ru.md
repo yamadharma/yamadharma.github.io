@@ -38,7 +38,7 @@ slug: "ipv6-tunneling-technologies"
 
 ## <span class="section-num">2</span> 6in4 {#6in4}
 
--   [Брокеры IPv6]({{< relref "2023-06-26-ipv6-tunnelbrokers" >}})
+-   [Брокеры IPv6]({{% relref "2023-06-26-ipv6-tunnelbrokers" %}})
 -   Разработан в 1996 году.
 -   Крупные туннельные брокеры: Hurricane Electric.
 -   Номер протокол: 41.
@@ -57,7 +57,7 @@ slug: "ipv6-tunneling-technologies"
 
 ## <span class="section-num">4</span> 6to4 {#6to4}
 
--   [IPv6. Туннелирование. 6to4]({{< relref "2023-05-30-ipv6-tunneling-6to4" >}})
+-   [IPv6. Туннелирование. 6to4]({{% relref "2023-05-30-ipv6-tunneling-6to4" %}})
 -   Признан устаревшим (deprecated) и не рекомендованным к использованию.
 -   Вариант 6in4 с правилами использования.
 -   Публичному адресу IPv4 сопоставляется IPv6-подсеть с префиксом 48.

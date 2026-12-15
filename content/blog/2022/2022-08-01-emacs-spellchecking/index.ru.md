@@ -21,4 +21,4 @@ slug: "emacs-spellchecking"
 
 ## <span class="section-num">2</span> Пакеты {#пакеты}
 
--   [Emacs. Проверка правописания. flyspell]({{< relref "2022-08-01-emacs-spellchecking-flyspell" >}})
+-   [Emacs. Проверка правописания. flyspell]({{% relref "2022-08-01-emacs-spellchecking-flyspell" %}})

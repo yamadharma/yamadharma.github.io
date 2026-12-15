@@ -18,11 +18,11 @@ slug: "unix-shells"
 
 ## <span class="section-num">1</span> Командные оболочки {#командные-оболочки}
 
--   [Командная оболочка fish]({{< relref "2025-01-01--fish-shell" >}})
+-   [Командная оболочка fish]({{% relref "2025-01-01--fish-shell" %}})
 
 
 ## <span class="section-num">2</span> Конфигурации командных оболочек {#конфигурации-командных-оболочек}
 
--   [Конфигурация командной оболочки bash]({{< relref "2025-01-01--bash-shell-configuration" >}})
--   [Конфигурация командной оболочки fish]({{< relref "2025-01-01--fish-shell-configuration" >}})
+-   [Конфигурация командной оболочки bash]({{% relref "2025-01-01--bash-shell-configuration" %}})
+-   [Конфигурация командной оболочки fish]({{% relref "2025-01-01--fish-shell-configuration" %}})
 

@@ -18,7 +18,7 @@ slug: "movies-watched"
 
 ## <span class="section-num">1</span> Фильмы {#фильмы}
 
--   [Шамиров, В. В. et al. (2011) Упражнения в прекрасном]({{< relref "2025-08-10--shamirov_2011_movie_exercises-beautiful_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>].
+-   [Шамиров, В. В. et al. (2011) Упражнения в прекрасном]({{% relref "2025-08-10--shamirov_2011_movie_exercises-beautiful_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>].
 
 
 ## <span class="section-num">2</span> Библиография {#библиография}

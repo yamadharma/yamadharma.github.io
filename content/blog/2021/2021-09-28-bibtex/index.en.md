@@ -18,5 +18,5 @@ BibTeX format.
 
 ## <span class="section-num">1</span> Data base format {#data-base-format}
 
--   [BibTeX entry types]({{< relref "2023-07-11-bibtex-entry-type" >}})
--   [BibTeX fields]({{< relref "2023-07-11-bibtex-fields" >}})
+-   [BibTeX entry types]({{% relref "2023-07-11-bibtex-entry-type" %}})
+-   [BibTeX fields]({{% relref "2023-07-11-bibtex-fields" %}})

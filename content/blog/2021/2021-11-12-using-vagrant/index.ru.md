@@ -31,7 +31,7 @@ slug: "using-vagrant"
 
 ### <span class="section-num">1.1</span> Лицензия {#лицензия}
 
--   [Смена лицензии HashiCorp]({{< relref "2023-09-21-hashicorp-changes-license" >}})
+-   [Смена лицензии HashiCorp]({{% relref "2023-09-21-hashicorp-changes-license" %}})
 
 
 ### <span class="section-num">1.2</span> Ответвления {#ответвления}
@@ -108,7 +108,7 @@ end
 
 ### <span class="section-num">2.2</span> Windows {#windows}
 
--   Установка с помощью Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})):
+-   Установка с помощью Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})):
     ```shell
     choco install vagrant
     ```
@@ -116,7 +116,7 @@ end
 
 ## <span class="section-num">3</span> Принципы работы {#принципы-работы}
 
--   [Сеть в vagrant]({{< relref "2023-10-11-vagrant-network" >}})
+-   [Сеть в vagrant]({{% relref "2023-10-11-vagrant-network" %}})
 
 
 ## <span class="section-num">4</span> Подготовка образа {#подготовка-образа}
@@ -124,7 +124,7 @@ end
 
 ### <span class="section-num">4.1</span> Общая информация {#общая-информация}
 
--   Подготовка образа проводится с помощью _Packer_ (см. [Packer]({{< relref "2022-10-30-packer" >}})).
+-   Подготовка образа проводится с помощью _Packer_ (см. [Packer]({{% relref "2022-10-30-packer" %}})).
 -   Сайт: <https://www.packer.io/>
 
 
@@ -150,9 +150,9 @@ end
 
 ## <span class="section-num">6</span> Разные системы виртуализации {#разные-системы-виртуализации}
 
--   [Использование vagrant. Virtualbox]({{< relref "2023-08-20-using-vagrant-virtualbox" >}})
+-   [Использование vagrant. Virtualbox]({{% relref "2023-08-20-using-vagrant-virtualbox" %}})
 
 
 ## <span class="section-num">7</span> Конкретные примеры {#конкретные-примеры}
 
--   [Использование vagrant. Установка Rocky Linux]({{< relref "2023-08-20-using-vagrant-install-rocky-linux" >}})
+-   [Использование vagrant. Установка Rocky Linux]({{% relref "2023-08-20-using-vagrant-install-rocky-linux" %}})

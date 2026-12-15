@@ -66,7 +66,7 @@ slug: "bash-shell-configuration"
 
     unset rc
     ```
--   Загрузка командной оболочки fish (см. [Командная оболочка fish]({{< relref "2025-01-01--fish-shell" >}})):
+-   Загрузка командной оболочки fish (см. [Командная оболочка fish]({{% relref "2025-01-01--fish-shell" %}})):
     ```bash
     ## Run fish as interrective shell
     if [[ $(ps --no-header --pid=$PPID --format=comm) != "fish" && -z ${BASH_EXECUTION_STRING} ]]

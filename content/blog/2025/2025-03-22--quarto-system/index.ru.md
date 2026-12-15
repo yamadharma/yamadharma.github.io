@@ -24,7 +24,7 @@ slug: "quarto-system"
 -   Входной язык: Markdown.
 -   Выходные форматы: html, pdf, epub, docx, презентации в формате reveal.js.
 -   Интеграция с языками программирования: R, Python, Julia, Observable JS.
-    -   Интеграция как в babel (см. [Emacs. Org Babel]({{< relref "2022-10-15-emacs-org-babel" >}})) или julyter.
+    -   Интеграция как в babel (см. [Emacs. Org Babel]({{% relref "2022-10-15-emacs-org-babel" %}})) или julyter.
     -   Позволяет включать в документы интерактивные элементы, такие как виджеты и динамические визуализации.
 
 
@@ -33,7 +33,7 @@ slug: "quarto-system"
 
 ### <span class="section-num">2.1</span> Windows {#windows}
 
--   Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})):
+-   Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})):
     ```shell
     choco install quarto
     ```
@@ -77,7 +77,7 @@ slug: "quarto-system"
 
 #### <span class="section-num">2.2.2</span> Gentoo {#gentoo}
 
--   Gentoo, репозиторий karma (см. [Gentoo. Репозиторий karma]({{< relref "2024-05-25-gentoo-karma-repository" >}})):
+-   Gentoo, репозиторий karma (см. [Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})):
     ```shell
     emerge quarto
     ```
@@ -133,22 +133,22 @@ flowchart LR
 
 ## <span class="section-num">5</span> Использование {#использование}
 
--   [Quarto. Язык markdown]({{< relref "2025-03-23--quarto-markdown" >}})
--   [Quarto. Оформление метаданных]({{< relref "2025-03-23--quarto-metadata-formatting" >}})
--   [Quarto. Цитирование]({{< relref "2025-03-23--quarto-citations" >}})
--   [Quarto. Перекрёстные ссылки]({{< relref "2025-03-23--quarto-cross-references" >}})
--   [Quarto. Структура для книги]({{< relref "2025-03-27--quarto-book-structure" >}})
--   [Quarto. Формат pdf]({{< relref "2025-03-27--quarto-pdf-format" >}})
--   [Quarto. Листинги]({{< relref "2025-05-13--quarto-code-listing" >}})
--   [Quarto. Таблицы]({{< relref "2025-05-17--quarto-table" >}})
--   [Quarto. Плагины]({{< relref "2025-09-03--quarto-plugins" >}})
--   [Quarto. Профили]({{< relref "2025-10-08--quarto-profiles" >}})
--   [Quarto. Подключение файлов]({{< relref "2025-11-19--quarto-include-file" >}})
--   [Quarto. Использование переменных]({{< relref "2026-01-31--quarto-variables" >}})
--   [Quarto. Библиография]({{< relref "2026-02-01--quarto-bibliography" >}})
--   [Quarto. subfigures]({{< relref "2026-02-01--quarto-subfigures" >}})
--   [Quarto. Примечания]({{< relref "2026-04-10--quarto-notes" >}})
--   [Quarto. Титульная страница]({{< relref "2026-08-20--quarto-title-page" >}})
+-   [Quarto. Язык markdown]({{% relref "2025-03-23--quarto-markdown" %}})
+-   [Quarto. Оформление метаданных]({{% relref "2025-03-23--quarto-metadata-formatting" %}})
+-   [Quarto. Цитирование]({{% relref "2025-03-23--quarto-citations" %}})
+-   [Quarto. Перекрёстные ссылки]({{% relref "2025-03-23--quarto-cross-references" %}})
+-   [Quarto. Структура для книги]({{% relref "2025-03-27--quarto-book-structure" %}})
+-   [Quarto. Формат pdf]({{% relref "2025-03-27--quarto-pdf-format" %}})
+-   [Quarto. Листинги]({{% relref "2025-05-13--quarto-code-listing" %}})
+-   [Quarto. Таблицы]({{% relref "2025-05-17--quarto-table" %}})
+-   [Quarto. Плагины]({{% relref "2025-09-03--quarto-plugins" %}})
+-   [Quarto. Профили]({{% relref "2025-10-08--quarto-profiles" %}})
+-   [Quarto. Подключение файлов]({{% relref "2025-11-19--quarto-include-file" %}})
+-   [Quarto. Использование переменных]({{% relref "2026-01-31--quarto-variables" %}})
+-   [Quarto. Библиография]({{% relref "2026-02-01--quarto-bibliography" %}})
+-   [Quarto. subfigures]({{% relref "2026-02-01--quarto-subfigures" %}})
+-   [Quarto. Примечания]({{% relref "2026-04-10--quarto-notes" %}})
+-   [Quarto. Титульная страница]({{% relref "2026-08-20--quarto-title-page" %}})
 
 
 ## <span class="section-num">6</span> Ресурсы {#ресурсы}

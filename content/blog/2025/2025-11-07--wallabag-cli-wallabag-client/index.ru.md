@@ -36,7 +36,7 @@ Wallabag. Консольный склиент. wallabag-client.
 
 ### <span class="section-num">2.2</span> Gentoo {#gentoo}
 
--   Репозиторий karma ([Gentoo. Репозиторий karma]({{< relref "2024-05-25-gentoo-karma-repository" >}})):
+-   Репозиторий karma ([Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})):
     ```shell
     emerge dev-python/wallabag-client
     ```

@@ -18,11 +18,11 @@ slug: "emacs-themes"
 
 ## <span class="section-num">1</span> Наборы тем {#наборы-тем}
 
--   [Emacs. Темы. Spacemacs-theme]({{< relref "2023-02-15-emacs-themes-spacemacs-theme" >}})
--   [Emacs. Темы. Doom-themes]({{< relref "2023-02-15-emacs-themes-doom-themes" >}})
+-   [Emacs. Темы. Spacemacs-theme]({{% relref "2023-02-15-emacs-themes-spacemacs-theme" %}})
+-   [Emacs. Темы. Doom-themes]({{% relref "2023-02-15-emacs-themes-doom-themes" %}})
 
 
 ## <span class="section-num">2</span> Отдельные пакеты тем {#отдельные-пакеты-тем}
 
--   [Emacs. Темы. Modus-themes]({{< relref "2023-02-15-emacs-themes-modus-themes" >}})
--   [Emacs. Темы. Ef-themes]({{< relref "2023-06-13-emacs-themes-ef-themes" >}})
+-   [Emacs. Темы. Modus-themes]({{% relref "2023-02-15-emacs-themes-modus-themes" %}})
+-   [Emacs. Темы. Ef-themes]({{% relref "2023-06-13-emacs-themes-ef-themes" %}})

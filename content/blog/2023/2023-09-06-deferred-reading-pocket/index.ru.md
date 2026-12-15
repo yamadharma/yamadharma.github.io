@@ -29,12 +29,12 @@ slug: "deferred-reading-pocket"
 
 ## <span class="section-num">2</span> Программное обеспечение {#программное-обеспечение}
 
--   [Emacs. Pocket reader]({{< relref "2023-09-06-emacs_pocket_reader" >}})
+-   [Emacs. Pocket reader]({{% relref "2023-09-06-emacs_pocket_reader" %}})
 
 
 ## <span class="section-num">3</span> Сохранение в Pocket с клавиатуры {#сохранение-в-pocket-с-клавиатуры}
 
--   Сохранение в Pocket с помощью сочетания клавиш в Firefox можно осуществить с помощью дополнения ShortcutKey2URL (см. [Броузер. Реализация transient menu]({{< relref "2025-04-24--browser-transient-menu" >}})):
+-   Сохранение в Pocket с помощью сочетания клавиш в Firefox можно осуществить с помощью дополнения ShortcutKey2URL (см. [Броузер. Реализация transient menu]({{% relref "2025-04-24--browser-transient-menu" %}})):
     -   Установите дополнение ShortcutKey2URL.
     -   Скопируйте код javascript из Pocket bookmarklet (<https://getpocket.com/add?sb=1>).
     -   В настройках ShortcutKey2URL добавьте новую запись, вставив полученный код.

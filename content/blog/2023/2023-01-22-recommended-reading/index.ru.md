@@ -22,4 +22,4 @@ slug: "recommended-reading"
 ## <span class="section-num">2</span> Люди {#люди}
 
 -   Книги, которые рекомендуют прочитать разные люди (к которым можно прислушаться).
--   [Список чтения от Переслегина]({{< relref "2023-01-22-pereslegin-reading-list" >}})
+-   [Список чтения от Переслегина]({{% relref "2023-01-22-pereslegin-reading-list" %}})

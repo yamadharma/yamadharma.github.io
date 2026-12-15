@@ -17,7 +17,7 @@ slug: "quarto-plugin-quarto-partials"
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
 -   Репозиторий: <https://github.com/gadenbuie/quarto-partials>
--   Реализует подстановку mustache (см. [Подстановка Mustache]({{< relref "2025-09-03--mustache-substitution" >}}))
+-   Реализует подстановку mustache (см. [Подстановка Mustache]({{% relref "2025-09-03--mustache-substitution" %}}))
 
 
 ## <span class="section-num">2</span> Установка {#установка}

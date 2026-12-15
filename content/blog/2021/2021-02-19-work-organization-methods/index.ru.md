@@ -14,6 +14,6 @@ slug: "work-organization-methods"
 
 {{< toc >}}
 
--   [Метод Zettelkasten]({{< relref "2021-02-18-zettelkasten-method" >}})
--   [Метод GTD]({{< relref "2021-07-12-gtd-method" >}})
--   [Метод pomodoro]({{< relref "2022-12-18-pomodoro" >}})
+-   [Метод Zettelkasten]({{% relref "2021-02-18-zettelkasten-method" %}})
+-   [Метод GTD]({{% relref "2021-07-12-gtd-method" %}})
+-   [Метод pomodoro]({{% relref "2022-12-18-pomodoro" %}})

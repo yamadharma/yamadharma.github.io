@@ -20,7 +20,7 @@ slug: "implementation-gtd-method-emacs"
 ## <span class="section-num">1</span> Общая реализация {#общая-реализация}
 
 -   В качестве основного инструментария для реализации метода GTD выступает _org-mode_.
--   Для работы с почтой можно использовать один из почтовых клиентов, например, _mu4e_ (см. [Emacs. Почта. Mu4e. Процесс работы с почтой]({{< relref "2021-07-12-emacs-mail-mu4e-email-workflow" >}})).
+-   Для работы с почтой можно использовать один из почтовых клиентов, например, _mu4e_ (см. [Emacs. Почта. Mu4e. Процесс работы с почтой]({{% relref "2021-07-12-emacs-mail-mu4e-email-workflow" %}})).
 
 
 ## <span class="section-num">2</span> Пакеты, реализующие методику GTD {#пакеты-реализующие-методику-gtd}
@@ -28,4 +28,4 @@ slug: "implementation-gtd-method-emacs"
 
 ### <span class="section-num">2.1</span> Org-gtd {#org-gtd}
 
--   [Emacs. Пакеты. Org-gtd]({{< relref "2023-07-31-emacs-packages-org-gtd" >}})
+-   [Emacs. Пакеты. Org-gtd]({{% relref "2023-07-31-emacs-packages-org-gtd" %}})

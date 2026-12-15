@@ -15,4 +15,4 @@ slug: "klein-felix-christian"
 
 {{< toc >}}
 
--   [Феликс Кляйн. Биография]({{< relref "2024-11-04-felix-klein-biography" >}})
+-   [Феликс Кляйн. Биография]({{% relref "2024-11-04-felix-klein-biography" %}})

@@ -19,7 +19,7 @@ Emacs. Пакет casual.
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
 -   Репозиторий: <https://github.com/kickingvegas/casual>
--   Коллекция пакетов, реализующих интерфейс с клавиатурным меню наа основе transient (см. [Emacs. Пакет transient]({{< relref "2024-10-26-emacs-transient" >}})).
+-   Коллекция пакетов, реализующих интерфейс с клавиатурным меню наа основе transient (см. [Emacs. Пакет transient]({{% relref "2024-10-26-emacs-transient" %}})).
 
 
 ## <span class="section-num">2</span> Общее управление {#общее-управление}

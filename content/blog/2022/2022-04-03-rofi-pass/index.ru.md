@@ -9,7 +9,7 @@ draft: false
 slug: "rofi-pass"
 ---
 
-Скрипт bash для работы с менеджером паролей _pass_ (см. [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}})), используя интерфейс _rofi_ (см. [Запуск приложений. Rofi]({{< relref "2021-11-19-launcher_rofi" >}})).
+Скрипт bash для работы с менеджером паролей _pass_ (см. [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}})), используя интерфейс _rofi_ (см. [Запуск приложений. Rofi]({{% relref "2021-11-19-launcher_rofi" %}})).
 
 <!--more-->
 

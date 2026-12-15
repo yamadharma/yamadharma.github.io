@@ -18,7 +18,7 @@ slug: "windows-install-kvm"
 
 ## <span class="section-num">1</span> Пререквизиты {#пререквизиты}
 
--   Необходимо иметь установленный libvirt (см. [Виртуализация. Libvirt]({{< relref "2024-11-26-virtualization-libvirt" >}})).
+-   Необходимо иметь установленный libvirt (см. [Виртуализация. Libvirt]({{% relref "2024-11-26-virtualization-libvirt" %}})).
 -   Можно устанавливать с помощью какого-либо графического интерфейса управления qemu, например с помощью virt-manager:
 -   Gentoo:
     ```shell
@@ -150,7 +150,7 @@ slug: "windows-install-kvm"
     -   В целевом пути укажите любое имя диска, например `h:`.
 -   Установите в системе Windows WinFSP (FUSE для Windows).
     -   Можно скачать с сайта <https://github.com/winfsp/winfsp/releases/>.
-    -   Можно установить с помощью Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})):
+    -   Можно установить с помощью Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})):
         ```shell
         choco install winfsp -y
         ```

@@ -191,7 +191,7 @@ Gentoo. Дополнительные репозитории.
 
 ### <span class="section-num">6.1</span> karma {#karma}
 
--   [Gentoo. Репозиторий karma]({{< relref "2024-05-25-gentoo-karma-repository" >}})
+-   [Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})
 
 
 ### <span class="section-num">6.2</span> guru {#guru}

@@ -14,7 +14,7 @@ slug: "books-2025"
 
 ## <span class="section-num">1</span> Список книг {#список-книг}
 
--   <span class="timestamp-wrapper"><span class="timestamp">[2025-02-03 Пн 10:57] </span></span> [Анучин, А. С. et al. (2022) Написание и оформление научных публикаций]({{< relref "2025-02-04--anuchin_book_writing-design-scientific-publications_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   <span class="timestamp-wrapper"><span class="timestamp">[2025-02-03 Пн 10:57] </span></span> [Анучин, А. С. et al. (2022) Написание и оформление научных публикаций]({{% relref "2025-02-04--anuchin_book_writing-design-scientific-publications_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ## <span class="section-num">2</span> Библиография {#библиография}

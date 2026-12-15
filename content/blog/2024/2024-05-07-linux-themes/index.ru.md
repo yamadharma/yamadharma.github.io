@@ -54,7 +54,7 @@ slug: "linux-themes"
 
     1.  Gentoo
 
-        -   В репозитории _guru_ (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+        -   В репозитории _guru_ (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
             ```shell
             emerge x11-themes/arc-kde
             ```
@@ -98,7 +98,7 @@ slug: "linux-themes"
 
         1.  Gentoo
 
-            -   В репозитории _karma_ (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+            -   В репозитории _karma_ (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
                 ```shell
                 emerge x11-themes/qogir-theme
                 ```
@@ -118,7 +118,7 @@ slug: "linux-themes"
 
         1.  Gentoo
 
-            -   В репозитории _karma_ (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+            -   В репозитории _karma_ (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
                 ```shell
                 emerge x11-themes/qogir-kde
                 ```
@@ -138,7 +138,7 @@ slug: "linux-themes"
 
         1.  Gentoo
 
-            -   В репозиториях _guru_, _karma_ (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+            -   В репозиториях _guru_, _karma_ (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
                 ```shell
                 emerge x11-themes/qogir-icon-theme
                 ```
@@ -167,7 +167,7 @@ slug: "linux-themes"
 
     1.  Gentoo
 
-        -   В репозитории _guru_ (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+        -   В репозитории _guru_ (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
             ```shell
             emerge x11-themes/materia-theme
             ```
@@ -186,7 +186,7 @@ slug: "linux-themes"
 
     1.  Gentoo
 
-        -   В репозиториях _jorgicio_, _spikyatlinux_, _gig_ (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+        -   В репозиториях _jorgicio_, _spikyatlinux_, _gig_ (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
             ```shell
             emerge x11-themes/materia-kde
             ```
@@ -212,7 +212,7 @@ slug: "linux-themes"
 
     1.  Gentoo
 
-        -   В репозитории _karma_ (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+        -   В репозитории _karma_ (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
             ```shell
             emerge x11-themes/orchis-theme
             ```
@@ -231,7 +231,7 @@ slug: "linux-themes"
 
     1.  Gentoo
 
-        -   В репозитории _karma_ (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+        -   В репозитории _karma_ (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
             ```shell
             emerge x11-themes/orchos-kde
             ```

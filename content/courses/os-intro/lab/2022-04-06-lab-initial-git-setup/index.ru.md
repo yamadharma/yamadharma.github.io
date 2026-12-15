@@ -272,7 +272,7 @@ menu:
     ```shell
     git config --global core.quotepath false
     ```
--   Настройте верификацию и подписание коммитов git (см. [Верификация коммитов git с помощью GPG]({{< relref "2021-01-28-verifying-git-commits-gpg" >}})).
+-   Настройте верификацию и подписание коммитов git (см. [Верификация коммитов git с помощью GPG]({{% relref "2021-01-28-verifying-git-commits-gpg" %}})).
 -   Зададим имя начальной ветки (будем называть её `master`):
     ```shell
     git config --global init.defaultBranch master
@@ -477,7 +477,7 @@ menu:
     -   Эти свойства можно переопределить при совершении коммита.
     -   Авторство коммита можно подделать.
     -   В git есть функция подписи коммитов.
-    -   Для подписывания коммитов используется технология PGP (см. [Работа с PGP]({{< relref "2020-12-18-using-pgp" >}})).
+    -   Для подписывания коммитов используется технология PGP (см. [Работа с PGP]({{% relref "2020-12-18-using-pgp" %}})).
     -   Подпись коммита позволяет удостовериться в том, кто является коммитером. Авторство не проверяется.
 
 <!--list-separator-->
@@ -575,7 +575,7 @@ menu:
 
 ### <span class="section-num">4.2</span> Установка gh {#установка-gh}
 
--   Установим интерфейс командной строки к github (см. [github: утилиты командной строки]({{< relref "2021-08-04-github-command-line-utilities" >}})):
+-   Установим интерфейс командной строки к github (см. [github: утилиты командной строки]({{% relref "2021-08-04-github-command-line-utilities" %}})):
     ```shell
     sudo dnf -y install gh
     ```
@@ -592,7 +592,7 @@ menu:
     ```shell
     git config --global core.quotepath false
     ```
--   Настройте верификацию и подписание коммитов git (см. [Верификация коммитов git с помощью GPG]({{< relref "2021-01-28-verifying-git-commits-gpg" >}})).
+-   Настройте верификацию и подписание коммитов git (см. [Верификация коммитов git с помощью GPG]({{% relref "2021-01-28-verifying-git-commits-gpg" %}})).
 -   Зададим имя начальной ветки (будем называть её `master`):
     ```shell
     git config --global init.defaultBranch master
@@ -630,11 +630,11 @@ menu:
     ```shell
     ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519-git -C "your_email@example.com"
     ```
--   Добавляем ключ в агент (см. [Агенты для хранения ключей]({{< relref "2024-08-22-key-storage-agent" >}})):
+-   Добавляем ключ в агент (см. [Агенты для хранения ключей]({{% relref "2024-08-22-key-storage-agent" %}})):
     ```shell
     ssh-add ~/.ssh/id_ed25519-git
     ```
--   Добавьте ключ в учётную запись github (см. [github: утилиты командной строки]({{< relref "2021-08-04-github-command-line-utilities" >}})):
+-   Добавьте ключ в учётную запись github (см. [github: утилиты командной строки]({{% relref "2021-08-04-github-command-line-utilities" %}})):
     ```shell
     gh ssh-key add ~/.ssh/id_ed25519-git.pub --title your_email@example.com
     gh ssh-key add ~/.ssh/id_ed25519-git.pub --title your_email@example.com --type signing
@@ -689,13 +689,13 @@ menu:
 
 ### <span class="section-num">4.10</span> Шаблон для рабочего пространства {#шаблон-для-рабочего-пространства}
 
--   [Рабочее пространство для лабораторной работы]({{< relref "2021-01-16-workspace-laboratory-work" >}})
+-   [Рабочее пространство для лабораторной работы]({{% relref "2021-01-16-workspace-laboratory-work" %}})
 -   Репозиторий: <https://github.com/yamadharma/course-directory-student-template>.
 
 
 ### <span class="section-num">4.11</span> Сознание репозитория курса на основе шаблона {#сознание-репозитория-курса-на-основе-шаблона}
 
--   Необходимо создать шаблон рабочего пространства (см. [Рабочее пространство для лабораторной работы]({{< relref "2021-01-16-workspace-laboratory-work" >}})).
+-   Необходимо создать шаблон рабочего пространства (см. [Рабочее пространство для лабораторной работы]({{% relref "2021-01-16-workspace-laboratory-work" %}})).
 -   Например, для 2024-2025 учебного года и предмета «Операционные системы» (код предмета `os-intro`) создание репозитория примет следующий вид:
     ```shell
     mkdir -p ~/work/study/2024-2025/"Операционные системы"

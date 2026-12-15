@@ -18,9 +18,9 @@ slug: "configuration"
 
 ## <span class="section-num">1</span> Sway {#sway}
 
--   [Sway. Конфигурация]({{< relref "2024-06-12-sway-configuration" >}})
+-   [Sway. Конфигурация]({{% relref "2024-06-12-sway-configuration" %}})
 
 
 ## <span class="section-num">2</span> Emacs {#emacs}
 
--   [Emacs. Desire. Конфигурация]({{< relref "2024-06-11-emacs-desire-configuration" >}})
+-   [Emacs. Desire. Конфигурация]({{% relref "2024-06-11-emacs-desire-configuration" %}})

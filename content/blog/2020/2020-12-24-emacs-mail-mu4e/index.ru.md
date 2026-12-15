@@ -45,7 +45,7 @@ USE="emacs" emerge -v mu
 
 ### <span class="section-num">3.1</span> Синхронизация mbsync {#синхронизация-mbsync}
 
--   Для синхронизации будем использовать программу _mbsync_ (см. [Почта. Синхронизация. mbsync]({{< relref "2021-01-22-mail-synchronization-mbsync" >}})).
+-   Для синхронизации будем использовать программу _mbsync_ (см. [Почта. Синхронизация. mbsync]({{% relref "2021-01-22-mail-synchronization-mbsync" %}})).
 
 
 ### <span class="section-num">3.2</span> Инициализация {#инициализация}
@@ -171,7 +171,7 @@ USE="emacs" emerge -v mu
 
 ### <span class="section-num">5.1</span> Создание сообщений {#создание-сообщений}
 
--   [Emacs. Почта. Message-mode]({{< relref "2021-09-27-emacs-mail-message-mode" >}})
+-   [Emacs. Почта. Message-mode]({{% relref "2021-09-27-emacs-mail-message-mode" %}})
 
 
 ### <span class="section-num">5.2</span> Интеграция с org-mode {#интеграция-с-org-mode}
@@ -268,6 +268,6 @@ USE="emacs" emerge -v mu
 
 ### <span class="section-num">6.2</span> Написание писем {#написание-писем}
 
--   [Emacs. Org-mode для написания писем]({{< relref "2022-04-27-emacs-org-mode-for-compose-emails" >}})
+-   [Emacs. Org-mode для написания писем]({{% relref "2022-04-27-emacs-org-mode-for-compose-emails" %}})
 
 [^fn:1]: URL: <https://ru.wikipedia.org/wiki/Maildir>

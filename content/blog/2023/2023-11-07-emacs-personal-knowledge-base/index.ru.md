@@ -27,7 +27,7 @@ slug: "emacs-personal-knowledge-base"
 
 ### <span class="section-num">1.1</span> Org Roam {#org-roam}
 
--   [Org-roam]({{< relref "2022-11-23-org-roam" >}})
+-   [Org-roam]({{% relref "2022-11-23-org-roam" %}})
 -   Самый известный проект в области системе типа Zettelkasten на Emacs.
 -   Имеет достаточно большое количество сопутствующих пакетов.
 
@@ -109,7 +109,7 @@ slug: "emacs-personal-knowledge-base"
 
 4.  Zettelkasten
 
-    -   [Метод Zettelkasten]({{< relref "2021-02-18-zettelkasten-method" >}})
+    -   [Метод Zettelkasten]({{% relref "2021-02-18-zettelkasten-method" %}})
 
     <!--list-separator-->
 
@@ -130,13 +130,13 @@ slug: "emacs-personal-knowledge-base"
     3.  org-workbench
 
         -   Реализует систему цифровых карточек для работы в духе Zettelkasten.
-        -   [Emacs. Пакет org-workbench]({{< relref "2026-02-28--emacs-org-workbench" >}})
+        -   [Emacs. Пакет org-workbench]({{% relref "2026-02-28--emacs-org-workbench" %}})
 
 <!--list-separator-->
 
 5.  Folgezettel
 
-    -   [Нумерация Folgezettel]({{< relref "2025-02-08--folgezettel-numbering" >}})
+    -   [Нумерация Folgezettel]({{% relref "2025-02-08--folgezettel-numbering" %}})
 
     <!--list-separator-->
 
@@ -155,8 +155,8 @@ slug: "emacs-personal-knowledge-base"
 
 6.  Дневник
 
-    -   [Emacs. Пакет org-daily-reflection]({{< relref "2025-06-06--emacs-org-daily-reflection" >}})
-    -   [Org-roam. Daily notes]({{< relref "2025-06-08--org-roam-daily-notes" >}})
+    -   [Emacs. Пакет org-daily-reflection]({{% relref "2025-06-06--emacs-org-daily-reflection" %}})
+    -   [Org-roam. Daily notes]({{% relref "2025-06-08--org-roam-daily-notes" %}})
 
 <!--list-separator-->
 
@@ -221,18 +221,18 @@ slug: "emacs-personal-knowledge-base"
 
 ## <span class="section-num">3</span> Ориентация на идею Zettelkasten {#ориентация-на-идею-zettelkasten}
 
--   [Метод Zettelkasten]({{< relref "2021-02-18-zettelkasten-method" >}})
+-   [Метод Zettelkasten]({{% relref "2021-02-18-zettelkasten-method" %}})
 -   Большое внимание уделяется нумерации Лумана.
 -   Реализуются обратные ссылки.
 
 
 ### <span class="section-num">3.1</span> denote {#denote}
 
--   [Emacs. Пакет denote]({{< relref "2025-01-03--emacs-denote" >}})
+-   [Emacs. Пакет denote]({{% relref "2025-01-03--emacs-denote" %}})
 -   Репозиторий: <https://github.com/protesilaos/denote>
 -   Документация: <https://protesilaos.com/emacs/denote>
 -   Большое внимание уделяется схеме именования файлов.
--   Поддерживает реализацию цепочек заметок (Folgezettel, см. [Нумерация Folgezettel]({{< relref "2025-02-08--folgezettel-numbering" >}})) (см. [Denote. Соглашение об именовании]({{< relref "2025-01-03--denote-naming-convention" >}}))
+-   Поддерживает реализацию цепочек заметок (Folgezettel, см. [Нумерация Folgezettel]({{% relref "2025-02-08--folgezettel-numbering" %}})) (см. [Denote. Соглашение об именовании]({{% relref "2025-01-03--denote-naming-convention" %}}))
 -   Поддерживает любые текстовые форматы файлов.
 -   Информация кодируется в названии файла.
 -   Название файла следует строгим соглашениям.
@@ -294,7 +294,7 @@ slug: "emacs-personal-knowledge-base"
 
 ### <span class="section-num">4.1</span> deft {#deft}
 
--   [Emacs. Пакет Deft]({{< relref "2024-04-15-emacs-deft" >}})
+-   [Emacs. Пакет Deft]({{% relref "2024-04-15-emacs-deft" %}})
 -   Репозиторий: <https://github.com/jrblevin/deft>
 -   Документация: <https://jblevins.org/projects/deft/>
 -   Режим для быстрого просмотра, фильтрации и редактирования каталогов заметок.

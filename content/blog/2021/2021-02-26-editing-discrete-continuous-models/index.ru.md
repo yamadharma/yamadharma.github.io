@@ -78,7 +78,7 @@ slug: "editing-discrete-continuous-models"
 
 1.  Scopus
 
-    -   [Редактирование. Discrete and Continuous Models. Scopus]({{< relref "2023-05-10-editing-discrete-continuous-models-scopus" >}})
+    -   [Редактирование. Discrete and Continuous Models. Scopus]({{% relref "2023-05-10-editing-discrete-continuous-models-scopus" %}})
 
 
 ### <span class="section-num">1.3</span> Индексы по годам {#индексы-по-годам}
@@ -423,11 +423,11 @@ Scopus h-index: 6. More than 80 publications indexed in international databases.
 
 ## <span class="section-num">3</span> Текущая работа по журналу {#текущая-работа-по-журналу}
 
--   [Редактирование. Discrete and Continuous Models. Текущая работа]({{< relref "2022-02-18-editing-discrete-continuous-models-current-work" >}})
+-   [Редактирование. Discrete and Continuous Models. Текущая работа]({{% relref "2022-02-18-editing-discrete-continuous-models-current-work" %}})
 
 
 ## <span class="section-num">4</span> Редакторская {#редакторская}
 
--   [DCM. Авторская этика]({{< relref "2024-08-10-dcm-author-ethics" >}})
--   [DCM. Рубрики журнала]({{< relref "2025-01-21--dcm-journal-rubrics" >}})
--   [Метаданные статьи]({{< relref "2025-02-22--article-metadata" >}})
+-   [DCM. Авторская этика]({{% relref "2024-08-10-dcm-author-ethics" %}})
+-   [DCM. Рубрики журнала]({{% relref "2025-01-21--dcm-journal-rubrics" %}})
+-   [Метаданные статьи]({{% relref "2025-02-22--article-metadata" %}})

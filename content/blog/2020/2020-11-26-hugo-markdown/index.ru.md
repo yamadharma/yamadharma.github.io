@@ -186,7 +186,7 @@ gallery_item:
 
 ### <span class="section-num">2.3</span> Диаграммы {#диаграммы}
 
--   Для Markdown поддерживается расширение для рисования диаграмм [mermaid](https://mermaid-js.github.io/mermaid/) (см. [Диаграммы. Mermaid]({{< relref "2021-01-03-diagrams-mermaid" >}})).
+-   Для Markdown поддерживается расширение для рисования диаграмм [mermaid](https://mermaid-js.github.io/mermaid/) (см. [Диаграммы. Mermaid]({{% relref "2021-01-03-diagrams-mermaid" %}})).
 -   Для использования нужно включить эту функцию в файле `params.toml` или добавив `diagram: true` в преамбуле страницы.
 
 Например, следующий код
@@ -282,7 +282,7 @@ Crash --> [*]
 
 #### <span class="section-num">3.2.4</span> Rutube {#rutube}
 
--   Видео, размещённое на _Rutube_ (см. [Сокращение для видео Rutube для Hugo]({{< relref "2022-04-04-shortcode-video-rutube-hugo" >}})):
+-   Видео, размещённое на _Rutube_ (см. [Сокращение для видео Rutube для Hugo]({{% relref "2022-04-04-shortcode-video-rutube-hugo" %}})):
     ````markdown
     {{</* rutube e6033653f134bd93e79aa2fe81848f09 */>}}
     ````
@@ -290,7 +290,7 @@ Crash --> [*]
 
 #### <span class="section-num">3.2.5</span> Платформа {#платформа}
 
--   Видео, размещённое на _Платформа_ (см. [Сокращение для видео Платформа для Hugo]({{< relref "2024-11-09-shortcode-video-plvideo-hugo" >}})):
+-   Видео, размещённое на _Платформа_ (см. [Сокращение для видео Платформа для Hugo]({{% relref "2024-11-09-shortcode-video-plvideo-hugo" %}})):
     ````markdown
     {{</* plvideo 1SW2MCtcggzo */>}}
     ````
@@ -298,7 +298,7 @@ Crash --> [*]
 
 #### <span class="section-num">3.2.6</span> VK Video {#vk-video}
 
--   Видео, размещённое на _VK Video_ (см. [Hugo shortcode. Видео на VK Video]({{< relref "2023-08-24-hugo-shortcode-vkvideo" >}})).
+-   Видео, размещённое на _VK Video_ (см. [Hugo shortcode. Видео на VK Video]({{% relref "2023-08-24-hugo-shortcode-vkvideo" %}})).
 -   Для вставки видео _VK Video_ используется следующая конструкция (с именованными параметрами):
     ````markdown
     {{</* vkvideo oid="606414976" id="456239563" hd="2" */>}}
@@ -312,7 +312,7 @@ Crash --> [*]
 #### <span class="section-num">3.2.7</span> Размещение видео во вкладках {#размещение-видео-во-вкладках}
 
 -   Одно и то же видео, размещённое на разных хостингах, удобно размещать во вкладках.
--   [Hugo. Видео во вкладках]({{< relref "2022-06-26-hugo-video-tabs" >}})
+-   [Hugo. Видео во вкладках]({{% relref "2022-06-26-hugo-video-tabs" %}})
 
 
 ## <span class="section-num">4</span> Разное {#разное}
@@ -330,7 +330,7 @@ Crash --> [*]
 ### <span class="section-num">4.2</span> Вкладки {#вкладки}
 
 -   Тема _Wowchemy_ не поддерживает вкладки.
--   Можно добавить поддержку вкладок: [Hugo. Вкладки]({{< relref "2022-06-26-hugo-tabbed-view" >}}).
+-   Можно добавить поддержку вкладок: [Hugo. Вкладки]({{% relref "2022-06-26-hugo-tabbed-view" %}}).
 
 
 ## <span class="section-num">5</span> Ссылки {#ссылки}

@@ -18,12 +18,12 @@ Emacs. Поддержка LaTeX.
 
 ## <span class="section-num">1</span> Набор символов {#набор-символов}
 
--   [Emacs. Пакет cdlatex]({{< relref "2022-09-29-emacs-cdlatex" >}})
+-   [Emacs. Пакет cdlatex]({{% relref "2022-09-29-emacs-cdlatex" %}})
 
 
 ## <span class="section-num">2</span> Перекрёстные ссылки {#перекрёстные-ссылки}
 
--   [Emacs. Пакет RefTeX]({{< relref "2023-09-24-emacs-reftex" >}})
+-   [Emacs. Пакет RefTeX]({{% relref "2023-09-24-emacs-reftex" %}})
 
 
 ## <span class="section-num">3</span> Моды {#моды}

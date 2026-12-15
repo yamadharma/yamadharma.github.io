@@ -75,4 +75,4 @@ slug: "tagged-pdf"
 
 ## <span class="section-num">6</span> Реализации {#реализации}
 
--   [Тегированный pdf. Реализации]({{< relref "2026-04-11--tagged-pdf-implementations" >}})
+-   [Тегированный pdf. Реализации]({{% relref "2026-04-11--tagged-pdf-implementations" %}})

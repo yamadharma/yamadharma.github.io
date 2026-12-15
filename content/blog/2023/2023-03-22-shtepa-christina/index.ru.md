@@ -33,4 +33,4 @@ slug: "shtepa-christina"
 
 ## <span class="section-num">3</span> Учебная информация {#учебная-информация}
 
--   [Штепа, Кристина Александровна. Минимумы]({{< relref "2023-03-22-shtepa-christina-minima" >}})
+-   [Штепа, Кристина Александровна. Минимумы]({{% relref "2023-03-22-shtepa-christina-minima" %}})

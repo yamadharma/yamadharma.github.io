@@ -18,4 +18,4 @@ slug: "vim-keyboard"
 
 ## <span class="section-num">1</span> Использование в других программах {#использование-в-других-программах}
 
--   [Vim. Клавиатура. Броузеры]({{< relref "2023-08-19-vim-keyboard-browsers" >}})
+-   [Vim. Клавиатура. Броузеры]({{% relref "2023-08-19-vim-keyboard-browsers" %}})

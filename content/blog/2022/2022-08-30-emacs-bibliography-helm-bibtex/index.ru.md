@@ -40,7 +40,7 @@ slug: "emacs-bibliography-helm-bibtex"
 
 ### <span class="section-num">2.2</span> Изменение формата цитирования {#изменение-формата-цитирования}
 
--   При использовании org-cite (см. [Emacs. Работа с библиографией. Org-cite]({{< relref "2022-10-10-emacs-bibliography-org-cite" >}})) можно переключиться на соответствующий формат цитирования для org-файлов:
+-   При использовании org-cite (см. [Emacs. Работа с библиографией. Org-cite]({{% relref "2022-10-10-emacs-bibliography-org-cite" %}})) можно переключиться на соответствующий формат цитирования для org-файлов:
     ```emacs-lisp
     (add-to-list 'bibtex-completion-format-citation-functions
                  '(org-mode . bibtex-completion-format-citation-org-cite))
@@ -108,7 +108,7 @@ slug: "emacs-bibliography-helm-bibtex"
 
 ### <span class="section-num">5.1</span> Клавиши для поиска {#клавиши-для-поиска}
 
--   Будем считать, что общий префикс _Helm_ --- `C-c h` (см. [Emacs. Автодополнение. Helm]({{< relref "2022-12-14-emacs-completion-helm" >}})).
+-   Будем считать, что общий префикс _Helm_ --- `C-c h` (см. [Emacs. Автодополнение. Helm]({{% relref "2022-12-14-emacs-completion-helm" %}})).
 -   `C-c h b`: поиск в центральной и в локальной базах bib.
 -   `C-c h B`: поиск в локальной базе bib.
 -   `C-c h n`: поиска только среди записей, содержащих примечания.

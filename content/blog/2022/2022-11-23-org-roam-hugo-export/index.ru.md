@@ -18,7 +18,7 @@ slug: "org-roam-hugo-export"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   Базируется на пакете ox-hugo (см. [Org-mode. Экспорт в Hugo]({{< relref "2020-12-17-org-mode-export-hugo" >}})).
+-   Базируется на пакете ox-hugo (см. [Org-mode. Экспорт в Hugo]({{% relref "2020-12-17-org-mode-export-hugo" %}})).
 
 
 ## <span class="section-num">2</span> Ошибки при экспорте {#ошибки-при-экспорте}
@@ -60,7 +60,7 @@ slug: "org-roam-hugo-export"
 
 ## <span class="section-num">3</span> Миграция на hugo page bundle {#миграция-на-hugo-page-bundle}
 
--   [Hugo. Использование page bundle]({{< relref "2026-03-03--hugo-page-bundle" >}})
+-   [Hugo. Использование page bundle]({{% relref "2026-03-03--hugo-page-bundle" %}})
 
 
 ### <span class="section-num">3.1</span> Свойства для экспорта {#свойства-для-экспорта}

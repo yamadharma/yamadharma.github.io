@@ -181,7 +181,7 @@ slug: "linux-wsl-install"
     ```shell
     sudo dnf -y install wl-clipboard
     ```
--   Устанавливаем утилиту для удобства работы _tmux_ (см. [Терминальный мультиплексор tmux]({{< relref "2024-02-19-terminal-multiplexer-tmux" >}})):
+-   Устанавливаем утилиту для удобства работы _tmux_ (см. [Терминальный мультиплексор tmux]({{% relref "2024-02-19-terminal-multiplexer-tmux" %}})):
     ```shell
     sudo dnf -y install tmux
     ```
@@ -193,7 +193,7 @@ slug: "linux-wsl-install"
     ```shell
     sudo dnf -y install bash-completion
     ```
--   Установите git и gh (см. [github: утилиты командной строки]({{< relref "2021-08-04-github-command-line-utilities" >}})):
+-   Установите git и gh (см. [github: утилиты командной строки]({{% relref "2021-08-04-github-command-line-utilities" %}})):
     ```shell
     sudo dnf -y install git gh
     ```

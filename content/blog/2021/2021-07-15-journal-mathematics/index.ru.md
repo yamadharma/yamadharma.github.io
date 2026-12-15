@@ -8,7 +8,7 @@ draft: false
 slug: "journal-mathematics"
 ---
 
-Журнал _Mathematics_. Входит в издательство MDPI (см. [Издательство MDPI]({{< relref "2022-01-17-mdpi-publishing-house" >}})).
+Журнал _Mathematics_. Входит в издательство MDPI (см. [Издательство MDPI]({{% relref "2022-01-17-mdpi-publishing-house" %}})).
 
 <!--more-->
 
@@ -66,5 +66,5 @@ slug: "journal-mathematics"
 
 ## <span class="section-num">3</span> Специальные выпуски журнала Mathematics {#специальные-выпуски-журнала-mathematics}
 
--   [Редактирование. Журнал Mathematics. 2021]({{< relref "2021-01-24-editing-journal-mathematics" >}})
--   [Редактирование. Журнал Mathematics. 2022]({{< relref "2022-08-09-editing-journal-mathematics-2022" >}})
+-   [Редактирование. Журнал Mathematics. 2021]({{% relref "2021-01-24-editing-journal-mathematics" %}})
+-   [Редактирование. Журнал Mathematics. 2022]({{% relref "2022-08-09-editing-journal-mathematics-2022" %}})

@@ -643,12 +643,12 @@ pdftk "${IN}" cat \\((non\_blank) вывод "\\){filename}_noblanks.pdf"
 
 ### <span class="section-num">1.21</span> Стандарт PDF/A {#стандарт-pdf-a}
 
--   [Стандарт PDF/A]({{< relref "2021-07-30-pdf-a-standard" >}})
+-   [Стандарт PDF/A]({{% relref "2021-07-30-pdf-a-standard" %}})
 
 
 #### <span class="section-num">1.21.1</span> Преобразование PDF в стандарт PDF/A {#преобразование-pdf-в-стандарт-pdf-a}
 
--   [Распознавание pdf. OCRmyPDF]({{< relref "2024-06-07-pdf-ocr-ocrmypdf" >}})
+-   [Распознавание pdf. OCRmyPDF]({{% relref "2024-06-07-pdf-ocr-ocrmypdf" %}})
 
 <!--list-separator-->
 
@@ -674,13 +674,13 @@ pdftk "${IN}" cat \\((non\_blank) вывод "\\){filename}_noblanks.pdf"
 
 ### <span class="section-num">1.22</span> Оглавление в PDF {#оглавление-в-pdf}
 
--   [Pdf. Оглавление. pdf.tocgen]({{< relref "2024-06-21-pdf-toc-pdf-tocgen" >}})
--   [Pdf. Оглавление. pdf-toc]({{< relref "2024-06-21-pdf-toc-pdf-toc" >}})
+-   [Pdf. Оглавление. pdf.tocgen]({{% relref "2024-06-21-pdf-toc-pdf-tocgen" %}})
+-   [Pdf. Оглавление. pdf-toc]({{% relref "2024-06-21-pdf-toc-pdf-toc" %}})
 
 
 ### <span class="section-num">1.23</span> Преобразование djvu в pdf {#преобразование-djvu-в-pdf}
 
--   [Преобразование djvu в pdf]({{< relref "2024-07-26-convert-djvu-pdf" >}})
+-   [Преобразование djvu в pdf]({{% relref "2024-07-26-convert-djvu-pdf" %}})
 
 
 ### <span class="section-num">1.24</span> Разбить pdf по главам {#разбить-pdf-по-главам}

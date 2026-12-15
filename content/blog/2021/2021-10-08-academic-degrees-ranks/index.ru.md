@@ -15,7 +15,7 @@ slug: "academic-degrees-ranks"
 
 {{< toc >}}
 
--   [О порядке присвоения учёных званий]({{< relref "2020-12-15-academic-titles-assignment" >}})
--   [Соответствие современных учёных степеней классным чинам]({{< relref "2020-10-10-degree-class-correspondence" >}})
--   [Иерархия ученых степеней и званий в современной России]({{< relref "2021-10-08-hierarchy-academic-degrees-ranks-modern-russia" >}})
--   [Учёные звания в Российской империи]({{< relref "2021-10-09-academic-ranks-russian-empire" >}})
+-   [О порядке присвоения учёных званий]({{% relref "2020-12-15-academic-titles-assignment" %}})
+-   [Соответствие современных учёных степеней классным чинам]({{% relref "2020-10-10-degree-class-correspondence" %}})
+-   [Иерархия ученых степеней и званий в современной России]({{% relref "2021-10-08-hierarchy-academic-degrees-ranks-modern-russia" %}})
+-   [Учёные звания в Российской империи]({{% relref "2021-10-09-academic-ranks-russian-empire" %}})

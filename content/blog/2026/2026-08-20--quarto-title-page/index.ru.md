@@ -65,7 +65,7 @@ Quarto. Титульная страница
 
 ## <span class="section-num">2</span> Частичный LaTeX-шаблоны {#частичный-latex-шаблоны}
 
--   [LaTeX. Титульная страница]({{< relref "2026-01-31--latex-title-page" >}})
+-   [LaTeX. Титульная страница]({{% relref "2026-01-31--latex-title-page" %}})
 -   Используется частичный шаблон (template partials).
 
 
@@ -123,6 +123,6 @@ Quarto. Титульная страница
     ```
 
 -   По умолчанию Quarto использует KOMA-script (`scrbook`, `scrartcl`).
--   Вместо `\maketitle` можно использовать `\begin{titlepage}...\end{titlepage}` (см. [LaTeX. KOMA-Script. Титульные страницы]({{< relref "2026-08-19--latex-koma-script-title-page" >}})).
+-   Вместо `\maketitle` можно использовать `\begin{titlepage}...\end{titlepage}` (см. [LaTeX. KOMA-Script. Титульные страницы]({{% relref "2026-08-19--latex-koma-script-title-page" %}})).
 -   В шаблонах доступны переменные pandoc: `$title$`, `$author$`, `$date$`, `$subtitle$` и др.
 -   Для второй страницы используйте `\clearpage` после титульной.

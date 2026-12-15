@@ -637,5 +637,5 @@ slug: "conversion-courses-to-e-learning"
 
 ## <span class="section-num">5</span> Ссылки {#ссылки}
 
--   Используемые платформы MOOC [Платформы MOOC]({{< relref "2020-10-17-mooc-platforms" >}})
--   Трудоёмкость цифровизации [Трудоёмкость разработки цифрового курса]({{< relref "2020-10-29-complexity-developing-digital-course" >}})
+-   Используемые платформы MOOC [Платформы MOOC]({{% relref "2020-10-17-mooc-platforms" %}})
+-   Трудоёмкость цифровизации [Трудоёмкость разработки цифрового курса]({{% relref "2020-10-29-complexity-developing-digital-course" %}})

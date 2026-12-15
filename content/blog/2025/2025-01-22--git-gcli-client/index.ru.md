@@ -26,7 +26,7 @@ git. Клиент gcli.
 
 ## <span class="section-num">2</span> Установка {#установка}
 
--   Gentoo (репозиторий karma, см. [Gentoo. Репозиторий karma]({{< relref "2024-05-25-gentoo-karma-repository" >}})):
+-   Gentoo (репозиторий karma, см. [Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})):
     ```shell
     emerge -v dev-vcs/gcli
     ```

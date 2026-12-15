@@ -15,5 +15,5 @@ slug: "einstein-albert"
 
 {{< toc >}}
 
--   [Эйнштейн и Нобелевская премия]({{< relref "2020-10-10-einstein-nobel-prize" >}})
--   [Эйнштейн, Альберт. Биография]({{< relref "2024-01-13-einstein-albert-biography" >}})
+-   [Эйнштейн и Нобелевская премия]({{% relref "2020-10-10-einstein-nobel-prize" %}})
+-   [Эйнштейн, Альберт. Биография]({{% relref "2024-01-13-einstein-albert-biography" %}})

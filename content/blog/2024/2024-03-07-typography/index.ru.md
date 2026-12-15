@@ -18,7 +18,7 @@ slug: "typography"
 
 ## <span class="section-num">1</span> Стандарты и рекомендации {#стандарты-и-рекомендации}
 
--   [Форматы книжных изданий]({{< relref "2024-03-07-book-formats" >}})
--   [Формат конверта]({{< relref "2025-03-27--envelope-size" >}})
--   [Условный печатный лист]({{< relref "2025-12-05--conventional-printed-sheet" >}})
--   [Рекомендации набора английского текста]({{< relref "2026-04-17--recommendations-typing-english-text" >}})
+-   [Форматы книжных изданий]({{% relref "2024-03-07-book-formats" %}})
+-   [Формат конверта]({{% relref "2025-03-27--envelope-size" %}})
+-   [Условный печатный лист]({{% relref "2025-12-05--conventional-printed-sheet" %}})
+-   [Рекомендации набора английского текста]({{% relref "2026-04-17--recommendations-typing-english-text" %}})

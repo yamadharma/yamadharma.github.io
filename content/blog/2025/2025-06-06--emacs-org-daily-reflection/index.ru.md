@@ -19,7 +19,7 @@ Emacs. Пакет org-daily-reflection.
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
 -   Репозиторий: <https://github.com/emacsomancer/org-daily-reflection>
--   Можно использовать с Org-roam daily (см. [Org-roam. Daily notes]({{< relref "2025-06-08--org-roam-daily-notes" >}}))
+-   Можно использовать с Org-roam daily (см. [Org-roam. Daily notes]({{% relref "2025-06-08--org-roam-daily-notes" %}}))
 
 
 ## <span class="section-num">2</span> Ограничения {#ограничения}

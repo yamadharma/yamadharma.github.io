@@ -18,4 +18,4 @@ slug: "scientific-programming"
 
 ## <span class="section-num">1</span> Ссылки {#ссылки}
 
--   Введение в научное программирование (предыдущий курс) [Подготовка курса Введение в научное программирование]({{< relref "2020-10-11-introduction-scientific-programming" >}})
+-   Введение в научное программирование (предыдущий курс) [Подготовка курса Введение в научное программирование]({{% relref "2020-10-11-introduction-scientific-programming" %}})

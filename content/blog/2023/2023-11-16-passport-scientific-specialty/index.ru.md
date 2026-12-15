@@ -54,4 +54,4 @@ slug: "passport-scientific-specialty"
 ## <span class="section-num">4</span> Паспорта специальностей ВАК {#паспорта-специальностей-вак}
 
 -   Паспорта специальностей на сайте ВАК: <https://drive.google.com/drive/folders/1RNYkXhvAzaEF85GqxOH8HhbenJIoUMR7>.
--   [Паспорт специальности 1.2.2 --- Математическое моделирование, численные методы и комплексы программ]({{< relref "2023-11-16-passport-scientific-specialty-1_2_2" >}})
+-   [Паспорт специальности 1.2.2 --- Математическое моделирование, численные методы и комплексы программ]({{% relref "2023-11-16-passport-scientific-specialty-1_2_2" %}})

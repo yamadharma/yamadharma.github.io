@@ -21,7 +21,7 @@ slug: "software-keymap-control"
 
 ### <span class="section-num">1.1</span> kanata {#kanata}
 
--   [Раскладка клавиатуры. kanata]({{< relref "2024-11-13-keymap-control-kanata" >}})
+-   [Раскладка клавиатуры. kanata]({{% relref "2024-11-13-keymap-control-kanata" %}})
 -   Репозиторий: <https://github.com/jtroo/kanata>
 -   Поддержка ОС: Linux, Windows, MacOS.
 -   Язык реализации: Rust.
@@ -70,7 +70,7 @@ slug: "software-keymap-control"
 
 ### <span class="section-num">1.8</span> keyd {#keyd}
 
--   [Раскладка клавиатуры. keyd]({{< relref "2025-05-21--keyboard-layout-keyd" >}})
+-   [Раскладка клавиатуры. keyd]({{% relref "2025-05-21--keyboard-layout-keyd" %}})
 -   Репозиторий: <https://github.com/rvaiya/keyd>
 -   Поддержка ОС: Linux.
 -   Слои: Поддержка слоёв через модификаторы.
@@ -109,4 +109,4 @@ slug: "software-keymap-control"
 
 ## <span class="section-num">3</span> Логическое управление раскладкой {#логическое-управление-раскладкой}
 
--   [Клавиатура. xkb]({{< relref "2025-04-22--keyboard-xkb" >}})
+-   [Клавиатура. xkb]({{% relref "2025-04-22--keyboard-xkb" %}})

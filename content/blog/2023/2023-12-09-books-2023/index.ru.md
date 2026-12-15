@@ -17,7 +17,7 @@ slug: "books-2023"
 
 ## <span class="section-num">1</span> Список книг {#список-книг}
 
--   <span class="timestamp-wrapper"><span class="timestamp">[2023-12-09 Сб 15:52] </span></span> [Аристер, Н. И., Резник, С. Д. (2011): Управление диссертационным советом Практическое пособие]({{< relref "2023-12-07-arister_book_dissertation-council-management_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   <span class="timestamp-wrapper"><span class="timestamp">[2023-12-09 Сб 15:52] </span></span> [Аристер, Н. И., Резник, С. Д. (2011): Управление диссертационным советом Практическое пособие]({{% relref "2023-12-07-arister_book_dissertation-council-management_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ## <span class="section-num">2</span> Библиография {#библиография}

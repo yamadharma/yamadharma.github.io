@@ -18,7 +18,7 @@ slug: "conference-saratov-fall-meeting-2023"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [Конференция Saratov Fall Meeting]({{< relref "2023-07-05-conference-saratov-fall-meeting" >}})
+-   [Конференция Saratov Fall Meeting]({{% relref "2023-07-05-conference-saratov-fall-meeting" %}})
 -   Сайт: <https://sfmconference.org/sfm/sfm23/>
 -   25-29 september, 2023, Saratov, Russia
 

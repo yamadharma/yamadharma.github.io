@@ -38,7 +38,7 @@ slug: "migrating-virtual-machine-proxmox"
     qm list
     ```
 -   Пусть идентификатор машины будет 111 (для определённости).
--   Рекомендуется использовать на всех виртуальных машинах _qemu agent_, для обеспечения взаимодействия между гипервизором и виртуальной машиной (см. [KVM. QEMU Guest Agent]({{< relref "2024-09-05-kvm-qemu-guest-agent" >}})).
+-   Рекомендуется использовать на всех виртуальных машинах _qemu agent_, для обеспечения взаимодействия между гипервизором и виртуальной машиной (см. [KVM. QEMU Guest Agent]({{% relref "2024-09-05-kvm-qemu-guest-agent" %}})).
 -   Создадим виртуальную машину:
     ```shell
     qm create 111 --name vm111 --bootdisk scsi0 --net0 virtio,bridge=vmbr0,firewall=1,mtu=1,tag=100 --agent enabled=1 --scsihw virtio-scsi-pci
@@ -103,4 +103,4 @@ slug: "migrating-virtual-machine-proxmox"
 
 -   Проверьте настройку виртуальной машины.
 -   Проверьте ip-адрес машины (у вас изменился mac-адрес).
--   Установите, если надо, quemu-guest-agent (см. [KVM. QEMU Guest Agent]({{< relref "2024-09-05-kvm-qemu-guest-agent" >}})).
+-   Установите, если надо, quemu-guest-agent (см. [KVM. QEMU Guest Agent]({{% relref "2024-09-05-kvm-qemu-guest-agent" %}})).

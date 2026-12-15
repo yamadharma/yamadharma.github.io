@@ -56,7 +56,7 @@ slug: "installing-linux-btrfs"
     -   p1 --- 512M, для `EFI`.
     -   p2 --- 500--1024M, для `/boot`.
     -   p3 --- двойная оперативная память, для `swap`.
-        -   Также можно разместить файл подкачки на `btrfs` (см. [Файл подкачки на btrfs]({{< relref "2022-05-20-btrfs-swap-file" >}})).
+        -   Также можно разместить файл подкачки на `btrfs` (см. [Файл подкачки на btrfs]({{% relref "2022-05-20-btrfs-swap-file" %}})).
     -   p4 --- всё остальное для `btrfs`.
 -   Создадим файловые системы:
     -   p1 (`EFI`):
@@ -81,7 +81,7 @@ slug: "installing-linux-btrfs"
 
 -   Разобьём на партиции:
     -   p1 --- 1024M, для `EFI`.
-    -   Файл подкачки на `btrfs` (см. [Файл подкачки на btrfs]({{< relref "2022-05-20-btrfs-swap-file" >}})).
+    -   Файл подкачки на `btrfs` (см. [Файл подкачки на btrfs]({{% relref "2022-05-20-btrfs-swap-file" %}})).
     -   p4 --- всё остальное для `btrfs`.
 -   Разобьём диск:
     ```shell
@@ -93,7 +93,7 @@ slug: "installing-linux-btrfs"
         ```shell
         mkfs.vfat -F32 -n EFI /dev/sdc1
         ```
-    -   p2 (`btrfs`) (см. [btrfs. Контрольные суммы]({{< relref "2024-02-19-btrfs-checksumming" >}})):
+    -   p2 (`btrfs`) (см. [btrfs. Контрольные суммы]({{% relref "2024-02-19-btrfs-checksumming" %}})):
         ```shell
         mkfs.btrfs --checksum blake2 -L gentoo /dev/sdc2
         ```
@@ -106,7 +106,7 @@ slug: "installing-linux-btrfs"
     mkdir /mnt/to
     mount -tbtrfs -orelatime,discard=async,autodefrag,compress=zstd:9 /dev/sdc2 /mnt/to/
     ```
--   Создадим подтома на btrfs (см. [Подтома btrfs]({{< relref "2021-08-27-btrfs-subvolumes" >}})):
+-   Создадим подтома на btrfs (см. [Подтома btrfs]({{% relref "2021-08-27-btrfs-subvolumes" %}})):
     ```shell
     cd /mnt/to/
     btrfs subvol create @
@@ -234,7 +234,7 @@ rsync -av -HS --delete /mnt/from/@portage@local/* /mnt/to/@portage@local
 
 #### <span class="section-num">4.2.4</span> Копируем системы с отключением CoW {#копируем-системы-с-отключением-cow}
 
--   Для файловых систем с образами виртуальных машин следует отключить CoW (copy-on-write) (см. [Подтома btrfs]({{< relref "2021-08-27-btrfs-subvolumes" >}})).
+-   Для файловых систем с образами виртуальных машин следует отключить CoW (copy-on-write) (см. [Подтома btrfs]({{% relref "2021-08-27-btrfs-subvolumes" %}})).
 -   Так же стоит отключить _CoW_ для часто изменяемых файлов (например, журналов).
 -   Подмонтируем файловую систему `btrfs`:
     ```shell

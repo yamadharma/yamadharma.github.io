@@ -18,9 +18,9 @@ slug: "ipv6-protocol"
 
 ## <span class="section-num">1</span> Подключение {#подключение}
 
--   [Технологии туннелирования IPv6]({{< relref "2023-05-26-ipv6-tunneling-technologies" >}})
--   [IPv6. Туннелирование. 6to4]({{< relref "2023-05-30-ipv6-tunneling-6to4" >}})
--   [Брокеры IPv6]({{< relref "2023-06-26-ipv6-tunnelbrokers" >}})
+-   [Технологии туннелирования IPv6]({{% relref "2023-05-26-ipv6-tunneling-technologies" %}})
+-   [IPv6. Туннелирование. 6to4]({{% relref "2023-05-30-ipv6-tunneling-6to4" %}})
+-   [Брокеры IPv6]({{% relref "2023-06-26-ipv6-tunnelbrokers" %}})
 
 
 ## <span class="section-num">2</span> Проверка работы {#проверка-работы}

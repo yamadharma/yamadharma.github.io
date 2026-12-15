@@ -18,7 +18,7 @@ Hugo. Шаблон для научных работников. Библиогр�
 
 ## <span class="section-num">1</span> Импорт библиографии {#импорт-библиографии}
 
--   [Hugo. Сайт научника. Импорт списка публикаций]({{< relref "2025-10-02--hugo-importing-list-publications" >}})
+-   [Hugo. Сайт научника. Импорт списка публикаций]({{% relref "2025-10-02--hugo-importing-list-publications" %}})
 
 
 ## <span class="section-num">2</span> Импорт библиографии academic {#импорт-библиографии-academic}

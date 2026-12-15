@@ -33,7 +33,7 @@ slug: "emacs-completion-systems"
 
 ### <span class="section-num">2.2</span> Helm {#helm}
 
--   [Emacs. Автодополнение. Helm]({{< relref "2022-12-14-emacs-completion-helm" >}})
+-   [Emacs. Автодополнение. Helm]({{% relref "2022-12-14-emacs-completion-helm" %}})
 -   Репозиторий: <https://github.com/emacs-helm/helm>.
 -   Имеет очень много функций и большое количество пакетов, которые с ним интегрированы.
 -   Количество возможностей даже излишне.
@@ -137,7 +137,7 @@ slug: "emacs-completion-systems"
 
 #### <span class="section-num">2.12.3</span> Embark {#embark}
 
--   [Emacs. Пакет embark]({{< relref "2026-08-16--emacs-embark" >}})
+-   [Emacs. Пакет embark]({{% relref "2026-08-16--emacs-embark" %}})
 -   Контекстное меню, управляемое с клавиатуры.
 -   Позволяет выполнять действия над объектом под курсором или над выбранными кандидатами в минибуфере.
 

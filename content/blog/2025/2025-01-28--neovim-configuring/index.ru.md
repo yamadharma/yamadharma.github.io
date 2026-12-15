@@ -47,7 +47,7 @@ NeoVim. Конфигурирование.
 
 ### <span class="section-num">1.5</span> LazyVim {#lazyvim}
 
--   [NeoVim. Конфигурация LazyVim]({{< relref "2025-01-29--neovim-configuration-lazyvim" >}})
+-   [NeoVim. Конфигурация LazyVim]({{% relref "2025-01-29--neovim-configuration-lazyvim" %}})
 -   Сайт: <http://www.lazyvim.org/>
 -   Репозиторий: <https://github.com/LazyVim/LazyVim>
 -   Стартовый шаблон: <https://github.com/LazyVim/starter>

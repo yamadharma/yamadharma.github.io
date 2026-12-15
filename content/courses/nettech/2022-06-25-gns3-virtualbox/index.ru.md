@@ -38,7 +38,7 @@ menu:
 
 #### <span class="section-num">1.1.2</span> Установка с помощью менеджера пакетов {#установка-с-помощью-менеджера-пакетов}
 
--   Используйте [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}}).
+-   Используйте [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}}).
 -   Установите VirtualBox:
     ```shell
     choco install virtualbox -y

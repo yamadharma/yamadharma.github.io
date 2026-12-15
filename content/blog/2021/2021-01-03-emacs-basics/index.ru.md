@@ -18,10 +18,10 @@ slug: "emacs-basics"
 
 ## <span class="section-num">1</span> Основы работы {#основы-работы}
 
--   [Emacs. Основы. Кодировка]({{< relref "2021-01-03-emacs-basics-encoding" >}})
+-   [Emacs. Основы. Кодировка]({{% relref "2021-01-03-emacs-basics-encoding" %}})
 
 
 ## <span class="section-num">2</span> Навигация {#навигация}
 
--   [Emacs. Основы навигации]({{< relref "2023-03-12-emacs-navigation-basics" >}})
--   [Emacs. Окна]({{< relref "2024-10-15-emacs-window" >}})
+-   [Emacs. Основы навигации]({{% relref "2023-03-12-emacs-navigation-basics" %}})
+-   [Emacs. Окна]({{% relref "2024-10-15-emacs-window" %}})

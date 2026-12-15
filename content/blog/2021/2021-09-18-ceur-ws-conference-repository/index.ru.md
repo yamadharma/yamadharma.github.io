@@ -102,10 +102,10 @@ slug: "ceur-ws-conference-repository"
 
 ## <span class="section-num">5</span> Подготовка публикаций {#подготовка-публикаций}
 
--   [LaTeX. Стиль CEURART]({{< relref "2021-09-18-latex-ceurart-style" >}})
--   [Шаблон конференции для CEUR-WS]({{< relref "2021-09-18-conference-template-ceur-ws" >}})
+-   [LaTeX. Стиль CEURART]({{% relref "2021-09-18-latex-ceurart-style" %}})
+-   [Шаблон конференции для CEUR-WS]({{% relref "2021-09-18-conference-template-ceur-ws" %}})
 
 
 ## <span class="section-num">6</span> Редакторская работа {#редакторская-работа}
 
--   [Редактирование материалов в CEUR-WS]({{< relref "2021-10-07-editing-submissions-ceur-ws" >}})
+-   [Редактирование материалов в CEUR-WS]({{% relref "2021-10-07-editing-submissions-ceur-ws" %}})

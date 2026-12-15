@@ -20,8 +20,8 @@ projects: ["relativity"]
 ## <span class="section-num">1</span> Литературный обзор {#литературный-обзор}
 
 -   В учебнике Девиса была введена операция релятивистского сложения [<a href="#citeproc_bib_item_1">1, с. 351</a>].
--   Бейкер ввёл операцию релятивистского умножения [<a href="#citeproc_bib_item_2">2</a>]  для того, чтобы расширить релятивистские операции до поля (см. [Baker, G. A. (1954): Einstein Numbers]({{< relref "2024-01-07-baker_1954_einstein-numbers_en" >}})).
--   Далее идут попытки расширения релятивистских операций на случаи нескольких измерений [<a href="#citeproc_bib_item_3">3</a>] (см. [Gregor, T., Haluška, J. (2015): Generalizations of einstein numbers by adding new dimensions to domains preserving commutativity and associativity]({{< relref "2024-01-12-gregor-haluska_2015_generalizations-einstein-numbers_en" >}})).
+-   Бейкер ввёл операцию релятивистского умножения [<a href="#citeproc_bib_item_2">2</a>]  для того, чтобы расширить релятивистские операции до поля (см. [Baker, G. A. (1954): Einstein Numbers]({{% relref "2024-01-07-baker_1954_einstein-numbers_en" %}})).
+-   Далее идут попытки расширения релятивистских операций на случаи нескольких измерений [<a href="#citeproc_bib_item_3">3</a>] (см. [Gregor, T., Haluška, J. (2015): Generalizations of einstein numbers by adding new dimensions to domains preserving commutativity and associativity]({{% relref "2024-01-12-gregor-haluska_2015_generalizations-einstein-numbers_en" %}})).
 
 
 ## <span class="section-num">2</span> Библиография {#библиография}

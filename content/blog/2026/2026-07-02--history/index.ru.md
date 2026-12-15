@@ -18,9 +18,9 @@ slug: "history"
 
 ## <span class="section-num">1</span> Франция {#франция}
 
--   [Французские короли]({{< relref "2026-07-02--french-kings" >}})
+-   [Французские короли]({{% relref "2026-07-02--french-kings" %}})
 
 
 ## <span class="section-num">2</span> Англия {#англия}
 
--   [Английские короли]({{< relref "2026-07-03--english-kings" >}})
+-   [Английские короли]({{% relref "2026-07-03--english-kings" %}})

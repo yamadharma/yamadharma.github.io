@@ -53,7 +53,7 @@ slug: "literate-programming"
 
 ## <span class="section-num">3</span> Реализации для разных языков программирования {#реализации-для-разных-языков-программирования}
 
--   [Julia. Литературное программирование]({{< relref "2025-05-12--julia-literate-programming" >}})
+-   [Julia. Литературное программирование]({{% relref "2025-05-12--julia-literate-programming" %}})
 
 
 ## <span class="section-num">4</span> Утилиты для литературного программирования {#утилиты-для-литературного-программирования}
@@ -67,9 +67,9 @@ slug: "literate-programming"
 
 ## <span class="section-num">5</span> Статьи {#статьи}
 
--   [Knuth, D. E. (1984): Literate Programming]({{< relref "2023-08-06-knuth_1984_literate-programming_en" >}}) [<a href="#citeproc_bib_item_1">1</a>]
--   [Schulte, E. et al. (2012): A multi-language computing environment for literate programming and reproducible research]({{< relref "2023-08-06-schulte_2012_multi-language-literat-programming_en" >}}) [<a href="#citeproc_bib_item_2">2</a>]
--   [Kery, M. B. et al. (2018): The story in the notebook]({{< relref "2023-08-07-kery_2018_story-notebook_en" >}}) [<a href="#citeproc_bib_item_3">3</a>]
+-   [Knuth, D. E. (1984): Literate Programming]({{% relref "2023-08-06-knuth_1984_literate-programming_en" %}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Schulte, E. et al. (2012): A multi-language computing environment for literate programming and reproducible research]({{% relref "2023-08-06-schulte_2012_multi-language-literat-programming_en" %}}) [<a href="#citeproc_bib_item_2">2</a>]
+-   [Kery, M. B. et al. (2018): The story in the notebook]({{% relref "2023-08-07-kery_2018_story-notebook_en" %}}) [<a href="#citeproc_bib_item_3">3</a>]
 
 
 ## <span class="section-num">6</span> Библиография {#библиография}

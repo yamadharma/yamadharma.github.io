@@ -24,7 +24,7 @@ slug: "creating-hugo-site"
 -   Необходим сам _hugo_.
 -   Есть две сборки: _Hugo_ и _Hugo Extended_.
 -   _Hugo Extended_ отличается от _Hugo_ поддержкой SASS/SCSS.
--   Часть тем (например, Wowchemy --- [Hugo. Шаблон для научных работников]({{< relref "2021-07-02-hugo-template-for-scientists" >}})) требует наличия _Hugo Extended_.
+-   Часть тем (например, Wowchemy --- [Hugo. Шаблон для научных работников]({{% relref "2021-07-02-hugo-template-for-scientists" %}})) требует наличия _Hugo Extended_.
 -   Поскольку hugo использует модули _golang_, то следует установить и его.
 -   Также может понадобиться NodeJS.
 
@@ -129,14 +129,14 @@ slug: "creating-hugo-site"
 
 ## <span class="section-num">4</span> Настройка сайта {#настройка-сайта}
 
--   [Hugo. Шаблон для научных работников. Подготовка структуры]({{< relref "2026-07-02--hugo-hugoblox-preparing-structure" >}})
+-   [Hugo. Шаблон для научных работников. Подготовка структуры]({{% relref "2026-07-02--hugo-hugoblox-preparing-structure" %}})
 
 
 ## <span class="section-num">5</span> Публикация сайта {#публикация-сайта}
 
--   [Hugo. Развёртывание на базе страниц GitHub]({{< relref "2026-02-21--hugo-deploy-github-pages" >}})
+-   [Hugo. Развёртывание на базе страниц GitHub]({{% relref "2026-02-21--hugo-deploy-github-pages" %}})
 
 
 ## <span class="section-num">6</span> Добавление контента {#добавление-контента}
 
--   [Org-roam. Экспорт в Hugo]({{< relref "2022-11-23-org-roam-hugo-export" >}})
+-   [Org-roam. Экспорт в Hugo]({{% relref "2022-11-23-org-roam-hugo-export" %}})

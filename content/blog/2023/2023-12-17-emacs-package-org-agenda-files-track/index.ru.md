@@ -21,7 +21,7 @@ slug: "emacs-package-org-agenda-files-track"
 -   Репозиторий: <https://github.com/nicolas-graves/org-agenda-files-track>
 -   Состоит из двух библиотек:
     -   `org-agenda-files-track`: использует вызовы `org-mode`;
-    -   `org-agenda-files-track-ql`: с поддержкой `org-ql` (см. [Emacs. Пакет org-ql]({{< relref "2023-12-17-emacs-package-org-ql" >}})).
+    -   `org-agenda-files-track-ql`: с поддержкой `org-ql` (см. [Emacs. Пакет org-ql]({{% relref "2023-12-17-emacs-package-org-ql" %}})).
 
 
 ## <span class="section-num">2</span> Подключение {#подключение}

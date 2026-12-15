@@ -68,7 +68,7 @@ slug: "tiling-window-manager"
 
 ### <span class="section-num">2.5</span> i3 {#i3}
 
--   [Window manager i3]({{< relref "2021-05-14-window-manager-i3" >}})
+-   [Window manager i3]({{% relref "2021-05-14-window-manager-i3" %}})
 -   Репозиторий: <https://github.com/i3/i3>
 -   Основан на wmii.
 -   Рассматривает дополнительные мониторы как дополнительные рабочие области.
@@ -153,7 +153,7 @@ slug: "tiling-window-manager"
 
 ### <span class="section-num">3.2</span> Sway {#sway}
 
--   [Переход на Sway]({{< relref "2020-09-10-migration-sway" >}})
+-   [Переход на Sway]({{% relref "2020-09-10-migration-sway" %}})
 -   Репозиторий: <https://github.com/swaywm/sway>
 -   Замена оконного менеджера i3 для Wayland.
 -   Использует конфигурацию i3.
@@ -183,7 +183,7 @@ slug: "tiling-window-manager"
 
 ### <span class="section-num">4.1</span> GlazeWM {#glazewm}
 
--   Вдохновлён i3 (см. [Window manager i3]({{< relref "2021-05-14-window-manager-i3" >}})) для Windows и Polybar.
+-   Вдохновлён i3 (см. [Window manager i3]({{% relref "2021-05-14-window-manager-i3" %}})) для Windows и Polybar.
 -   Репозиторий: <https://github.com/glazerdesktop/GlazeWM>
 -   Конфигурация в _yaml_.
 -   Установка:
@@ -200,7 +200,7 @@ slug: "tiling-window-manager"
 
 ### <span class="section-num">4.2</span> b3 {#b3}
 
--   Вариант i3 (см. [Window manager i3]({{< relref "2021-05-14-window-manager-i3" >}})) для Windows.
+-   Вариант i3 (см. [Window manager i3]({{% relref "2021-05-14-window-manager-i3" %}})) для Windows.
 -   Репозиторий: <https://github.com/ritschmaster/b3>
 
 
@@ -236,7 +236,7 @@ slug: "tiling-window-manager"
 -   Сайт: <https://workspacer.org/>
 -   Репозиторий: <https://github.com/workspacer/workspacer>
 -   Установка
-    -   Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})):
+    -   Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})):
         ```shell
         choco install workspacer
         ```

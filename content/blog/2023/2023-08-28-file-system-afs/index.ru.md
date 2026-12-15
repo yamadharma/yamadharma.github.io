@@ -24,11 +24,11 @@ slug: "file-system-afs"
 
 ## <span class="section-num">2</span> Развёртывание {#развёртывание}
 
--   [Установка сервера afs]({{< relref "2023-08-28-afs-server-installation" >}})
--   [Настройка Openldap]({{< relref "2023-09-02-configure-openldap-rocky-linux" >}})
+-   [Установка сервера afs]({{% relref "2023-08-28-afs-server-installation" %}})
+-   [Настройка Openldap]({{% relref "2023-09-02-configure-openldap-rocky-linux" %}})
 
 
 ## <span class="section-num">3</span> Миграция {#миграция}
 
--   [Перенос Openldap на другую машину]({{< relref "2023-09-01-openldap-migration" >}})
--   [Перенос kerberos на другую машину]({{< relref "2023-09-03-kerberos-migration" >}})
+-   [Перенос Openldap на другую машину]({{% relref "2023-09-01-openldap-migration" %}})
+-   [Перенос kerberos на другую машину]({{% relref "2023-09-03-kerberos-migration" %}})

@@ -18,7 +18,7 @@ slug: "course-administration-network-subsystems-preparation"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [Курс Администрирование сетевых подсистем]({{< relref "courses/net-os-admin" >}})
+-   [Курс Администрирование сетевых подсистем]({{% relref "courses/net-os-admin" %}})
 
 
 ## <span class="section-num">2</span> Требования к оборудованию {#требования-к-оборудованию}
@@ -182,8 +182,8 @@ slug: "course-administration-network-subsystems-preparation"
 
 ## <span class="section-num">4</span> Оценивание {#оценивание}
 
--   [Критериальное оценивание лабораторных работ]({{< relref "2020-10-12-criteria-based-assessment-laboratory-work" >}})
--   [Критериальное оценивание докладов]({{< relref "2020-12-08-criteria-assessment-presentation" >}})
+-   [Критериальное оценивание лабораторных работ]({{% relref "2020-10-12-criteria-based-assessment-laboratory-work" %}})
+-   [Критериальное оценивание докладов]({{% relref "2020-12-08-criteria-assessment-presentation" %}})
 
 
 ## <span class="section-num">5</span> Ресурсы {#ресурсы}

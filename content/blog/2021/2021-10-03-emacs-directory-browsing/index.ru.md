@@ -63,7 +63,7 @@ slug: "emacs-directory-browsing"
 
 ### <span class="section-num">3.3</span> Neotree {#neotree}
 
--   [Emacs. Neotree]({{< relref "2022-03-23-emacs-neotree" >}})
+-   [Emacs. Neotree]({{% relref "2022-03-23-emacs-neotree" %}})
 -   _Neotree_ основан на идее NerdTree для Vim.
 -   Репозиторий: <https://github.com/jaypei/emacs-neotree>
 

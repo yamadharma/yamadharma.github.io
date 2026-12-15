@@ -24,7 +24,7 @@ slug: "emacs-spellchecking-flyspell-correct"
 ## <span class="section-num">2</span> Прагматика {#прагматика}
 
 -   Для исправления слов с стандартном интерфейсе _flyspell_ используется мышка.
--   Данный пакет позволяет использовать клавиатурные сочетания в связке с разными пакетами завершения (см. [Emacs. Completion systems]({{< relref "2022-08-15-emacs-completion-systems" >}})).
+-   Данный пакет позволяет использовать клавиатурные сочетания в связке с разными пакетами завершения (см. [Emacs. Completion systems]({{% relref "2022-08-15-emacs-completion-systems" %}})).
 
 
 ## <span class="section-num">3</span> Функциональность {#функциональность}

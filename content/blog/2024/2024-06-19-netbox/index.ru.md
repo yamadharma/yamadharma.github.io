@@ -41,21 +41,21 @@ slug: "netbox"
 
 ## <span class="section-num">2</span> Установка {#установка}
 
--   [NetBox. Установка]({{< relref "2024-06-19-netbox-install" >}})
--   [NetBox. Первоначальная настройка]({{< relref "2024-09-03-netbox-initial-setup" >}})
+-   [NetBox. Установка]({{% relref "2024-06-19-netbox-install" %}})
+-   [NetBox. Первоначальная настройка]({{% relref "2024-09-03-netbox-initial-setup" %}})
 
 
 ## <span class="section-num">3</span> Плагины {#плагины}
 
--   [NetBox. Плагины]({{< relref "2024-07-22-netbox-plugins" >}})
+-   [NetBox. Плагины]({{% relref "2024-07-22-netbox-plugins" %}})
 
 
 ### <span class="section-num">3.1</span> DHCP {#dhcp}
 
--   [NetBox. Плагин netbox-kea]({{< relref "2024-07-22-netbox-plugin-netbox-kea" >}})
+-   [NetBox. Плагин netbox-kea]({{% relref "2024-07-22-netbox-plugin-netbox-kea" %}})
     -   Позволяет получать информацию о выданных адресах.
 
 
 ### <span class="section-num">3.2</span> DNS {#dns}
 
--   [Netbox. Плагин для DNS]({{< relref "2025-03-26--netbox-dns-plugin" >}})
+-   [Netbox. Плагин для DNS]({{% relref "2025-03-26--netbox-dns-plugin" %}})

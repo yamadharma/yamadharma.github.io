@@ -111,5 +111,5 @@ slug: "synchronizing-files-syncthing"
 
 ## <span class="section-num">5</span> Настройка синхронизации {#настройка-синхронизации}
 
--   [Syncthing. Командная строка]({{< relref "2024-05-29-syncthing-cli" >}})
--   [Syncthing. Частный релей]({{< relref "2026-05-25--syncthing-private-relay" >}})
+-   [Syncthing. Командная строка]({{% relref "2024-05-29-syncthing-cli" %}})
+-   [Syncthing. Частный релей]({{% relref "2026-05-25--syncthing-private-relay" %}})

@@ -20,11 +20,11 @@ slug: "time-management"
 
 ### Электрическая почта {#электрическая-почта}
 
--   [Inbox Zero]({{< relref "2020-12-22-inbox-zero" >}})
--   [Inbox Infinity]({{< relref "2020-12-22-inbox_infinity" >}})
+-   [Inbox Zero]({{% relref "2020-12-22-inbox-zero" %}})
+-   [Inbox Infinity]({{% relref "2020-12-22-inbox_infinity" %}})
 
 
 ### Общие методы управления временем {#общие-методы-управления-временем}
 
--   [Метод GTD]({{< relref "2021-07-12-gtd-method" >}})
--   [Метод pomodoro]({{< relref "2022-12-18-pomodoro" >}})
+-   [Метод GTD]({{% relref "2021-07-12-gtd-method" %}})
+-   [Метод pomodoro]({{% relref "2022-12-18-pomodoro" %}})

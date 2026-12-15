@@ -42,14 +42,14 @@ slug: "dhcp-kea-server"
 
 ## <span class="section-num">2</span> Установка {#установка}
 
--   [DHCP. Установка сервера DHCP Kea]({{< relref "2024-05-07-dhcp-server-installation" >}})
+-   [DHCP. Установка сервера DHCP Kea]({{% relref "2024-05-07-dhcp-server-installation" %}})
 
 
 ## <span class="section-num">3</span> Настройка {#настройка}
 
--   [Динамическое обновление DNS-сервера BIND при помощи Kea DHCP]({{< relref "2024-06-18-dynamically-updating-bind-dns-kea-dhcp" >}})
+-   [Динамическое обновление DNS-сервера BIND при помощи Kea DHCP]({{% relref "2024-06-18-dynamically-updating-bind-dns-kea-dhcp" %}})
 
 
 ## <span class="section-num">4</span> Дополнения {#дополнения}
 
--   [NetBox. Плагин netbox-kea]({{< relref "2024-07-22-netbox-plugin-netbox-kea" >}})
+-   [NetBox. Плагин netbox-kea]({{% relref "2024-07-22-netbox-plugin-netbox-kea" %}})

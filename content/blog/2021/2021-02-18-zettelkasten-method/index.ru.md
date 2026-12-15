@@ -34,10 +34,10 @@ slug: "zettelkasten-method"
 
 ## <span class="section-num">3</span> Принципы Zettelkasten {#принципы-zettelkasten}
 
--   [Принципы Zettelkasten]({{< relref "2023-07-05-zettelkasten-principles" >}})
--   [Нумерация Folgezettel]({{< relref "2025-02-08--folgezettel-numbering" >}})
--   [Вечнозелёные заметки]({{< relref "2023-06-01-evergreen-notes" >}})
--   [Мышление письмом]({{< relref "2023-06-22-thinking-writing" >}})
+-   [Принципы Zettelkasten]({{% relref "2023-07-05-zettelkasten-principles" %}})
+-   [Нумерация Folgezettel]({{% relref "2025-02-08--folgezettel-numbering" %}})
+-   [Вечнозелёные заметки]({{% relref "2023-06-01-evergreen-notes" %}})
+-   [Мышление письмом]({{% relref "2023-06-22-thinking-writing" %}})
 
 
 ## <span class="section-num">4</span> Ресурсы {#ресурсы}

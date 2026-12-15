@@ -187,7 +187,7 @@ echo "Готово. Ключи восстановлены в $SSH_DIR"
     ssh -i /tmp/prod_rsa user@prod-web-01
     ```
 
--   Через `ssh-agent` (см. [Агент для ключей ssh-agent]({{< relref "2024-08-22-ssh-agent" >}})):
+-   Через `ssh-agent` (см. [Агент для ключей ssh-agent]({{% relref "2024-08-22-ssh-agent" %}})):
     ```shell
     # Добавить ключ в агент, не сохраняя на диск
     gopass show ssh/hosts/prod-web-01/id_rsa | ssh-add -

@@ -48,12 +48,12 @@ slug: "firefox-extention"
 
 #### <span class="section-num">1.2.1</span> Bukubrow {#bukubrow}
 
--   [Менеджер закладок buku]({{< relref "2024-06-22-buku-bookmark-manager" >}})
+-   [Менеджер закладок buku]({{% relref "2024-06-22-buku-bookmark-manager" %}})
 -   Репозиторий: <https://github.com/samhh/bukubrow-webext>
 -   Firefox: <https://addons.mozilla.org/en-US/firefox/addon/bukubrow/>
 -   Chrome/Chromium: <https://chrome.google.com/webstore/detail/bukubrow/ghniladkapjacfajiooekgkfopkjblpn>
 -   Переведён в неподдерживаемое состояние <span class="timestamp-wrapper"><span class="timestamp">[2024-09-07 Сб]</span></span>.
--   Предполагается замена на использование лаунчера (см. [Лаунчеры]({{< relref "2024-08-11-launcher" >}})).
+-   Предполагается замена на использование лаунчера (см. [Лаунчеры]({{% relref "2024-08-11-launcher" %}})).
 
 
 ### <span class="section-num">1.3</span> Навигация {#навигация}
@@ -61,7 +61,7 @@ slug: "firefox-extention"
 
 #### <span class="section-num">1.3.1</span> Vimium C {#vimium-c}
 
--   [Vim. Клавиатура. Броузеры]({{< relref "2023-08-19-vim-keyboard-browsers" >}})
+-   [Vim. Клавиатура. Броузеры]({{% relref "2023-08-19-vim-keyboard-browsers" %}})
 -   Навигация в стиле Vim.
 -   Репозиторий: <https://github.com/gdh1995/vimium-c>
 -   Firefox: <https://addons.mozilla.org/ru/firefox/addon/vimium-c/>
@@ -72,7 +72,7 @@ slug: "firefox-extention"
 
 #### <span class="section-num">1.4.1</span> Browserpass {#browserpass}
 
--   [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}})
+-   [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}})
 -   Работа с паролями через парольный менеджер _pass_.
 -   Репозиторий: <https://github.com/browserpass/browserpass-extension>
 -   Firefox: <https://github.com/browserpass/browserpass-extension>
@@ -80,7 +80,7 @@ slug: "firefox-extention"
 
 #### <span class="section-num">1.4.2</span> Gopass Bridge {#gopass-bridge}
 
--   [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}})
+-   [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}})
 -   Работа с паролями через парольный менеджер _gopass_.
 -   Репозиторий: <https://github.com/gopasspw/gopassbridge>
 -   Firefox: <https://addons.mozilla.org/en-US/firefox/addon/gopass-bridge/>

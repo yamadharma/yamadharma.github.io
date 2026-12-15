@@ -23,7 +23,7 @@ slug: "gentoo-post-installation"
 
 ## <span class="section-num">2</span> Настройка репозиториев {#настройка-репозиториев}
 
--   Настройка репозиториев исходит из того, что я использую свой репозиторий с конфигурациями (см. [Gentoo. Репозиторий karma]({{< relref "2024-05-25-gentoo-karma-repository" >}})).
+-   Настройка репозиториев исходит из того, что я использую свой репозиторий с конфигурациями (см. [Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})).
 
 
 ### <span class="section-num">2.1</span> Репозиторий gentoo {#репозиторий-gentoo}
@@ -37,7 +37,7 @@ slug: "gentoo-post-installation"
 
 ### <span class="section-num">2.2</span> Репозитории karma {#репозитории-karma}
 
--   Установите репозитории с настройками (см. [Gentoo. Репозиторий karma]({{< relref "2024-05-25-gentoo-karma-repository" >}}))
+-   Установите репозитории с настройками (см. [Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}}))
 -   Добавьте репозиторий `karma`:
     ```shell
     eselect repository add karma git https://github.com/yamadharma/karma.git
@@ -68,7 +68,7 @@ slug: "gentoo-post-installation"
 
 ### <span class="section-num">2.4</span> Дополнительные оверлеи {#дополнительные-оверлеи}
 
--   [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})
+-   [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})
 
 
 #### <span class="section-num">2.4.1</span> guru {#guru}
@@ -122,7 +122,7 @@ slug: "gentoo-post-installation"
 
 #### <span class="section-num">3.2.1</span> Файловый менеджер mc {#файловый-менеджер-mc}
 
--   [Файловый менеджер Midnight Commander]({{< relref "2023-08-26-midnight-commander-file-manager" >}})
+-   [Файловый менеджер Midnight Commander]({{% relref "2023-08-26-midnight-commander-file-manager" %}})
 -   Установка файлового менеджера mc:
     ```shell
     ## Установка файлового менеджера mc
@@ -171,7 +171,7 @@ slug: "gentoo-post-installation"
 
 #### <span class="section-num">3.3.3</span> Sway {#sway}
 
--   [Переход на Sway]({{< relref "2020-09-10-migration-sway" >}})
+-   [Переход на Sway]({{% relref "2020-09-10-migration-sway" %}})
 -   Для установки Gnome необходимо использовать файл `sway.sh`:
     ```shell
     . ./config.sh
@@ -237,7 +237,7 @@ slug: "gentoo-post-installation"
         ```shell
         ## Gitea
         ```
-    -   Утилита командной строки для работы с сервером Gitea (см. [Взаимодействие с gitea из командной строки]({{< relref "2023-11-11-interacting-gitea-command-line" >}})):
+    -   Утилита командной строки для работы с сервером Gitea (см. [Взаимодействие с gitea из командной строки]({{% relref "2023-11-11-interacting-gitea-command-line" %}})):
         ```shell
         emerge ${EMERGE_FLAGS} dev-util/tea
         ```
@@ -271,7 +271,7 @@ slug: "gentoo-post-installation"
 
 1.  pnpm
 
-    -   Управление пакетами Node.js (оверлей `karma`, см. [Gentoo. Репозиторий karma]({{< relref "2024-05-25-gentoo-karma-repository" >}})):
+    -   Управление пакетами Node.js (оверлей `karma`, см. [Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})):
         ```shell
         emerge ${EMERGE_FLAGS} sys-apps/pnpm
         ```
@@ -335,7 +335,7 @@ slug: "gentoo-post-installation"
 
 #### <span class="section-num">3.6.1</span> Дедупликация файлов {#дедупликация-файлов}
 
--   Установим _jdupes_ (см. [Дедупликация файлов. jdupes]({{< relref "2024-02-23-file-deduplication-jdupes" >}})):
+-   Установим _jdupes_ (см. [Дедупликация файлов. jdupes]({{% relref "2024-02-23-file-deduplication-jdupes" %}})):
     ```shell
     emerge ${EMERGE_FLAGS} jdupes
     ```
@@ -347,11 +347,11 @@ slug: "gentoo-post-installation"
     ```shell
     emerge ${EMERGE_FLAGS} gentoo-sources
     ```
--   Создание установочного образа (см. [Gentoo. Пакет installkernel]({{< relref "2025-05-22--gentoo-installkernel" >}})):
+-   Создание установочного образа (см. [Gentoo. Пакет installkernel]({{% relref "2025-05-22--gentoo-installkernel" %}})):
     ```shell
     emerge ${EMERGE_FLAGS} installkernel
     ```
--   Управление очисткой ядер (см. [Gentoo. Пакет eclean-kernel]({{< relref "2025-07-13--gentoo-eclean-kernel" >}})):
+-   Управление очисткой ядер (см. [Gentoo. Пакет eclean-kernel]({{% relref "2025-07-13--gentoo-eclean-kernel" %}})):
     ```shell
     emerge ${EMERGE_FLAGS} app-admin/eclean-kernel
     ```
@@ -368,7 +368,7 @@ slug: "gentoo-post-installation"
 
 #### <span class="section-num">3.7.1</span> Менеджер закладок buku {#менеджер-закладок-buku}
 
--   [Менеджер закладок buku]({{< relref "2024-06-22-buku-bookmark-manager" >}})
+-   [Менеджер закладок buku]({{% relref "2024-06-22-buku-bookmark-manager" %}})
 -   Установим менеджер закладок:
     ```shell
     ## Buku
@@ -395,11 +395,11 @@ slug: "gentoo-post-installation"
 
 1.  Markdown
 
-    -   Pandoc (см. [Pandoc]({{< relref "2021-08-28-pandoc" >}})):
+    -   Pandoc (см. [Pandoc]({{% relref "2021-08-28-pandoc" %}})):
         ```shell
         emerge ${EMERGE_FLAGS} app-text/pandoc-bin
         ```
-    -   Quarto (см. [Система Quarto]({{< relref "2025-03-22--quarto-system" >}})):
+    -   Quarto (см. [Система Quarto]({{% relref "2025-03-22--quarto-system" %}})):
         ```shell
         emerge ${EMERGE_FLAGS} app-text/quarto
         ```
@@ -407,7 +407,7 @@ slug: "gentoo-post-installation"
 
 #### <span class="section-num">3.7.4</span> Чтение {#чтение}
 
--   Calibre (см. [Каталогизатор книг Calibre]({{< relref "2025-02-04--calibre-book-cataloger" >}})):
+-   Calibre (см. [Каталогизатор книг Calibre]({{% relref "2025-02-04--calibre-book-cataloger" %}})):
     ```shell
     emerge ${EMERGE_FLAGS} app-text/calibre
     ```

@@ -137,7 +137,7 @@ VPN. Реализация Amnezia VPN.
 
 #### <span class="section-num">2.1.3</span> Gentoo {#gentoo}
 
--   Установка из репозитория karma (см. [Gentoo. Репозиторий karma]({{< relref "2024-05-25-gentoo-karma-repository" >}})):
+-   Установка из репозитория karma (см. [Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})):
     ```shell
     emerge amnezia-client-bin
     ```

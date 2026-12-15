@@ -24,7 +24,7 @@ slug: "emacs-mail"
 
 #### <span class="section-num">1.1.1</span> Gnus {#gnus}
 
--   [Emacs. Почта. GNUS]({{< relref "2020-12-21-emacs-mail-gnus" >}})
+-   [Emacs. Почта. GNUS]({{% relref "2020-12-21-emacs-mail-gnus" %}})
 
 
 #### <span class="section-num">1.1.2</span> WanderLust {#wanderlust}
@@ -49,12 +49,12 @@ slug: "emacs-mail"
 -   Изначально работает с одной учётной записью, несколько учётных записей объединяются в одну локальную.
 -   Не поддерживает операции для работы с почтовым ящиком на сервере. На сервере ничего не изменяется.
 -   Не рендерит html-почту.
--   Подходит для стратегии Inbox Infinity (см. [Inbox Infinity]({{< relref "2020-12-22-inbox_infinity" >}}))
+-   Подходит для стратегии Inbox Infinity (см. [Inbox Infinity]({{% relref "2020-12-22-inbox_infinity" %}}))
 
 
 #### <span class="section-num">1.2.2</span> mu4e {#mu4e}
 
--   [Emacs. Почта. Mu4e]({{< relref "2020-12-24-emacs-mail-mu4e" >}})
+-   [Emacs. Почта. Mu4e]({{% relref "2020-12-24-emacs-mail-mu4e" %}})
 -   URL: <https://www.djcbsoftware.nl/code/mu/>
 -   Является интерфейсом для консольного клиента `mu`.
 -   Интерфейс ориентирован на папки.
@@ -67,9 +67,9 @@ slug: "emacs-mail"
 -   Поддерживает почтовые операции на сервере, такие как перемещение, удаление и т.д.
 -   Содержимое html-письма рендерится с помощью Webkit в качестве бэкэнда и отображается как pdf.
 -   Автозаполнение адресов на основе сообщений (нет необходимости в управлении адресными книгами).
--   Подходит для стратегии Zero Inbox (см. [Inbox Zero]({{< relref "2020-12-22-inbox-zero" >}}))
+-   Подходит для стратегии Zero Inbox (см. [Inbox Zero]({{% relref "2020-12-22-inbox-zero" %}}))
 
 
 ### <span class="section-num">1.3</span> Создание почтового отправления {#создание-почтового-отправления}
 
--   [Emacs. Почта. Message-mode]({{< relref "2021-09-27-emacs-mail-message-mode" >}})
+-   [Emacs. Почта. Message-mode]({{% relref "2021-09-27-emacs-mail-message-mode" %}})

@@ -29,7 +29,7 @@ slug: "bib-file-cited"
 
 -   CTAN: <https://ctan.org/pkg/bibexport>
 -   Поставляется в составе дистрибутива _TeX Live_.
--   Работает с полями bibtex, не поддерживает biblatex (см. [bibtex vs biblatex]({{< relref "2022-09-11-bibtex-biblatex" >}})).
+-   Работает с полями bibtex, не поддерживает biblatex (см. [bibtex vs biblatex]({{% relref "2022-09-11-bibtex-biblatex" %}})).
 -   Можно добавить свои поля.
 -   Не совместим с _biber_.
 

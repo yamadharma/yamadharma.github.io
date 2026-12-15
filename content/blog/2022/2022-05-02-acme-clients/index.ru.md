@@ -18,7 +18,7 @@ slug: "acme-clients"
 
 ## <span class="section-num">1</span> Certbot {#certbot}
 
--   [Клиенты ACME. Certbot]({{< relref "2022-05-02-acme-clients-certbot" >}})
+-   [Клиенты ACME. Certbot]({{% relref "2022-05-02-acme-clients-certbot" %}})
 -   Наиболее популярный клиент ACME.
 -   Основной провайдер: Let's Encrypt.
 -   Написан на _python_.
@@ -27,4 +27,4 @@ slug: "acme-clients"
 
 ## <span class="section-num">2</span> acme.sh {#acme-dot-sh}
 
--   [Клиенты ACME. acme.sh]({{< relref "2022-05-02-acme-clients-acme-sh" >}})
+-   [Клиенты ACME. acme.sh]({{% relref "2022-05-02-acme-clients-acme-sh" %}})

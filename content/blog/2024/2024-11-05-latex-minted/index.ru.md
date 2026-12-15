@@ -22,7 +22,7 @@ slug: "latex-minted"
 
 ## <span class="section-num">2</span> Тонкости набора {#тонкости-набора}
 
--   [LaTeX. Греческие буквы в листингах]({{< relref "2022-07-15-latex-greek-letters-listings" >}})
+-   [LaTeX. Греческие буквы в листингах]({{% relref "2022-07-15-latex-greek-letters-listings" %}})
 
 
 ## <span class="section-num">3</span> Параметры команды и окружения Minted {#параметры-команды-и-окружения-minted}

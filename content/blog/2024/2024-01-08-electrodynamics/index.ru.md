@@ -18,7 +18,7 @@ slug: "electrodynamics"
 
 ## <span class="section-num">1</span> Геометризация электродинамики {#геометризация-электродинамики}
 
--   [Геометризация электродинамики]({{< relref "2022-04-06-geometrization-electrodynamics" >}})
+-   [Геометризация электродинамики]({{% relref "2022-04-06-geometrization-electrodynamics" %}})
 
 
 ## <span class="section-num">2</span> Модели электродинамики {#модели-электродинамики}

@@ -32,7 +32,7 @@ slug: "ipv6-tunnelbrokers"
 
 ### <span class="section-num">1.2</span> IP4market {#ip4market}
 
--   [IPv6. Туннельные брокеры. Ip4market]({{< relref "2023-06-30-ipv6-tunnel-broker-ip4market" >}})
+-   [IPv6. Туннельные брокеры. Ip4market]({{% relref "2023-06-30-ipv6-tunnel-broker-ip4market" %}})
 -   Сайт: <http://ipv6.ip4market.ru/>
 -   Точки присутствия (PoPs): 1
 -   Расположение: Россия

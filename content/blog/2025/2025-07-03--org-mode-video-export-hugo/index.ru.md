@@ -20,11 +20,11 @@ Org-mode. Экспорт ссылок на видео в Hugo
 
 -   Нужно экспортировать ссылки на видео не только в Hugo, но и в Markdown.
     -   Неудобно прописывать это дважды.
--   Синтаксис видео во вкладках (см. [Hugo. Видео во вкладках]({{< relref "2022-06-26-hugo-video-tabs" >}})) не зафиксирован.
+-   Синтаксис видео во вкладках (см. [Hugo. Видео во вкладках]({{% relref "2022-06-26-hugo-video-tabs" %}})) не зафиксирован.
     -   Пришлось переписывать все низкоуровневые вызовы при смене синтаксиса.
     -   Хотелось бы зафиксировать форму записи.
--   Решение: использование макросов org-mode (см. [Org-mode. Макросы]({{< relref "2025-06-08--org-mode-macro" >}})).
--   Будем использовать синтаксис от вкладок jQuery (см. [Hugo. Вкладки jquery]({{< relref "2025-07-03--hugo-tabbed-view-jquery" >}})).
+-   Решение: использование макросов org-mode (см. [Org-mode. Макросы]({{% relref "2025-06-08--org-mode-macro" %}})).
+-   Будем использовать синтаксис от вкладок jQuery (см. [Hugo. Вкладки jquery]({{% relref "2025-07-03--hugo-tabbed-view-jquery" %}})).
 
 
 ## <span class="section-num">2</span> Экспорт видео. Решение 1 {#экспорт-видео-dot-решение-1}
@@ -50,9 +50,9 @@ Org-mode. Экспорт ссылок на видео в Hugo
     #+macro: vkvideo (eval (cond ((org-export-derived-backend-p org-export-current-backend 'hugo) (concat "@@hugo:{{</* vkvideo oid=" $1 " id=" $2 " hd=2 */>}}@@")) ((org-export-derived-backend-p org-export-current-backend (or 'md 'markdown 'gfm)) (concat "@@html:[![VKvideo](" $3 "){width=560px}](https://vkvideo.ru/video" $1 "_" $2 ")@@"))))
     ```
 -   Здесь используются сокращения для видео:
-    -   [Hugo shortcode. Видео на VK Video]({{< relref "2023-08-24-hugo-shortcode-vkvideo" >}})
-    -   [Сокращение для видео Rutube для Hugo]({{< relref "2022-04-04-shortcode-video-rutube-hugo" >}})
-    -   [Сокращение для видео Платформа для Hugo]({{< relref "2024-11-09-shortcode-video-plvideo-hugo" >}})
+    -   [Hugo shortcode. Видео на VK Video]({{% relref "2023-08-24-hugo-shortcode-vkvideo" %}})
+    -   [Сокращение для видео Rutube для Hugo]({{% relref "2022-04-04-shortcode-video-rutube-hugo" %}})
+    -   [Сокращение для видео Платформа для Hugo]({{% relref "2024-11-09-shortcode-video-plvideo-hugo" %}})
 
 
 ## <span class="section-num">4</span> Поддержка вкладок {#поддержка-вкладок}

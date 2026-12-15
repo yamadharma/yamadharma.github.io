@@ -21,12 +21,12 @@ slug: "books-sysadmin"
 
 ### <span class="section-num">1.1</span> Linux {#linux}
 
--   [Ванденбринк, Р. (2024): Linux для сетевых инженеров]({{< relref "2024-01-24-vandenbrink_book_linux-networking-professionals_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Ванденбринк, Р. (2024): Linux для сетевых инженеров]({{% relref "2024-01-24-vandenbrink_book_linux-networking-professionals_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ### <span class="section-num">1.2</span> Организация системного администрирования {#организация-системного-администрирования}
 
--   [Лимончелли, Т. А. et al. (2018): Практика системного и сетевого администрирования]({{< relref "2024-01-27-limoncelli_book_practice-system-network-administration_ru" >}}) [<a href="#citeproc_bib_item_2">2</a>]
+-   [Лимончелли, Т. А. et al. (2018): Практика системного и сетевого администрирования]({{% relref "2024-01-27-limoncelli_book_practice-system-network-administration_ru" %}}) [<a href="#citeproc_bib_item_2">2</a>]
 
 
 ## <span class="section-num">2</span> Библиография {#библиография}

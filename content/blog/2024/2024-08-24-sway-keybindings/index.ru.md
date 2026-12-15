@@ -61,7 +61,7 @@ Sway. Сочетания клавиш.
 
 2.  Установка
 
-    -   Gentoo (оверлей karma, см. [Gentoo. Репозиторий karma]({{< relref "2024-05-25-gentoo-karma-repository" >}})):
+    -   Gentoo (оверлей karma, см. [Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})):
         ```shell
         emerge -v gui-apps/remontoire
         ```

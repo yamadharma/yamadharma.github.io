@@ -99,7 +99,7 @@ slug: "keyboard-miryoku-layout"
 
 ### <span class="section-num">3.1</span> Kanata {#kanata}
 
--   [Раскладка клавиатуры. kanata]({{< relref "2024-11-13-keymap-control-kanata" >}})
+-   [Раскладка клавиатуры. kanata]({{% relref "2024-11-13-keymap-control-kanata" %}})
 
 
 #### <span class="section-num">3.1.1</span> trapier/miryoku_kanata {#trapier-miryoku-kanata}

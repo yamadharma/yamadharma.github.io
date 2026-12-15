@@ -32,7 +32,7 @@ slug: "research-repositories"
 ### <span class="section-num">2.1</span> arXiv.org {#arxiv-dot-org}
 
 -   <https://arxiv.org/>
--   [Biblatex. Препринты]({{< relref "2022-11-24-biblatex-eprints" >}})
+-   [Biblatex. Препринты]({{% relref "2022-11-24-biblatex-eprints" %}})
 -   Крупнейший бесплатный архив электронных публикаций научных статей и их препринтов по физике, математике, астрономии, информатике и биологии.
 
 
@@ -41,7 +41,7 @@ slug: "research-repositories"
 
 ### <span class="section-num">3.1</span> Zenodo {#zenodo}
 
--   [Репозитории для научных исследований. Zenodo]({{< relref "2025-08-27--research-repositories-zenodo" >}})
+-   [Репозитории для научных исследований. Zenodo]({{% relref "2025-08-27--research-repositories-zenodo" %}})
 -   <https://zenodo.org/>
 -   Репозиторий научных данных.
 -   Предназначен для хранения «всех результатов исследований любого направления науки».

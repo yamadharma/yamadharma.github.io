@@ -18,12 +18,12 @@ slug: "landau-lev-davidovich"
 
 ## <span class="section-num">1</span> О нём {#о-нём}
 
--   [Ландау, Лев Давидович. Биография]({{< relref "2024-01-13-landau-lev-davidovich-biography" >}})
+-   [Ландау, Лев Давидович. Биография]({{% relref "2024-01-13-landau-lev-davidovich-biography" %}})
 
 
 ## <span class="section-num">2</span> Публикации {#публикации}
 
--   [Ландау, Л. Д. &amp; Лифшиц, Е. М. (1938--1989) Теоретическая физика]({{< relref "2026-09-05--ll_mvbook_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Ландау, Л. Д. &amp; Лифшиц, Е. М. (1938--1989) Теоретическая физика]({{% relref "2026-09-05--ll_mvbook_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ## <span class="section-num">3</span> Библиография {#библиография}

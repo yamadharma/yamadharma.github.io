@@ -21,7 +21,7 @@ slug: "librenms-monitoring-system"
 -   Сайт: <https://www.librenms.org/>.
 -   Документация: <https://docs.librenms.org/>.
 -   Репозиторий: <https://github.com/librenms/librenms/>.
--   LibreNMS --- форк Observium (см. [Система мониторинга Observium]({{< relref "2023-03-02-observium-monitoring-system" >}})).
+-   LibreNMS --- форк Observium (см. [Система мониторинга Observium]({{% relref "2023-03-02-observium-monitoring-system" %}})).
 -   LibreNMS был создан из последней версии Observium под лицензией GPL (2013 год).
 -   Можно мигрировать с Observium на LibreNMS.
 -   Нет платной поддержки.
@@ -30,8 +30,8 @@ slug: "librenms-monitoring-system"
 
 ## <span class="section-num">2</span> Установка {#установка}
 
--   [Установка LibreNMS]({{< relref "2024-04-26-librenms-installation" >}})
--   [LibreNMS. Миграция с Observium]({{< relref "2024-04-26-librenms-observium-migration" >}})
+-   [Установка LibreNMS]({{% relref "2024-04-26-librenms-installation" %}})
+-   [LibreNMS. Миграция с Observium]({{% relref "2024-04-26-librenms-observium-migration" %}})
 
 
 ## <span class="section-num">3</span> Дополнения {#дополнения}
@@ -39,4 +39,4 @@ slug: "librenms-monitoring-system"
 
 ### <span class="section-num">3.1</span> Oxidized {#oxidized}
 
--   [Система управления конфигурациями Oxidized]({{< relref "2024-04-26-oxidized" >}})
+-   [Система управления конфигурациями Oxidized]({{% relref "2024-04-26-oxidized" %}})

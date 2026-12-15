@@ -25,11 +25,11 @@ slug: "chert-anatomy-show-business"
 ## Backlinks {#backlinks}
 
 
-### [Прочитанные книги. 2021]({{< relref "2021-01-06-books-2021" >}}) {#прочитанные-книги-dot-2021}
+### [Прочитанные книги. 2021]({{% relref "2021-01-06-books-2021" %}}) {#прочитанные-книги-dot-2021}
 
-<span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 19:49] </span></span> [Чёрт И. - Анатомия шоу-бизнеса]({{< relref "2021-01-10-chert-anatomy-show-business" >}})
+<span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 19:49] </span></span> [Чёрт И. - Анатомия шоу-бизнеса]({{% relref "2021-01-10-chert-anatomy-show-business" %}})
 
 
-### [Книги. Культура]({{< relref "2021-01-10-books-culture" >}}) {#книги-dot-культура}
+### [Книги. Культура]({{% relref "2021-01-10-books-culture" %}}) {#книги-dot-культура}
 
-<span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 19:49] </span></span> [Чёрт И. - Анатомия шоу-бизнеса]({{< relref "2021-01-10-chert-anatomy-show-business" >}})
+<span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 19:49] </span></span> [Чёрт И. - Анатомия шоу-бизнеса]({{% relref "2021-01-10-chert-anatomy-show-business" %}})

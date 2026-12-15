@@ -40,7 +40,7 @@ slug: "hugo-template-for-scientists"
 
 ## <span class="section-num">2</span> Обновление шаблонов Wowchemy {#обновление-шаблонов-wowchemy}
 
--   [Hugo. HugoBlox. Обновление шаблонов]({{< relref "2026-01-21--hugo-hugoblox-update-template" >}})
+-   [Hugo. HugoBlox. Обновление шаблонов]({{% relref "2026-01-21--hugo-hugoblox-update-template" %}})
 
 
 ## <span class="section-num">3</span> Устранение проблем {#устранение-проблем}
@@ -87,12 +87,12 @@ slug: "hugo-template-for-scientists"
 
 ## <span class="section-num">5</span> Типы контента Wowchemy {#типы-контента-wowchemy}
 
--   [Hugo. Wowchemy. Book]({{< relref "2022-11-22-hugo-wowchemy-book" >}})
--   [Hugo. Hugoblox. Events]({{< relref "2026-03-17--hugo-hugoblox-events" >}})
--   [Hugo. Hugoblox. Слайды]({{< relref "2026-03-17--hugo-hugoblox-slides" >}})
+-   [Hugo. Wowchemy. Book]({{% relref "2022-11-22-hugo-wowchemy-book" %}})
+-   [Hugo. Hugoblox. Events]({{% relref "2026-03-17--hugo-hugoblox-events" %}})
+-   [Hugo. Hugoblox. Слайды]({{% relref "2026-03-17--hugo-hugoblox-slides" %}})
 
 
 ## <span class="section-num">6</span> Полезности {#полезности}
 
--   [Hugo. Шаблон для научных работников. Полезные скрипты]({{< relref "2025-01-08--hugo-template-for-scientists-scripts" >}})
--   [Hugo. Шаблон для научных работников. Библиография]({{< relref "2025-01-08--hugo-template-for-scientists-bibliography" >}})
+-   [Hugo. Шаблон для научных работников. Полезные скрипты]({{% relref "2025-01-08--hugo-template-for-scientists-scripts" %}})
+-   [Hugo. Шаблон для научных работников. Библиография]({{% relref "2025-01-08--hugo-template-for-scientists-bibliography" %}})

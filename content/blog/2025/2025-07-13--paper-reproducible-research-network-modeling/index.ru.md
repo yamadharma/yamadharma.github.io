@@ -37,19 +37,19 @@ slug: "paper-reproducible-research-network-modeling"
 
 #### <span class="section-num">2.2.1</span> Типы моделирования {#типы-моделирования}
 
--   [Подходы к моделированию]({{< relref "2021-02-21-modeling-approaches" >}})
+-   [Подходы к моделированию]({{% relref "2021-02-21-modeling-approaches" %}})
 
 
 #### <span class="section-num">2.2.2</span> Воспроизводимые исследования {#воспроизводимые-исследования}
 
--   [Воспроизводимые исследования]({{< relref "2024-02-04-reproducible-research" >}})
+-   [Воспроизводимые исследования]({{% relref "2024-02-04-reproducible-research" %}})
 
 
 #### <span class="section-num">2.2.3</span> Средства натурного моделирования {#средства-натурного-моделирования}
 
--   [Сети. Натурное моделирование]({{< relref "2025-07-20--networks-natural-modeling" >}})
--   [Средство натурного моделирования сетей GNS3]({{< relref "2022-05-07-gns3-network-simulation-tool" >}})
--   [Исследования. Натурный эксперимент (mininet) и имитационная модель (ns-2, ns-3)]({{< relref "2023-09-24-research-mininet-ns" >}})
+-   [Сети. Натурное моделирование]({{% relref "2025-07-20--networks-natural-modeling" %}})
+-   [Средство натурного моделирования сетей GNS3]({{% relref "2022-05-07-gns3-network-simulation-tool" %}})
+-   [Исследования. Натурный эксперимент (mininet) и имитационная модель (ns-2, ns-3)]({{% relref "2023-09-24-research-mininet-ns" %}})
 
 
 #### <span class="section-num">2.2.4</span> Исследование распределения трафика {#исследование-распределения-трафика}

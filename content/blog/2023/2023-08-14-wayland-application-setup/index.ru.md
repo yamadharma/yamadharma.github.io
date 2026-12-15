@@ -38,7 +38,7 @@ slug: "wayland-application-setup"
     ```shell
     --enable-webrtc-pipewire-capturer
     ```
--   Можно установить флаги запуска в конфигурационном файле (см. [Флаги запуска Google Chrome]({{< relref "2023-02-28-google-chrome-flags" >}})):
+-   Можно установить флаги запуска в конфигурационном файле (см. [Флаги запуска Google Chrome]({{% relref "2023-02-28-google-chrome-flags" %}})):
     ```shell
     ## /etc/chrome-flags.conf
     --ozone-platform-hint=auto

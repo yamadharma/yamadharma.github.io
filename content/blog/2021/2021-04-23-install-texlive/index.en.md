@@ -79,7 +79,7 @@ sudo ./install-tl
 
 ### <span class="section-num">3.2</span> Installing with a package manager {#installing-with-a-package-manager}
 
--   Windows. Use the Chocolatey package manager (see [Package manager for Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})).
+-   Windows. Use the Chocolatey package manager (see [Package manager for Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})).
 
 <!--listend-->
 

@@ -27,16 +27,16 @@ slug: "lightweight-markup-languages"
 
 ## <span class="section-num">2</span> Представители {#представители}
 
--   [Markdown]({{< relref "2021-08-28-markdown-markup-language" >}})
--   [Org-mode]({{< relref "2021-10-14-org-mode" >}})
+-   [Markdown]({{% relref "2021-08-28-markdown-markup-language" %}})
+-   [Org-mode]({{% relref "2021-10-14-org-mode" %}})
 -   BBCode
 -   reStructuredText
 -   Textile
 -   Вики-разметка
--   [Система Typst]({{< relref "2025-03-22--typst-system" >}})
--   [Система Quarto]({{< relref "2025-03-22--quarto-system" >}})
+-   [Система Typst]({{% relref "2025-03-22--typst-system" %}})
+-   [Система Quarto]({{% relref "2025-03-22--quarto-system" %}})
 
 
 ## <span class="section-num">3</span> Легковесные языки для записи математических выражений {#легковесные-языки-для-записи-математических-выражений}
 
--   [AsciiMath]({{< relref "2021-10-25-asciimath" >}})
+-   [AsciiMath]({{% relref "2021-10-25-asciimath" %}})

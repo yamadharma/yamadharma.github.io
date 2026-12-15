@@ -120,9 +120,9 @@ slug: "passkey"
 
 ### <span class="section-num">6.2</span> passless {#passless}
 
--   [Технология passkey. Реализация passless]({{< relref "2026-07-04--passkey-passless" >}})
+-   [Технология passkey. Реализация passless]({{% relref "2026-07-04--passkey-passless" %}})
 -   Репозиторий: <https://github.com/pando85/passless>
 -   Хранение:
-    -   менеджер паролей pass (см. [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}}));
+    -   менеджер паролей pass (см. [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}}));
     -   TPM 2.0;
     -   локальный файл.

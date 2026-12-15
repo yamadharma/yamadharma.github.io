@@ -21,12 +21,12 @@ slug: "books-science-history"
 
 ### <span class="section-num">1.1</span> 2015 {#2015}
 
--   <span class="timestamp-wrapper"><span class="timestamp">[2015-04-16 Чт 11:23] </span></span> [Ширах, Р. (2014): Ночь физиков Гейзенберг, Ган, Вайцзеккер и немецкая бомба]({{< relref "2015-04-16-schirach_book_nacht-physiker_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>].
+-   <span class="timestamp-wrapper"><span class="timestamp">[2015-04-16 Чт 11:23] </span></span> [Ширах, Р. (2014): Ночь физиков Гейзенберг, Ган, Вайцзеккер и немецкая бомба]({{% relref "2015-04-16-schirach_book_nacht-physiker_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>].
 
 
 ### <span class="section-num">1.2</span> 2023 {#2023}
 
--   [Галисон, П. (2022): Часы Эйнштейна, карты Пуанкаре. Империи времени]({{< relref "2023-08-20-galison_book_einstein-clocks-poincare-maps_ru" >}}) [<a href="#citeproc_bib_item_2">2</a>]
+-   [Галисон, П. (2022): Часы Эйнштейна, карты Пуанкаре. Империи времени]({{% relref "2023-08-20-galison_book_einstein-clocks-poincare-maps_ru" %}}) [<a href="#citeproc_bib_item_2">2</a>]
 
 
 ## <span class="section-num">2</span> Темы {#темы}
@@ -34,12 +34,12 @@ slug: "books-science-history"
 
 ### <span class="section-num">2.1</span> Кванты {#кванты}
 
--   [Ширах, Р. (2014): Ночь физиков Гейзенберг, Ган, Вайцзеккер и немецкая бомба]({{< relref "2015-04-16-schirach_book_nacht-physiker_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>].
+-   [Ширах, Р. (2014): Ночь физиков Гейзенберг, Ган, Вайцзеккер и немецкая бомба]({{% relref "2015-04-16-schirach_book_nacht-physiker_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>].
 
 
 ### <span class="section-num">2.2</span> Теория относительности {#теория-относительности}
 
--   [Галисон, П. (2022): Часы Эйнштейна, карты Пуанкаре. Империи времени]({{< relref "2023-08-20-galison_book_einstein-clocks-poincare-maps_ru" >}}) [<a href="#citeproc_bib_item_2">2</a>]
+-   [Галисон, П. (2022): Часы Эйнштейна, карты Пуанкаре. Империи времени]({{% relref "2023-08-20-galison_book_einstein-clocks-poincare-maps_ru" %}}) [<a href="#citeproc_bib_item_2">2</a>]
 
 
 ## <span class="section-num">3</span> Библиография {#библиография}

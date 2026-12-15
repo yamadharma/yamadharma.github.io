@@ -66,7 +66,7 @@ Emacs. Пакет tab-bar.
 
 ### <span class="section-num">3.2</span> Мои сочетания клавиш для tab-bar {#мои-сочетания-клавиш-для-tab-bar}
 
--   Вдохновлён пакетом [Emacs. tab-bar. Пакет tab-bar-lost-commands]({{< relref "2025-10-18--emacs-tab-bar-lost-commands" >}})
+-   Вдохновлён пакетом [Emacs. tab-bar. Пакет tab-bar-lost-commands]({{% relref "2025-10-18--emacs-tab-bar-lost-commands" %}})
 -   Используется `s-{` и `s-}` для перехода к предыдущему или следующему табу.
 -   Добавляется модификатор `Meta` к этим привязкам, чтобы они переключались на первую или последнюю вкладку.
 -   Добавляется модификатор `Control` к этим привязкам, чтобы сделать перемещать текущую вкладку назад или вперёд на одну позицию.
@@ -97,4 +97,4 @@ Emacs. Пакет tab-bar.
 
 -   Репозиторий: <https://github.com/fritzgrabo/tab-bar-lost-commands>
 -   Дополнительные команды для tab-bar.
--   [Emacs. tab-bar. Пакет tab-bar-lost-commands]({{< relref "2025-10-18--emacs-tab-bar-lost-commands" >}})
+-   [Emacs. tab-bar. Пакет tab-bar-lost-commands]({{% relref "2025-10-18--emacs-tab-bar-lost-commands" %}})

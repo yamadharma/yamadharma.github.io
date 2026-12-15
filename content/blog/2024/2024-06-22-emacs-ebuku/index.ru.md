@@ -18,7 +18,7 @@ Emacs. Пакет ebuku
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   Интерфейс к менеджеру закладок buku (см. [Менеджер закладок buku]({{< relref "2024-06-22-buku-bookmark-manager" >}})).
+-   Интерфейс к менеджеру закладок buku (см. [Менеджер закладок buku]({{% relref "2024-06-22-buku-bookmark-manager" %}})).
 -   Репозиторий: <https://github.com/flexibeast/ebuku>
 
 

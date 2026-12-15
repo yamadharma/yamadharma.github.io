@@ -33,7 +33,7 @@ slug: "choosing-linux-distribution"
     -   Ubuntu;
     -   Red Hat.
 -   В качестве основного дистрибутива была принята CentOS.
--   В связи с пертурбациями вокруг CentOS (см. [Замена Centos]({{< relref "2021-05-25-replacing-centos" >}})), предполагается замена на Rocky Linux.
+-   В связи с пертурбациями вокруг CentOS (см. [Замена Centos]({{% relref "2021-05-25-replacing-centos" %}})), предполагается замена на Rocky Linux.
 
 
 ## <span class="section-num">2</span> Обучение {#обучение}

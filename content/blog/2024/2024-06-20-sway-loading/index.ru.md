@@ -21,7 +21,7 @@ slug: "sway-loading"
 
 ## <span class="section-num">2</span> Загрузка переменных среды перед сессией {#загрузка-переменных-среды-перед-сессией}
 
--   Для работоспособности Sway необходимо часть переменных загрузить перед сессией (см. [Sway. Совместимость приложений]({{< relref "2024-06-20-sway-application-compatibility" >}})).
+-   Для работоспособности Sway необходимо часть переменных загрузить перед сессией (см. [Sway. Совместимость приложений]({{% relref "2024-06-20-sway-application-compatibility" %}})).
 
 
 ### <span class="section-num">2.1</span> Скрипт загрузки Sway {#скрипт-загрузки-sway}
@@ -125,7 +125,7 @@ slug: "sway-loading"
     Type=Application
     DesktopNames=sway
     ```
--   Эти патчи добавлены в оверлей _karma_ (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})).
+-   Эти патчи добавлены в оверлей _karma_ (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})).
 
 
 ### <span class="section-num">2.2</span> Локальные переменные среды для Sway {#локальные-переменные-среды-для-sway}
@@ -149,13 +149,13 @@ slug: "sway-loading"
     #
     #WLR_NO_HARDWARE_CURSORS=1
     ```
--   Исправления для Java (см. [Sway. Совместимость приложений]({{< relref "2024-06-20-sway-application-compatibility" >}})):
+-   Исправления для Java (см. [Sway. Совместимость приложений]({{% relref "2024-06-20-sway-application-compatibility" %}})):
     ```shell
 
     ## Java compatibility
     _JAVA_AWT_WM_NONREPARENTING=1
     ```
--   Исправления для Qt (см. [Sway. Совместимость приложений]({{< relref "2024-06-20-sway-application-compatibility" >}})):
+-   Исправления для Qt (см. [Sway. Совместимость приложений]({{% relref "2024-06-20-sway-application-compatibility" %}})):
     ```shell
 
     ## Qt tuning

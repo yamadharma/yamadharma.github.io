@@ -9,7 +9,7 @@ draft: false
 slug: "password-manager-pass-integration"
 ---
 
-Интеграция менеджера паролей _pass_ с другими программами (см. [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}})).
+Интеграция менеджера паролей _pass_ с другими программами (см. [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}})).
 
 <!--more-->
 
@@ -24,14 +24,14 @@ slug: "password-manager-pass-integration"
 
 #### <span class="section-num">1.1.1</span> rofi-pass {#rofi-pass}
 
--   [rofi-pass]({{< relref "2022-04-03-rofi-pass" >}})
--   Интеграция _pass_ с _rofi_ (см. [Запуск приложений. Rofi]({{< relref "2021-11-19-launcher_rofi" >}})).
+-   [rofi-pass]({{% relref "2022-04-03-rofi-pass" %}})
+-   Интеграция _pass_ с _rofi_ (см. [Запуск приложений. Rofi]({{% relref "2021-11-19-launcher_rofi" %}})).
 -   Работает в X11.
 
 
 #### <span class="section-num">1.1.2</span> tessen {#tessen}
 
--   [Менеджер паролей pass. Tessen]({{< relref "2024-12-01-password-manager-pass-tessen" >}})
+-   [Менеджер паролей pass. Tessen]({{% relref "2024-12-01-password-manager-pass-tessen" %}})
 -   Репозиторий: <https://github.com/ayushnix/tessen>
 -   Работает в Wayland.
 
@@ -44,7 +44,7 @@ slug: "password-manager-pass-integration"
 -   Репозиторий: <https://github.com/geluk/pass-winmenu>
 -   Простой и удобный менеджер паролей для Windows.
 -   Содержит собственную реализацию _pass_.
--   Установка (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})):
+-   Установка (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})):
     ```shell
     choco install pass-winmenu
     ```

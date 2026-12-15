@@ -17,7 +17,7 @@ menu:
     identifier: "configuring-dhcpv6-ipv6"
 ---
 
-Настройка DHCPv6 для IPv6. Продолжение [Адресация IPv4 и IPv6. Настройка DHCP для IPv4]({{< relref "2022-08-15-configuring-dhcp-ipv4" >}}).
+Настройка DHCPv6 для IPv6. Продолжение [Адресация IPv4 и IPv6. Настройка DHCP для IPv4]({{% relref "2022-08-15-configuring-dhcp-ipv4" %}}).
 
 <!--more-->
 

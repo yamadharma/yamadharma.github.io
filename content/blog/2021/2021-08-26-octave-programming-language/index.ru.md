@@ -24,4 +24,4 @@ slug: "octave-programming-language"
 
 ## <span class="section-num">2</span> Разное {#разное}
 
--   [Octave. Установка пакетов]({{< relref "2021-08-26-octave-install-packages" >}})
+-   [Octave. Установка пакетов]({{% relref "2021-08-26-octave-install-packages" %}})

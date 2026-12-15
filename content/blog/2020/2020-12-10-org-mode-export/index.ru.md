@@ -108,5 +108,5 @@ slug: "org-mode-export"
 
 ## <span class="section-num">2</span> Фильтры экспорта {#фильтры-экспорта}
 
--   [Org-mode. Экспорт в Hugo]({{< relref "2020-12-17-org-mode-export-hugo" >}})
--   [Org-mode. Экспорт в LaTeX]({{< relref "2020-12-14-org-mode-export-latex" >}})
+-   [Org-mode. Экспорт в Hugo]({{% relref "2020-12-17-org-mode-export-hugo" %}})
+-   [Org-mode. Экспорт в LaTeX]({{% relref "2020-12-14-org-mode-export-latex" %}})

@@ -10,7 +10,7 @@ slug: "emacs-transient"
 ---
 
 -   Emacs. Пакет transient.
--   Реализация концепции transient menu (см. [Интерфейс. Transient menu]({{< relref "2025-04-24--transient-menu-interface" >}}))
+-   Реализация концепции transient menu (см. [Интерфейс. Transient menu]({{% relref "2025-04-24--transient-menu-interface" %}}))
 
 <!--more-->
 

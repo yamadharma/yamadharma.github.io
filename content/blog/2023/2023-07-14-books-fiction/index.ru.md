@@ -21,7 +21,7 @@ slug: "books-fiction"
 
 ### <span class="section-num">1.1</span> 2013 {#2013}
 
--   [Бондаренко, Б. Е. (1976) Пирамида]({{< relref "2013-11-14--bondarenko_book_pyramid_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Бондаренко, Б. Е. (1976) Пирамида]({{% relref "2013-11-14--bondarenko_book_pyramid_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ### <span class="section-num">1.2</span> 2023 {#2023}
@@ -32,7 +32,7 @@ slug: "books-fiction"
 
 ### <span class="section-num">2.1</span> Жизнь науки {#жизнь-науки}
 
--   [Бондаренко, Б. Е. (1976) Пирамида]({{< relref "2013-11-14--bondarenko_book_pyramid_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Бондаренко, Б. Е. (1976) Пирамида]({{% relref "2013-11-14--bondarenko_book_pyramid_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ## <span class="section-num">3</span> Библиография {#библиография}

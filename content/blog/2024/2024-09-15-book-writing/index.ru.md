@@ -20,9 +20,9 @@ slug: "book-writing"
 
 ## <span class="section-num">1</span> Список книг {#список-книг}
 
--   [Книгописание. Сетевые технологии]({{< relref "2024-09-15-book-writing-network-technologies" >}})
+-   [Книгописание. Сетевые технологии]({{% relref "2024-09-15-book-writing-network-technologies" %}})
 
 
 ## <span class="section-num">2</span> Подготовка материалов {#подготовка-материалов}
 
--   [Книгописание. Эпиграфы]({{< relref "2026-04-29--writing-epigraphs" >}})
+-   [Книгописание. Эпиграфы]({{% relref "2026-04-29--writing-epigraphs" %}})

@@ -1021,4 +1021,4 @@ slug: "mathematical-disciplines-specialty-cybersecurity"
 
 ### <span class="section-num">7.1</span> Дипломные работы {#дипломные-работы}
 
--   [Безопасность. Темы дипломных работ]({{< relref "2024-04-30-security-topics-theses" >}})
+-   [Безопасность. Темы дипломных работ]({{% relref "2024-04-30-security-topics-theses" %}})

@@ -18,4 +18,4 @@ slug: "smart-home"
 
 ## <span class="section-num">1</span> Варианты умного дома {#варианты-умного-дома}
 
--   [Умный дом. Яндекс. Алиса]({{< relref "2024-12-19--smart-home-yandex-alice" >}})
+-   [Умный дом. Яндекс. Алиса]({{% relref "2024-12-19--smart-home-yandex-alice" %}})

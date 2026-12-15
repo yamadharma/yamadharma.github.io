@@ -32,6 +32,6 @@ slug: "verifying-git-commits"
 
 -   Для подписывания коммитов используются:
     -   технология PGP:
-        -   [Верификация коммитов git с помощью GPG]({{< relref "2021-01-28-verifying-git-commits-gpg" >}})
+        -   [Верификация коммитов git с помощью GPG]({{% relref "2021-01-28-verifying-git-commits-gpg" %}})
     -   ключи SSH:
-        -   [Подпись коммитов git ключом ssh]({{< relref "2024-08-14-verifying-git-commits-ssh" >}})
+        -   [Подпись коммитов git ключом ssh]({{% relref "2024-08-14-verifying-git-commits-ssh" %}})

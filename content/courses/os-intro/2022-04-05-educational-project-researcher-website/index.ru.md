@@ -52,8 +52,8 @@ menu:
         -   Разместить краткое описание владельца сайта (Biography).
         -   Добавить информацию об интересах (Interests).
         -   Добавить информацию от образовании (Education).
-    -   Сделать пост по прошедшей неделе (см. [Шаблон поста по прошедшей неделе]({{< relref "2022-05-05-template-post-last-week" >}})).
-    -   Добавить пост на тему по выбору (см. [Научное эссе]({{< relref "2022-05-05-scientific-essay" >}})):
+    -   Сделать пост по прошедшей неделе (см. [Шаблон поста по прошедшей неделе]({{% relref "2022-05-05-template-post-last-week" %}})).
+    -   Добавить пост на тему по выбору (см. [Научное эссе]({{% relref "2022-05-05-scientific-essay" %}})):
         -   Управление версиями. Git.
         -   Непрерывная интеграция и непрерывное развертывание (CI/CD).
 
@@ -70,7 +70,7 @@ menu:
 
 4.  Добавить к сайту ссылки на научные и библиометрические ресурсы.
     -   Зарегистрироваться на соответствующих ресурсах и разместить на них ссылки на сайте.
-    -   Научные идентификаторы (см. [Научные идентификаторы]({{< relref "2024-02-21-scientific-identifiers" >}})):
+    -   Научные идентификаторы (см. [Научные идентификаторы]({{% relref "2024-02-21-scientific-identifiers" %}})):
         -   ORCID : <https://orcid.org/>;
         -   eLibrary : <https://elibrary.ru/>.
     -   Научные социальные сети:
@@ -109,14 +109,14 @@ menu:
 #### <span class="section-num">4.1.1</span> Генератор статических сайтов {#генератор-статических-сайтов}
 
 -   Для реализации сайта используется генератор статических сайтов _Hugo_.
--   [Генератор статических сайтов Hugo]({{< relref "2020-12-07-hugo-site-generator" >}})
+-   [Генератор статических сайтов Hugo]({{% relref "2020-12-07-hugo-site-generator" %}})
 -   Сайт: <https://gohugo.io/>
 -   Репозиторий: <https://github.com/gohugoio/hugo>
 
 
 ### <span class="section-num">4.2</span> Шаблон для сайта {#шаблон-для-сайта}
 
--   [Hugo. Шаблон для научных работников]({{< relref "2021-07-02-hugo-template-for-scientists" >}})
+-   [Hugo. Шаблон для научных работников]({{% relref "2021-07-02-hugo-template-for-scientists" %}})
 -   Общие файлы для тем _Wowchemy_:
     -   Репозиторий: <https://github.com/wowchemy/wowchemy-hugo-themes>
 -   В качестве шаблона индивидуального сайта используется шаблон _Hugo Academic Theme_.
@@ -150,7 +150,7 @@ menu:
 
 ### <span class="section-num">4.3</span> Создание сайта на Hugo {#создание-сайта-на-hugo}
 
--   [Создание сайта на Hugo]({{< relref "2022-04-12-creating-hugo-site" >}})
+-   [Создание сайта на Hugo]({{% relref "2022-04-12-creating-hugo-site" %}})
 
 
 ### <span class="section-num">4.4</span> Используемый шаблон {#используемый-шаблон}
@@ -158,12 +158,12 @@ menu:
 
 ### <span class="section-num">4.5</span> Markdown для Hugo {#markdown-для-hugo}
 
--   [Синтаксис Markdown для генератора сайтов Hugo]({{< relref "2020-11-26-hugo-markdown" >}})
--   [Сокращение для видео Rutube для Hugo]({{< relref "2022-04-04-shortcode-video-rutube-hugo" >}})
--   [Hugo shortcode. Видео на VK Video]({{< relref "2023-08-24-hugo-shortcode-vkvideo" >}})
+-   [Синтаксис Markdown для генератора сайтов Hugo]({{% relref "2020-11-26-hugo-markdown" %}})
+-   [Сокращение для видео Rutube для Hugo]({{% relref "2022-04-04-shortcode-video-rutube-hugo" %}})
+-   [Hugo shortcode. Видео на VK Video]({{% relref "2023-08-24-hugo-shortcode-vkvideo" %}})
 
 
 ### <span class="section-num">4.6</span> Org-mode для Hugo {#org-mode-для-hugo}
 
--   [Org-mode. Экспорт в Hugo]({{< relref "2020-12-17-org-mode-export-hugo" >}})
--   [Обратные ссылки в Hugo]({{< relref "2021-06-02-backlinks-hugo" >}})
+-   [Org-mode. Экспорт в Hugo]({{% relref "2020-12-17-org-mode-export-hugo" %}})
+-   [Обратные ссылки в Hugo]({{% relref "2021-06-02-backlinks-hugo" %}})

@@ -23,7 +23,7 @@ slug: "flashing-cisco-aironet"
         -   автономная точка доступа;
         -   управляется самостоятельно по http/https или telnet/ssh.
     -   Lightweight AP IOS Software:
-        -   точка доступа управляется с WLC с контроллера беспроводной сети Cisco (см. [Контроллер Cisco WLC]({{< relref "2023-03-03-cisco-wlc" >}})).
+        -   точка доступа управляется с WLC с контроллера беспроводной сети Cisco (см. [Контроллер Cisco WLC]({{% relref "2023-03-03-cisco-wlc" %}})).
 
 
 ### <span class="section-num">1.1</span> Версии образа системы {#версии-образа-системы}

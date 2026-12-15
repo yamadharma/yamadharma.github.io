@@ -20,7 +20,7 @@ slug: "passkey-passless"
 
 -   Репозиторий: <https://github.com/pando85/passless>
 -   Хранение:
-    -   менеджер паролей pass (см. [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}}));
+    -   менеджер паролей pass (см. [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}}));
     -   TPM 2.0;
     -   локальный файл.
 
@@ -49,7 +49,7 @@ slug: "passkey-passless"
 
 ### <span class="section-num">3.1</span> Gentoo {#gentoo}
 
--   Репозиторий karma (см. [Gentoo. Репозиторий karma]({{< relref "2024-05-25-gentoo-karma-repository" >}})):
+-   Репозиторий karma (см. [Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})):
     ```shell
     emerge app-admin/passless
     ```

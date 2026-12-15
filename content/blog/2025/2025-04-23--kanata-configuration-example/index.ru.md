@@ -19,12 +19,12 @@ slug: "kanata-configuration-example"
 ## <span class="section-num">1</span> Стандартная клавиатура {#стандартная-клавиатура}
 
 -   Настройка для полной клавиатуры.
--   Сделана на основе Kenkyo (см. [Клавиатура. Раскладка Kenkyo]({{< relref "2025-05-07--keyboard-layout-kenkyo" >}})).
+-   Сделана на основе Kenkyo (см. [Клавиатура. Раскладка Kenkyo]({{% relref "2025-05-07--keyboard-layout-kenkyo" %}})).
 
 
 ### <span class="section-num">1.1</span> Настройка на основе kanata {#настройка-на-основе-kanata}
 
--   [Раскладка клавиатуры. kanata]({{< relref "2024-11-13-keymap-control-kanata" >}})
+-   [Раскладка клавиатуры. kanata]({{% relref "2024-11-13-keymap-control-kanata" %}})
 
 
 #### <span class="section-num">1.1.1</span> Общие настройки {#общие-настройки}
@@ -243,7 +243,7 @@ slug: "kanata-configuration-example"
 
     2.  Home Row Mods
 
-        -   [kanata. Настройка Home Row Mods]({{< relref "2025-05-01--kanata-home-row-mods" >}})
+        -   [kanata. Настройка Home Row Mods]({{% relref "2025-05-01--kanata-home-row-mods" %}})
         -   Используется макет `GACS` / `◆⎇⎈⇧`.
         -   Добавим описание Home Row Mods:
 
@@ -283,7 +283,7 @@ slug: "kanata-configuration-example"
 
     5.  Замена `Caps Lock` на `Ctrl` и `Escape`
 
-        -   [kanata. Клавиша Caps Lock]({{< relref "2025-05-06--kanata-capslock" >}})
+        -   [kanata. Клавиша Caps Lock]({{% relref "2025-05-06--kanata-capslock" %}})
         -   Заменим `Caps Lock` на комбинацию:
             -   простое нажатие: `Escape`;
             -   долгое нажатие `Caps Lock` или `Caps Lock` + другая клавиша: `Ctrl`.
@@ -297,8 +297,8 @@ slug: "kanata-configuration-example"
 
     6.  Использование XKB для переключения раскладок
 
-        -   [kanata. Русская раскладка]({{< relref "2025-04-21--kanata-russian-layout" >}})
-        -   Используется XKB для переключения раскладок (см. [Клавиатура. xkb]({{< relref "2025-04-22--keyboard-xkb" >}})).
+        -   [kanata. Русская раскладка]({{% relref "2025-04-21--kanata-russian-layout" %}})
+        -   Используется XKB для переключения раскладок (см. [Клавиатура. xkb]({{% relref "2025-04-22--keyboard-xkb" %}})).
         -   Несколько команд объединяются с помощью функции `multi`.
         -   Для переключения на английский используем правый `Alt`.
         -   Для переключения на русский язык используется левый `Alt`.

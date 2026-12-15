@@ -109,12 +109,12 @@ slug: "iso-rules-typing-mathematics"
 #### <span class="section-num">4.1.3</span> Общее {#общее}
 
 -   `mismath`
-    -   [LaTeX. Пакет mismath]({{< relref "2026-10-03--latex-mismath" >}})
+    -   [LaTeX. Пакет mismath]({{% relref "2026-10-03--latex-mismath" %}})
     -   Точечное соответствие: автоматически делает e, i, π прямыми (`\e`, `\i`, `\pi`).
     -   Добавляет команды для векторов.
 -   `derivative`
     -   Отвечает за правило: d в производных и интегралах --- прямая.
-    -   [LaTeX. Пакет derivative]({{< relref "2026-07-25--latex-derivative-package" >}})
+    -   [LaTeX. Пакет derivative]({{% relref "2026-07-25--latex-derivative-package" %}})
 -   `diffcoeff`
     -   Отвечает за правило: d в производных и интегралах --- прямая.
     -   Заменяет громоздкие макросы типа `\frac{\partial f}{\partial x}` на `\diffp{f}{x}` .

@@ -17,7 +17,7 @@ slug: "salii-installer"
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
 -   Репозиторий: <https://github.com/yamadharma/salii>
--   Форк проекта SALI (см. [Система установки SALI]({{< relref "2024-08-27-sali-automatic-linux-installer" >}}))
+-   Форк проекта SALI (см. [Система установки SALI]({{% relref "2024-08-27-sali-automatic-linux-installer" %}}))
 -   Вызвано необходимостью настройки и установки не только Linux, но и Windows.
 -   Название:
 
@@ -32,7 +32,7 @@ slug: "salii-installer"
 ### <span class="section-num">2.1</span> Дополнительное программное обеспечение {#дополнительное-программное-обеспечение}
 
 -   Установите opentracker.
--   [bittorrent. Трекер opentracker]({{< relref "2024-01-31-bittorrent-opentracker" >}})
+-   [bittorrent. Трекер opentracker]({{% relref "2024-01-31-bittorrent-opentracker" %}})
 
 
 ### <span class="section-num">2.2</span> Предварительное программное обеспечение {#предварительное-программное-обеспечение}

@@ -105,7 +105,7 @@ slug: "calibre-book-cataloger"
 
 ### <span class="section-num">5.1</span> calibredb.el {#calibredb-dot-el}
 
--   [Emacs. calibredb.el]({{< relref "2025-04-09--emacs-calibredbel" >}})
+-   [Emacs. calibredb.el]({{% relref "2025-04-09--emacs-calibredbel" %}})
 -   Emacs-клиент для  Calibre.
 -   Репозиторий: <https://github.com/chenyanming/calibredb.el>
 

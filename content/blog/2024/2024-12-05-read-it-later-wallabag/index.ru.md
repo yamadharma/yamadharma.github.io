@@ -40,7 +40,7 @@ slug: "read-it-later-wallabag"
 -   Ссылки по экосистеме: <https://github.com/wallabag/wallabag/wiki/wallabag-ecosystem>
 -   Emacs:
     -   wallabag.el:
-        -   [Emacs. Отложенное чтение. wallabag.el]({{< relref "2025-01-03--emacs-wallabagel" >}})
+        -   [Emacs. Отложенное чтение. wallabag.el]({{% relref "2025-01-03--emacs-wallabagel" %}})
         -   Репозиторий: <https://github.com/chenyanming/wallabag.el>
     -   wombag:
         -   Репозиторий: <https://github.com/karthink/wombag>
@@ -88,7 +88,7 @@ slug: "read-it-later-wallabag"
 
 ### <span class="section-num">3.2</span> wallabag-client {#wallabag-client}
 
--   [Wallabag. Консольный склиент. wallabag-client]({{< relref "2025-11-07--wallabag-cli-wallabag-client" >}})
+-   [Wallabag. Консольный склиент. wallabag-client]({{% relref "2025-11-07--wallabag-cli-wallabag-client" %}})
 -   Репозиторий:
 -   Клиент командной строки.
 
@@ -118,7 +118,7 @@ slug: "read-it-later-wallabag"
 
 #### <span class="section-num">5.2.1</span> Общая информация {#общая-информация}
 
--   [Контейнеры. podman]({{< relref "2024-12-04-containers-podman" >}})
+-   [Контейнеры. podman]({{% relref "2024-12-04-containers-podman" %}})
 
 
 #### <span class="section-num">5.2.2</span> Загрузка {#загрузка}
@@ -382,7 +382,7 @@ slug: "read-it-later-wallabag"
 
 ### <span class="section-num">6.3</span> Импорт Pocket {#импорт-pocket}
 
--   [Отложенное чтение. Pocket]({{< relref "2023-09-06-deferred-reading-pocket" >}})
+-   [Отложенное чтение. Pocket]({{% relref "2023-09-06-deferred-reading-pocket" %}})
 -   Сохранить архив можно на странице: <https://getpocket.com/export>.
 -   Скопировал архив на сервер.
 -   Поскольку каталог `/opt/wallabag/images` уже подмонтирован к контейнеру в каталог `/var/www/wallabag/web/assets/images`, сделал в нём каталог `pocket` и поместил туда архив.
@@ -394,7 +394,7 @@ slug: "read-it-later-wallabag"
 -   Нет отметки, что файл в избранном.
 -   Импортер `--importer=pocket` их не читает.
 -   Переделал из под формат _Instapaper_.
--   Установил csvkit (см. [Формат CSV. csvkit]({{< relref "2023-07-06-csv-csvkit" >}})):
+-   Установил csvkit (см. [Формат CSV. csvkit]({{% relref "2023-07-06-csv-csvkit" %}})):
     ```shell
     pipx install csvkit
     ```

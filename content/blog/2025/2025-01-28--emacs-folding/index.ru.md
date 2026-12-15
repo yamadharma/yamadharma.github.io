@@ -25,13 +25,13 @@ Emacs. Сворачивание (folding).
 ### <span class="section-num">1.1</span> Outline-mode {#outline-mode}
 
 -   Входит в состав Emacs.
--   [Emacs. Пакет outline-mode]({{< relref "2025-01-28--emacs-outline-mode" >}})
+-   [Emacs. Пакет outline-mode]({{% relref "2025-01-28--emacs-outline-mode" %}})
 
 
 ### <span class="section-num">1.2</span> outli {#outli}
 
 -   Аутлайнинг на базе комментариев.
--   [Emacs. Пакет outli]({{< relref "2025-01-28--emacs-outli" >}})
+-   [Emacs. Пакет outli]({{% relref "2025-01-28--emacs-outli" %}})
 
 
 ## <span class="section-num">2</span> Другие пакеты {#другие-пакеты}

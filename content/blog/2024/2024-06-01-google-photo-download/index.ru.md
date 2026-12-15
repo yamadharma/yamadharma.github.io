@@ -31,7 +31,7 @@ slug: "google-photo-download"
 
 ## <span class="section-num">2</span> Скачивание фотографий {#скачивание-фотографий}
 
--   Скачивать будем с помощью rclone (см. [rclone]({{< relref "2022-10-27-rclone" >}})).
+-   Скачивать будем с помощью rclone (см. [rclone]({{% relref "2022-10-27-rclone" %}})).
 -   Запусти команду:
     ```shell
     rclone config

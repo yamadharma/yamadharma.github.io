@@ -18,4 +18,4 @@ slug: "thesis-structure-mathematical-modeling"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   Следует ориентироваться на общую структуру диссертации (см. [Структура диссертации]({{< relref "2024-01-14-dissertation-structure" >}})).
+-   Следует ориентироваться на общую структуру диссертации (см. [Структура диссертации]({{% relref "2024-01-14-dissertation-structure" %}})).

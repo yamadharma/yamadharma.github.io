@@ -101,7 +101,7 @@ slug: "virtualbox-virtualization-system"
 
 ## <span class="section-num">4</span> Использование {#использование}
 
--   [VirtualBox. Использование без монитора]({{< relref "2024-02-15-virtualbox-headless" >}})
+-   [VirtualBox. Использование без монитора]({{% relref "2024-02-15-virtualbox-headless" %}})
 
 
 ## <span class="section-num">5</span> Ошибки при эксплуатации {#ошибки-при-эксплуатации}

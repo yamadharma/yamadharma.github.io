@@ -28,12 +28,12 @@ MSYS2. Приложения Unix под Windows
     -   системы контроля версий (git, subversion);
     -   базовые инструменты (tar, awk);
     -   пакетный менеджер `packman` (из Arch Linux).
--   Дополнительное программное обеспечение используется из проекта Mingw-w64 (см. [MinGW-w64. Приложения Unix под Windows]({{< relref "2023-09-22-mingw-w64-unix-applications-windows" >}})).
+-   Дополнительное программное обеспечение используется из проекта Mingw-w64 (см. [MinGW-w64. Приложения Unix под Windows]({{% relref "2023-09-22-mingw-w64-unix-applications-windows" %}})).
 
 
 ## <span class="section-num">2</span> Установка {#установка}
 
--   Установка с помощью Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})):
+-   Установка с помощью Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})):
     ```shell
     choco install msys2 -y
     ```

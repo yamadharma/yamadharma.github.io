@@ -37,7 +37,7 @@ Emacs. Пакет doc-toc.
     -   `pdfoutline` (из `fntsample`),
     -   `djvused` (для DjVu),
     -   `tesseract` (для OCR, если документ без текстового слоя);
-    -   pdf-tocgen (см. [Pdf. Оглавление. pdf.tocgen]({{< relref "2024-06-21-pdf-toc-pdf-tocgen" >}})).
+    -   pdf-tocgen (см. [Pdf. Оглавление. pdf.tocgen]({{% relref "2024-06-21-pdf-toc-pdf-tocgen" %}})).
 -   Gentoo:
     -   Основной репозиторий:
         ```shell
@@ -45,7 +45,7 @@ Emacs. Пакет doc-toc.
         emerge app-text/djvu
         emerge app-text/tesseract
         ```
-    -   Оверлей: `4nykey` и `karma` (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+    -   Оверлей: `4nykey` и `karma` (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
         ```shell
         emerge app-text/fntsample
         ```

@@ -18,7 +18,7 @@ slug: "download-misic-vk"
 
 ## <span class="section-num">1</span> Скачать через yt-dlp {#скачать-через-yt-dlp}
 
--   [Закачка с youtube]({{< relref "2022-03-09-download-youtube" >}})
+-   [Закачка с youtube]({{% relref "2022-03-09-download-youtube" %}})
 -   Процесс состоит из двух этапов: получение прямой ссылки на аудиофайл и его скачивание.
 
 

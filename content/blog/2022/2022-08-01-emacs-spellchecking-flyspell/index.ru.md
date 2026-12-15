@@ -21,5 +21,5 @@ slug: "emacs-spellchecking-flyspell"
 
 ## <span class="section-num">2</span> Связанные пакеты {#связанные-пакеты}
 
--   В качестве бекэнда используется ispell: [Emacs. Проверка правописания. ispell]({{< relref "2022-08-01-emacs-spellchecking-ispell" >}}).
--   Оптимизация исправления слов с помощью flyspell: [Emacs. Проверка правописания. flyspell-correct]({{< relref "2022-08-15-emacs-spellchecking-flyspell-correct" >}}).
+-   В качестве бекэнда используется ispell: [Emacs. Проверка правописания. ispell]({{% relref "2022-08-01-emacs-spellchecking-ispell" %}}).
+-   Оптимизация исправления слов с помощью flyspell: [Emacs. Проверка правописания. flyspell-correct]({{% relref "2022-08-15-emacs-spellchecking-flyspell-correct" %}}).

@@ -17,7 +17,7 @@ Org-roam. Пакет folgezett.
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
 -   Репозиторий: <https://github.com/landerwells/folgezett.el>
--   Утилита для автоматической генерации и управления  лумановскими ID ([Нумерация Folgezettel]({{< relref "2025-02-08--folgezettel-numbering" >}})) во время создания заметок.
+-   Утилита для автоматической генерации и управления  лумановскими ID ([Нумерация Folgezettel]({{% relref "2025-02-08--folgezettel-numbering" %}})) во время создания заметок.
 
 
 ## <span class="section-num">2</span> Что делает {#что-делает}

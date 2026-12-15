@@ -9,7 +9,7 @@ draft: false
 slug: "emacs-plantuml"
 ---
 
-Поддержка Plantuml (см. [Диаграммы. PlantUML]({{< relref "2022-02-01-diagrams-plantuml" >}})) в Emacs.
+Поддержка Plantuml (см. [Диаграммы. PlantUML]({{% relref "2022-02-01-diagrams-plantuml" %}})) в Emacs.
 
 <!--more-->
 

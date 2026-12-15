@@ -17,7 +17,7 @@ slug: "books-2014"
 
 ## <span class="section-num">1</span> Список книг {#список-книг}
 
--   <span class="timestamp-wrapper"><span class="timestamp">[2014-06-06 Пт 22:05] </span></span> [Сасскинд, Л. &amp; Грабовски, Д. (2014): Теоретический минимум. Всё, что нужно знать о современной физике]({{< relref "2014-06-10-susskind_book_theoretical-minimum-need-know_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   <span class="timestamp-wrapper"><span class="timestamp">[2014-06-06 Пт 22:05] </span></span> [Сасскинд, Л. &amp; Грабовски, Д. (2014): Теоретический минимум. Всё, что нужно знать о современной физике]({{% relref "2014-06-10-susskind_book_theoretical-minimum-need-know_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ## <span class="section-num">2</span> Библиография {#библиография}

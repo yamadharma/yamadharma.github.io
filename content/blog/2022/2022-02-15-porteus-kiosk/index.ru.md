@@ -9,7 +9,7 @@ draft: false
 slug: "porteus-kiosk"
 ---
 
-_Porteus Kiosk_ --- дистрибутив Linux, реализующий режим киоска (см. [Режим киоска]({{< relref "2022-02-15-kiosk-mode" >}})).
+_Porteus Kiosk_ --- дистрибутив Linux, реализующий режим киоска (см. [Режим киоска]({{% relref "2022-02-15-kiosk-mode" %}})).
 
 <!--more-->
 

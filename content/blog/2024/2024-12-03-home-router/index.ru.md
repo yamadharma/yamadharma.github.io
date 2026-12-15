@@ -16,7 +16,7 @@ slug: "home-router"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [Домашний интернет]({{< relref "2023-02-16-home-internet" >}})
+-   [Домашний интернет]({{% relref "2023-02-16-home-internet" %}})
 
 
 ## <span class="section-num">2</span> Оборудование {#оборудование}

@@ -43,5 +43,5 @@ Emacs. Поддержка LSP.
 
 ## <span class="section-num">4</span> Режимы {#режимы}
 
--   [Emacs. LSP для Markdown]({{< relref "2025-08-11--emacs-lsp-markdown" >}})
--   [Emacs. Julia. Julia-lsp]({{< relref "2025-07-06--emacs-julia-julia-lsp" >}})
+-   [Emacs. LSP для Markdown]({{% relref "2025-08-11--emacs-lsp-markdown" %}})
+-   [Emacs. Julia. Julia-lsp]({{% relref "2025-07-06--emacs-julia-julia-lsp" %}})

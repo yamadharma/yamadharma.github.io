@@ -18,14 +18,14 @@ slug: "vim-editor"
 
 ## <span class="section-num">1</span> Базовая информация {#базовая-информация}
 
--   [Редактор vim. Основы]({{< relref "2023-07-04-vim-editor-basics" >}})
+-   [Редактор vim. Основы]({{% relref "2023-07-04-vim-editor-basics" %}})
 
 
 ## <span class="section-num">2</span> Настройка {#настройка}
 
--   [Настройка редактора vim]({{< relref "2023-07-04-vim-editor-configuration" >}})
+-   [Настройка редактора vim]({{% relref "2023-07-04-vim-editor-configuration" %}})
 
 
 ## <span class="section-num">3</span> Клавиатурная раскладка Vim {#клавиатурная-раскладка-vim}
 
--   [Vim. Клавиатура]({{< relref "2023-08-19-vim-keyboard" >}})
+-   [Vim. Клавиатура]({{% relref "2023-08-19-vim-keyboard" %}})

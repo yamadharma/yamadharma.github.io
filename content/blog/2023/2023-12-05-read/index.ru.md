@@ -18,7 +18,7 @@ slug: "read"
 
 ## <span class="section-num">1</span> Подготовка документов {#подготовка-документов}
 
--   [Подготовка документов для чтения]({{< relref "2023-12-05-preparing-documents-reading" >}})
+-   [Подготовка документов для чтения]({{% relref "2023-12-05-preparing-documents-reading" %}})
 
 
 ## <span class="section-num">2</span> Программы для чтения {#программы-для-чтения}
@@ -29,7 +29,7 @@ slug: "read"
 
 #### <span class="section-num">2.1.1</span> Foliate {#foliate}
 
--   [Читалка. Foliate]({{< relref "2024-12-30--reader-foliate" >}})
+-   [Читалка. Foliate]({{% relref "2024-12-30--reader-foliate" %}})
 
 
 #### <span class="section-num">2.1.2</span> crqt-ng {#crqt-ng}
@@ -43,9 +43,9 @@ slug: "read"
 
 ### <span class="section-num">2.2</span> Просмотр pdf {#просмотр-pdf}
 
--   [Pdf. Просмотр. Zathura]({{< relref "2023-09-20-pdf-viewer-zathura" >}})
+-   [Pdf. Просмотр. Zathura]({{% relref "2023-09-20-pdf-viewer-zathura" %}})
 
 
 ## <span class="section-num">3</span> Подходы к чтению {#подходы-к-чтению}
 
--   [Принцип трёх книг]({{< relref "2026-03-08--three-books-principle" >}})
+-   [Принцип трёх книг]({{% relref "2026-03-08--three-books-principle" %}})

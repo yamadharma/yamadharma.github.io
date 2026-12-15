@@ -18,9 +18,9 @@ slug: "how-specify-grant"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [Как ссылаться на грант. Общие рекомендации]({{< relref "2023-07-14-how-specify-grant-general" >}})
+-   [Как ссылаться на грант. Общие рекомендации]({{% relref "2023-07-14-how-specify-grant-general" %}})
 
 
 ## <span class="section-num">2</span> Организации {#организации}
 
--   [Как ссылаться на грант. РУДН]({{< relref "2023-07-14-how-specify-grant-rudn" >}})
+-   [Как ссылаться на грант. РУДН]({{% relref "2023-07-14-how-specify-grant-rudn" %}})

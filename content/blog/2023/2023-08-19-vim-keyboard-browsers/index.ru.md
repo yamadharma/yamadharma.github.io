@@ -208,7 +208,7 @@ slug: "vim-keyboard-browsers"
 
 #### <span class="section-num">3.4.2</span> Vimium-C {#vimium-c}
 
--   [Броузер. Расширение Vimium-c]({{< relref "2025-04-06--browser-plugin-vimiumc" >}})
+-   [Броузер. Расширение Vimium-c]({{% relref "2025-04-06--browser-plugin-vimiumc" %}})
 -   Репозиторий: <https://github.com/gdh1995/vimium-c>
 
 

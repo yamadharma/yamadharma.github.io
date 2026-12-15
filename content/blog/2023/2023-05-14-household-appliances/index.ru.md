@@ -18,25 +18,25 @@ slug: "household-appliances"
 
 ## <span class="section-num">1</span> Телевизионная техника {#телевизионная-техника}
 
--   [SmartTV. Операционные системы]({{< relref "2023-05-14-smarttv-operating-systems" >}})
--   [Бытовая техника. Телевизор]({{< relref "2025-08-26--appliances-tv" >}})
+-   [SmartTV. Операционные системы]({{% relref "2023-05-14-smarttv-operating-systems" %}})
+-   [Бытовая техника. Телевизор]({{% relref "2025-08-26--appliances-tv" %}})
 
 
 ## <span class="section-num">2</span> Кухонная техника {#кухонная-техника}
 
--   [Посудомоечная машина]({{< relref "2026-09-22--dishwasher" >}})
+-   [Посудомоечная машина]({{% relref "2026-09-22--dishwasher" %}})
 
 
 ## <span class="section-num">3</span> Уборка {#уборка}
 
--   [Критерии выбора робота-пылесоса]({{< relref "2023-05-09-criteria-choosing-robot-cleaner" >}})
--   [Робот-пылесос iCLEBO O5]({{< relref "2023-05-15-robot-vacuum-cleaner-iclebo-o5" >}})
--   [Вертикальный пылесос]({{< relref "2024-06-29-vertical-vacuum-cleaner" >}})
+-   [Критерии выбора робота-пылесоса]({{% relref "2023-05-09-criteria-choosing-robot-cleaner" %}})
+-   [Робот-пылесос iCLEBO O5]({{% relref "2023-05-15-robot-vacuum-cleaner-iclebo-o5" %}})
+-   [Вертикальный пылесос]({{% relref "2024-06-29-vertical-vacuum-cleaner" %}})
 
 
 ## <span class="section-num">4</span> Офисная техника {#офисная-техника}
 
--   [Принтер]({{< relref "2023-08-17-printer" >}})
+-   [Принтер]({{% relref "2023-08-17-printer" %}})
 
 
 ## <span class="section-num">5</span> Разная техника {#разная-техника}
@@ -129,37 +129,37 @@ slug: "household-appliances"
 
 ### <span class="section-num">6.1</span> Компьютер {#компьютер}
 
--   [Домашний компьютер]({{< relref "2026-07-22--home-computer" >}})
+-   [Домашний компьютер]({{% relref "2026-07-22--home-computer" %}})
 
 
 ### <span class="section-num">6.2</span> Монитор {#монитор}
 
--   [Монитор]({{< relref "2024-05-18-monitor" >}})
+-   [Монитор]({{% relref "2024-05-18-monitor" %}})
 
 
 ### <span class="section-num">6.3</span> Сетевое оборудование {#сетевое-оборудование}
 
--   [Mesh-системы]({{< relref "2024-10-07-mesh-systems" >}})
--   [Домашний маршрутизатор]({{< relref "2024-12-03-home-router" >}})
+-   [Mesh-системы]({{% relref "2024-10-07-mesh-systems" %}})
+-   [Домашний маршрутизатор]({{% relref "2024-12-03-home-router" %}})
 
 
 ### <span class="section-num">6.4</span> Хранение {#хранение}
 
--   [NAS. Synology]({{< relref "2024-11-01-nas-synology" >}})
--   [NAS. TerraMaster]({{< relref "2024-11-10-nas-terramaster" >}})
+-   [NAS. Synology]({{% relref "2024-11-01-nas-synology" %}})
+-   [NAS. TerraMaster]({{% relref "2024-11-10-nas-terramaster" %}})
 
 
 ### <span class="section-num">6.5</span> Дополнительное оборудование {#дополнительное-оборудование}
 
--   [Источник бесперебойного питания]({{< relref "2025-10-17--uninterruptible-power-supply" >}})
+-   [Источник бесперебойного питания]({{% relref "2025-10-17--uninterruptible-power-supply" %}})
 
 
 ## <span class="section-num">7</span> Гаджеты {#гаджеты}
 
--   [Гаджеты]({{< relref "2024-08-22-gadget" >}})
--   [Умный дом]({{< relref "2024-12-19--smart-home" >}})
+-   [Гаджеты]({{% relref "2024-08-22-gadget" %}})
+-   [Умный дом]({{% relref "2024-12-19--smart-home" %}})
 
 
 ## <span class="section-num">8</span> Разное {#разное}
 
--   [Замок KALE]({{< relref "2025-03-18--lock-kale" >}})
+-   [Замок KALE]({{% relref "2025-03-18--lock-kale" %}})

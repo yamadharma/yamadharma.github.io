@@ -72,4 +72,4 @@ LaTeX. Титульная страница.
 
 ## <span class="section-num">5</span> KOMA-Script {#koma-script}
 
--   [LaTeX. KOMA-Script. Титульные страницы]({{< relref "2026-08-19--latex-koma-script-title-page" >}})
+-   [LaTeX. KOMA-Script. Титульные страницы]({{% relref "2026-08-19--latex-koma-script-title-page" %}})

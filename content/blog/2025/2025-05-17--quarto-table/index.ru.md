@@ -112,4 +112,4 @@ format:
 
 ## <span class="section-num">2</span> Варианты {#варианты}
 
--   [Quarto. Таблицы-списки]({{< relref "2026-04-11--quarto-list-tables" >}})
+-   [Quarto. Таблицы-списки]({{% relref "2026-04-11--quarto-list-tables" %}})

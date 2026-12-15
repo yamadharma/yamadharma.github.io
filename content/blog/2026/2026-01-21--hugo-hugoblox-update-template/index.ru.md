@@ -123,7 +123,7 @@ Hugo. HugoBlox. Обновление шаблонов.
 
 #### <span class="section-num">3.2.2</span> Публикации типа book {#публикации-типа-book}
 
--   [Hugo. Wowchemy. Book]({{< relref "2022-11-22-hugo-wowchemy-book" >}})
+-   [Hugo. Wowchemy. Book]({{% relref "2022-11-22-hugo-wowchemy-book" %}})
 -   Тип публикации `book` отсутствует.
 -   Вместо него следует использовать тип `docs`:
     ```yaml
@@ -168,7 +168,7 @@ Hugo. HugoBlox. Обновление шаблонов.
 
 -   Меняются
     -   `page_type:`
--   Перестал работать ручной метод развёртывания (см. [Hugo. Развёртывание на базе страниц GitHub]({{< relref "2026-02-21--hugo-deploy-github-pages" >}})).
+-   Перестал работать ручной метод развёртывания (см. [Hugo. Развёртывание на базе страниц GitHub]({{% relref "2026-02-21--hugo-deploy-github-pages" %}})).
 
 
 ### <span class="section-num">4.2</span> Предлагаемые скрипты {#предлагаемые-скрипты}

@@ -49,7 +49,7 @@ slug: "google-chrome-flags"
 
 ### <span class="section-num">2.1</span> Приложение по умолчанию {#приложение-по-умолчанию}
 
--   Установить броузер как броузер по умолчанию можно либо через графические настройки, либо через командную строку (см. [XDG. Приложения MIME]({{< relref "2023-04-02-xdg-mime-applications" >}}))
+-   Установить броузер как броузер по умолчанию можно либо через графические настройки, либо через командную строку (см. [XDG. Приложения MIME]({{% relref "2023-04-02-xdg-mime-applications" %}}))
     ```shell
     xdg-settings set default-web-browser google-chrome.desktop
     ```
@@ -125,7 +125,7 @@ slug: "google-chrome-flags"
 
 ### <span class="section-num">3.2</span> Приложение по умолчанию {#приложение-по-умолчанию}
 
--   Установить броузер как броузер по умолчанию можно либо через графические настройки, либо через командную строку (см. [XDG. Приложения MIME]({{< relref "2023-04-02-xdg-mime-applications" >}}))
+-   Установить броузер как броузер по умолчанию можно либо через графические настройки, либо через командную строку (см. [XDG. Приложения MIME]({{% relref "2023-04-02-xdg-mime-applications" %}}))
     ```shell
     xdg-settings set default-web-browser yandex-browser.desktop
     ```
@@ -208,7 +208,7 @@ slug: "google-chrome-flags"
 
 ### <span class="section-num">4.2</span> Приложение по умолчанию {#приложение-по-умолчанию}
 
--   Установить броузер как броузер по умолчанию можно либо через графические настройки, либо через командную строку (см. [XDG. Приложения MIME]({{< relref "2023-04-02-xdg-mime-applications" >}}))
+-   Установить броузер как броузер по умолчанию можно либо через графические настройки, либо через командную строку (см. [XDG. Приложения MIME]({{% relref "2023-04-02-xdg-mime-applications" %}}))
     ```shell
     xdg-settings set default-web-browser chromium-browser-chromium.desktop
     ```

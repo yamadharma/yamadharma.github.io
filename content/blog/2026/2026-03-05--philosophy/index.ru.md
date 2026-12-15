@@ -18,4 +18,4 @@ slug: "philosophy"
 
 ## <span class="section-num">1</span> Разные заметки {#разные-заметки}
 
--   [Гегелевская триада]({{< relref "2026-03-05--hegelian-triad" >}})
+-   [Гегелевская триада]({{% relref "2026-03-05--hegelian-triad" %}})

@@ -323,7 +323,7 @@ slug: "qutebrowser-browser"
 
 ### <span class="section-num">7.1</span> pass {#pass}
 
--   [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}})
+-   [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}})
 
 
 #### <span class="section-num">7.1.1</span> qute-pass {#qute-pass}
@@ -335,7 +335,7 @@ slug: "qutebrowser-browser"
     emerge dev-python/tldextract
     ```
 
--   Переключатель `--mode gopass` использует `gopass` ([Менеджер паролей gopass]({{< relref "2025-08-19--gopass-password-manager" >}})).
+-   Переключатель `--mode gopass` использует `gopass` ([Менеджер паролей gopass]({{% relref "2025-08-19--gopass-password-manager" %}})).
 -   Для работы используется dmenu (пщ умолчанию `rofi -dmenu`). Задаётся переключателем `--dmenu-invocation`.
 -   Рекомендуемая конфигурация (сочетания клавиш из Uzbl (<https://www.uzbl.org/>)):
 
@@ -349,7 +349,7 @@ config.bind('<z><o><l>', 'spawn --userscript qute-pass --otp-only')  # Полу�
 ```
 
 -   Моя конфигурация:
-    -   `gopass` ([Менеджер паролей gopass]({{< relref "2025-08-19--gopass-password-manager" >}}));
+    -   `gopass` ([Менеджер паролей gopass]({{% relref "2025-08-19--gopass-password-manager" %}}));
 
 <!--listend-->
 
@@ -364,13 +364,13 @@ config.bind('<z><o><l>', 'spawn --userscript qute-pass --mode gopass --dmenu-inv
 ### <span class="section-num">7.2</span> qutebrowser-buku {#qutebrowser-buku}
 
 -   Репозиторий: <https://github.com/spectronp/qutebrowser-buku>
--   Интеграция с buku ([Менеджер закладок buku]({{< relref "2024-06-22-buku-bookmark-manager" >}})).
+-   Интеграция с buku ([Менеджер закладок buku]({{% relref "2024-06-22-buku-bookmark-manager" %}})).
 
 
 ### <span class="section-num">7.3</span> wallabag {#wallabag}
 
--   [Отложенное чтение. Wallabag]({{< relref "2024-12-05-read-it-later-wallabag" >}})
--   Интеграция на основе wallabag-client ([Wallabag. Консольный склиент. wallabag-client]({{< relref "2025-11-07--wallabag-cli-wallabag-client" >}})).
+-   [Отложенное чтение. Wallabag]({{% relref "2024-12-05-read-it-later-wallabag" %}})
+-   Интеграция на основе wallabag-client ([Wallabag. Консольный склиент. wallabag-client]({{% relref "2025-11-07--wallabag-cli-wallabag-client" %}})).
 
 
 #### <span class="section-num">7.3.1</span> Алиас {#алиас}

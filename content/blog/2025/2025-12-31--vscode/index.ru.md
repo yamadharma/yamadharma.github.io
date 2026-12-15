@@ -62,12 +62,12 @@ VSCode.
 
 #### <span class="section-num">1.2.2</span> LaTeX {#latex}
 
--   [VSCode. LaTeX]({{< relref "2024-04-15-vscode-latex" >}})
+-   [VSCode. LaTeX]({{% relref "2024-04-15-vscode-latex" %}})
 
 
 #### <span class="section-num">1.2.3</span> Julia {#julia}
 
--   [VSCode. Julia]({{< relref "2021-01-05-vscode-julia" >}})
+-   [VSCode. Julia]({{% relref "2021-01-05-vscode-julia" %}})
 
 
 #### <span class="section-num">1.2.4</span> Markdown {#markdown}

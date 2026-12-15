@@ -27,7 +27,7 @@ Julia. Утилита juliaup.
 
 ### <span class="section-num">2.1</span> Windows {#windows}
 
--   Winget (см. [Пакетный менеджер для Windows. WinGet]({{< relref "2023-10-01-package-manager-windows-winget" >}})):
+-   Winget (см. [Пакетный менеджер для Windows. WinGet]({{% relref "2023-10-01-package-manager-windows-winget" %}})):
     ```shell
     winget install --name Julia --id 9NJNWW8PVKMN -e -s msstore
     ```

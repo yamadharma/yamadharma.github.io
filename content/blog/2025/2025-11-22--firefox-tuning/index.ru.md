@@ -65,11 +65,11 @@ user_pref("browser.tabs.insertAfterCurrent", true);
 
 ## <span class="section-num">3</span> Навигация {#навигация}
 
--   [Emacs. Клавиатура. Броузеры]({{< relref "2023-08-19-emacs-keyboard-browsers" >}})
--   [Vim. Клавиатура. Броузеры]({{< relref "2023-08-19-vim-keyboard-browsers" >}})
--   [Броузер. Расширение Vimium-c]({{< relref "2025-04-06--browser-plugin-vimiumc" >}})
+-   [Emacs. Клавиатура. Броузеры]({{% relref "2023-08-19-emacs-keyboard-browsers" %}})
+-   [Vim. Клавиатура. Броузеры]({{% relref "2023-08-19-vim-keyboard-browsers" %}})
+-   [Броузер. Расширение Vimium-c]({{% relref "2025-04-06--browser-plugin-vimiumc" %}})
 
 
 ## <span class="section-num">4</span> Дополнения {#дополнения}
 
--   [Firefox. Расширения]({{< relref "2006-12-24-firefox-extention" >}})
+-   [Firefox. Расширения]({{% relref "2006-12-24-firefox-extention" %}})

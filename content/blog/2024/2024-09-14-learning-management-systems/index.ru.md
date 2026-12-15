@@ -18,9 +18,9 @@ slug: "learning-management-systems"
 
 ## <span class="section-num">1</span> Общие вопросы {#общие-вопросы}
 
--   [Платформы MOOC]({{< relref "2020-10-17-mooc-platforms" >}})
+-   [Платформы MOOC]({{% relref "2020-10-17-mooc-platforms" %}})
 
 
 ## <span class="section-num">2</span> Системы {#системы}
 
--   [Система управления обучением Moodle]({{< relref "2024-09-15-moodle-learning-management-system" >}})
+-   [Система управления обучением Moodle]({{% relref "2024-09-15-moodle-learning-management-system" %}})

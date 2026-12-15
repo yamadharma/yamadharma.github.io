@@ -73,7 +73,7 @@ slug: "monospace-fonts"
 
 ### <span class="section-num">5.2</span> Iosevka {#iosevka}
 
--   [Шрифт. Iosevka]({{< relref "2024-04-11-font-iosevka" >}})
+-   [Шрифт. Iosevka]({{% relref "2024-04-11-font-iosevka" %}})
 -   Сайт: <https://typeof.net/Iosevka/>
 -   Репозиторий: <https://github.com/be5invis/Iosevka/>
 -   Дизайн на основе:
@@ -102,7 +102,7 @@ slug: "monospace-fonts"
 
 ### <span class="section-num">5.4</span> JuliaMono {#juliamono}
 
--   [LaTeX. Шрифт JuliaMono]({{< relref "2025-04-20--latex-juliamono-font" >}})
+-   [LaTeX. Шрифт JuliaMono]({{% relref "2025-04-20--latex-juliamono-font" %}})
 -   Достаточно полный набор математических символов:
     -   <https://mono-math.netlify.app/#JuliaMono>
     -   <https://coding-fonts.css-tricks.com/fonts/juliamono/?language=charmap>

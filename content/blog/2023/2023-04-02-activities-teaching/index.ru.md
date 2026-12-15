@@ -18,9 +18,9 @@ slug: "activities-teaching"
 
 ## <span class="section-num">1</span> Виды активностей {#виды-активностей}
 
--   [Структура лабораторной работы]({{< relref "2021-01-16-laboratory-work-structure" >}})
--   [Лекционные занятия]({{< relref "2021-03-17-lectures" >}})
--   [Учебное видео]({{< relref "2021-10-12-instructional-video" >}})
+-   [Структура лабораторной работы]({{% relref "2021-01-16-laboratory-work-structure" %}})
+-   [Лекционные занятия]({{% relref "2021-03-17-lectures" %}})
+-   [Учебное видео]({{% relref "2021-10-12-instructional-video" %}})
 
 
 ## <span class="section-num">2</span> Принципы разделения по активностям {#принципы-разделения-по-активностям}

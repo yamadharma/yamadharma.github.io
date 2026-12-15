@@ -18,4 +18,4 @@ slug: "peoples-friendship-university"
 
 ## <span class="section-num">1</span> Люди {#люди}
 
--   [Игорь Леонидович Толмачёв]({{< relref "2021-06-27-igor-leonidovich-tolmachev" >}})
+-   [Игорь Леонидович Толмачёв]({{% relref "2021-06-27-igor-leonidovich-tolmachev" %}})

@@ -36,7 +36,7 @@ slug: "tinkoff-bank"
 
 ### <span class="section-num">2.2</span> Премиальные программы {#премиальные-программы}
 
--   [Банки. Премиальные программы]({{< relref "2024-01-20-banks-premium-programs" >}})
+-   [Банки. Премиальные программы]({{% relref "2024-01-20-banks-premium-programs" %}})
 
 
 #### <span class="section-num">2.2.1</span> Тинькофф Премиум {#тинькофф-премиум}

@@ -18,8 +18,8 @@ Quarto. Тегированный pdf.
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [Система Quarto]({{< relref "2025-03-22--quarto-system" >}})
--   [Тегированный pdf]({{< relref "2026-04-03--tagged-pdf" >}})
+-   [Система Quarto]({{% relref "2025-03-22--quarto-system" %}})
+-   [Тегированный pdf]({{% relref "2026-04-03--tagged-pdf" %}})
 
 
 ## <span class="section-num">2</span> Настройка {#настройка}

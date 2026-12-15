@@ -18,7 +18,7 @@ slug: "org-mode-export-hugo"
 
 ## <span class="section-num">1</span> Использование языка Markdown внутри Org {#использование-языка-markdown-внутри-org}
 
--   При экспорте Org преобразуется в стандартный Markdown. Однако в Hugo используются собственные нестандартные расширения (см. [Синтаксис Markdown для генератора сайтов Hugo]({{< relref "2020-11-26-hugo-markdown" >}})).
+-   При экспорте Org преобразуется в стандартный Markdown. Однако в Hugo используются собственные нестандартные расширения (см. [Синтаксис Markdown для генератора сайтов Hugo]({{% relref "2020-11-26-hugo-markdown" %}})).
 -   При необходимости их можно вставлять прямо в текст.
 
 
@@ -42,7 +42,7 @@ slug: "org-mode-export-hugo"
 
 ## <span class="section-num">3</span> Настройка экспорта {#настройка-экспорта}
 
--   Экспорт производится в рамках общего фреймворка org-mode для экспорта (см. [Org-mode. Экспорт]({{< relref "2020-12-10-org-mode-export" >}})).
+-   Экспорт производится в рамках общего фреймворка org-mode для экспорта (см. [Org-mode. Экспорт]({{% relref "2020-12-10-org-mode-export" %}})).
 
 
 ### <span class="section-num">3.1</span> Экспорт специфических элементов {#экспорт-специфических-элементов}
@@ -197,7 +197,7 @@ slug: "org-mode-export-hugo"
 
 ### <span class="section-num">3.3</span> Особенности экспорта {#особенности-экспорта}
 
--   [Org-roam. Экспорт в Hugo]({{< relref "2022-11-23-org-roam-hugo-export" >}})
+-   [Org-roam. Экспорт в Hugo]({{% relref "2022-11-23-org-roam-hugo-export" %}})
 
 
 ## <span class="section-num">4</span> Сочетания клавиш {#сочетания-клавиш}
@@ -584,7 +584,7 @@ slug: "org-mode-export-hugo"
 
 ### <span class="section-num">10.2</span> Формат цитирования org-cite {#формат-цитирования-org-cite}
 
--   Цитирование основано на org-cite (см. [Emacs. Работа с библиографией. Org-cite]({{< relref "2022-10-10-emacs-bibliography-org-cite" >}})).
+-   Цитирование основано на org-cite (см. [Emacs. Работа с библиографией. Org-cite]({{% relref "2022-10-10-emacs-bibliography-org-cite" %}})).
 -   Рекомендуется использовать процессор экспорта _csl_.
 -   При задании ключевого слова `#+print_bibliography:` по умолчанию создаётся секция `References.`
 -   Можно задать другое название для этой секции:

@@ -160,7 +160,7 @@ menu:
 
 1.  Пакет Conventional Changelog
 
-    -   Пакет [Conventional Changelog]({{< relref "2021-01-16-semantic-versioning-conventional-changelog" >}}) является комплексным решением по управлению коммитами и генерации журнала изменений.
+    -   Пакет [Conventional Changelog]({{% relref "2021-01-16-semantic-versioning-conventional-changelog" %}}) является комплексным решением по управлению коммитами и генерации журнала изменений.
     -   Содержит набор утилит, которые можно использовать по-отдельности.
 
 

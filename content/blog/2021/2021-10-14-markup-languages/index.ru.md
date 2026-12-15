@@ -23,13 +23,13 @@ slug: "markup-languages"
 
 ## <span class="section-num">2</span> Виды языков разметки {#виды-языков-разметки}
 
--   [Легковесные языки разметки]({{< relref "2021-08-28-lightweight-markup-languages" >}})
--   [Система TeX]({{< relref "2021-04-23-tex" >}})
+-   [Легковесные языки разметки]({{% relref "2021-08-28-lightweight-markup-languages" %}})
+-   [Система TeX]({{% relref "2021-04-23-tex" %}})
 
 
 ## <span class="section-num">3</span> Системы рендеринга {#системы-рендеринга}
 
 -   Обычно системы рендеринга привязаны к определённому языку.
 -   Но существуют и сторонние (относительно языка) системы рендеринга.
-    -   [Pandoc]({{< relref "2021-08-28-pandoc" >}})
-    -   [MathJax]({{< relref "2022-03-26-mathjax" >}})
+    -   [Pandoc]({{% relref "2021-08-28-pandoc" %}})
+    -   [MathJax]({{% relref "2022-03-26-mathjax" %}})

@@ -38,7 +38,7 @@ Author Ethics.
 -   Contribution to authorship is determined by the overall involvement of the research participant in the study.
 -   The Committee on Publication Ethics (COPE) draws attention to the problem of authorship [<a href="#citeproc_bib_item_2">2</a>].
 -   The CRediT system (<https://credit.niso.org/>) is proposed to formalize author roles.
--   The CRediT (Contributor Roles Taxonomy) offers 14 possible author roles [<a href="#citeproc_bib_item_3">3</a>] (cite. [Contributor Roles]({{< relref "2024-01-21-contributor-roles" >}})).
+-   The CRediT (Contributor Roles Taxonomy) offers 14 possible author roles [<a href="#citeproc_bib_item_3">3</a>] (cite. [Contributor Roles]({{% relref "2024-01-21-contributor-roles" %}})).
 -   This is not really a taxonomy, but a faceted classification. Author roles are not always independent in themselves.
 
 
@@ -97,7 +97,7 @@ Author Ethics.
 
 ## <span class="section-num">5</span> Data Availability Statement {#data-availability-statement}
 
--   Data are particularly important in reproducible researches (see [Reproducible Research]({{< relref "2024-02-04-reproducible-research" >}})).
+-   Data are particularly important in reproducible researches (see [Reproducible Research]({{% relref "2024-02-04-reproducible-research" %}})).
 -   In particular, when statistical methods are used.
 -   The data availability statement tells the reader where the research data related to the article are located and under what conditions the data can be accessed.
 -   References to the dataset are also provided.

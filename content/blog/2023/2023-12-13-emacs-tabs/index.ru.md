@@ -21,13 +21,13 @@ slug: "emacs-tabs"
 
 ## <span class="section-num">2</span> Tab bar {#tab-bar}
 
--   [Emacs. Пакет tab-bar]({{< relref "2025-07-14--emacs-tab-bar" >}})
+-   [Emacs. Пакет tab-bar]({{% relref "2025-07-14--emacs-tab-bar" %}})
 -   Включено в Emacs 27.
 -   Область действия --- в рамках фрейма, в каждом табе --- окно.
 
 
 ## <span class="section-num">3</span> Tab line {#tab-line}
 
--   [Emacs. Пакет tab-line]({{< relref "2024-01-08-emacs-tab-line" >}})
+-   [Emacs. Пакет tab-line]({{% relref "2024-01-08-emacs-tab-line" %}})
 -   Включено в Emacs 27.
 -   Область действия --- в рамках окна, в каждом табе --- буфер.

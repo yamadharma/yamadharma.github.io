@@ -24,6 +24,6 @@ slug: "key-storage-agent"
 
 ## <span class="section-num">2</span> Агенты для ключей {#агенты-для-ключей}
 
--   [Агент для ключей ssh-agent]({{< relref "2024-08-22-ssh-agent" >}})
--   [Агент для ключей gpg-agent]({{< relref "2024-08-23-gpg-agent" >}})
--   [Агент для ключей keychain]({{< relref "2024-08-23-keychain" >}})
+-   [Агент для ключей ssh-agent]({{% relref "2024-08-22-ssh-agent" %}})
+-   [Агент для ключей gpg-agent]({{% relref "2024-08-23-gpg-agent" %}})
+-   [Агент для ключей keychain]({{% relref "2024-08-23-keychain" %}})

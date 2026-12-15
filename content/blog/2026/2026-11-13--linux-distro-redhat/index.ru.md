@@ -18,4 +18,4 @@ Linux. Дистрибутив RedHat
 
 ## <span class="section-num">1</span> Поддержка ПО {#поддержка-по}
 
--   [Обновление деривативов RedHat]({{< relref "../notes/public/2024/20240912124800-обновление_деривативов_redhat.md" >}})
+-   [Обновление деривативов RedHat]({{% relref "2024-09-12-redhat-derivatives-update" %}})

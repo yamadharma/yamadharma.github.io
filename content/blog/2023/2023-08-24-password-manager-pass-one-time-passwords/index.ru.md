@@ -18,7 +18,7 @@ slug: "password-manager-pass-one-time-passwords"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [Одноразовые пароли]({{< relref "20230824200900-одноразовые_пароли.md" >}})
+-   [Одноразовые пароли]({{% relref "2023-08-24-one-time-passwords" %}})
 
 
 ## <span class="section-num">2</span> Формат файла {#формат-файла}

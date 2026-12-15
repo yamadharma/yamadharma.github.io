@@ -50,12 +50,12 @@ Chromium. Расширения, которые я использую.
 
 #### <span class="section-num">1.2.1</span> Bukubrow {#bukubrow}
 
--   [Менеджер закладок buku]({{< relref "../notes/public/2024/20240622204300-менеджер_закладок_buku.md" >}})
+-   [Менеджер закладок buku]({{% relref "2024-06-22-buku-bookmark-manager" %}})
 -   Репозиторий: <https://github.com/samhh/bukubrow-webext>
 -   Firefox: <https://addons.mozilla.org/en-US/firefox/addon/bukubrow/>
 -   Chrome/Chromium: <https://chrome.google.com/webstore/detail/bukubrow/ghniladkapjacfajiooekgkfopkjblpn>
 -   Переведён в неподдерживаемое состояние <span class="timestamp-wrapper"><span class="timestamp">[2024-09-07 Сб]</span></span>.
--   Предполагается замена на использование лаунчера (см. [Лаунчеры]({{< relref "../notes/public/2024/20240811120000-лаунчеры.md" >}})).
+-   Предполагается замена на использование лаунчера (см. [Лаунчеры]({{% relref "2024-08-11-launcher" %}})).
 
 
 ### <span class="section-num">1.3</span> Навигация {#навигация}
@@ -63,7 +63,7 @@ Chromium. Расширения, которые я использую.
 
 #### <span class="section-num">1.3.1</span> Vimium C {#vimium-c}
 
--   [Vim. Клавиатура. Броузеры]({{< relref "../notes/public/2023/20230819184700-vim_клавиатура_броузеры.md" >}})
+-   [Vim. Клавиатура. Броузеры]({{% relref "2023-08-19-vim-keyboard-browsers" %}})
 -   Навигация в стиле Vim.
 -   Репозиторий: <https://github.com/gdh1995/vimium-c>
 -   Firefox: <https://addons.mozilla.org/ru/firefox/addon/vimium-c/>
@@ -75,7 +75,7 @@ Chromium. Расширения, которые я использую.
 
 #### <span class="section-num">1.4.1</span> Browserpass {#browserpass}
 
--   [Менеджер паролей pass]({{< relref "../notes/public/2021/20210428185000-менеджер_паролеи_pass.md" >}})
+-   [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}})
 -   Работа с паролями через парольный менеджер _pass_.
 -   Репозиторий: <https://github.com/browserpass/browserpass-extension>
 -   Firefox: <https://github.com/browserpass/browserpass-extension>
@@ -84,7 +84,7 @@ Chromium. Расширения, которые я использую.
 
 #### <span class="section-num">1.4.2</span> Gopass Bridge {#gopass-bridge}
 
--   [Менеджер паролей pass]({{< relref "../notes/public/2021/20210428185000-менеджер_паролеи_pass.md" >}})
+-   [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}})
 -   Работа с паролями через парольный менеджер _gopass_.
 -   Репозиторий: <https://github.com/gopasspw/gopassbridge>
 -   Firefox: <https://addons.mozilla.org/en-US/firefox/addon/gopass-bridge/>
@@ -96,7 +96,7 @@ Chromium. Расширения, которые я использую.
 
 #### <span class="section-num">1.5.1</span> Wallabager {#wallabager}
 
--   [Отложенное чтение. Wallabag]({{< relref "../notes/public/2024/20241205115800-отложенное_чтение_wallabag.md" >}})
+-   [Отложенное чтение. Wallabag]({{% relref "2024-12-05-read-it-later-wallabag" %}})
 -   Репозиторий: <https://github.com/wallabag/wallabagger>
 -   Firefox: <https://addons.mozilla.org/en-US/firefox/addon/wallabagger/>
 -   Chrome: <https://chromewebstore.google.com/detail/wallabagger/gbmgphmejlcoihgedabhgjdkcahacjlj>

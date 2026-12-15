@@ -156,7 +156,7 @@ gopass. Поддержка Secret Service.
 
 #### <span class="section-num">2.3.5</span> gpg-agent {#gpg-agent}
 
--   Использую для хранения ssh и gpg-ключей gpg-agent ([Агент для ключей gpg-agent]({{< relref "../2024/20240823135500-агент_для_ключеи_gpg_agent.md" >}})).
+-   Использую для хранения ssh и gpg-ключей gpg-agent ([Агент для ключей gpg-agent]({{% relref "2024-08-23-gpg-agent" %}})).
 -   Проверить `pinentry` `~/.gnupg/gpg-agent.conf`.
 -   `pinentry-gnome3` в качестве кэша использует gnome-keyring.
 -   Поэтому может зависать, ожидая его.

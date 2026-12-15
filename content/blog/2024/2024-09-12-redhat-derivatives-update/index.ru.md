@@ -307,7 +307,7 @@ slug: "redhat-derivatives-update"
 
 #### <span class="section-num">3.1.2</span> Подготовка к обновлению {#подготовка-к-обновлению}
 
--   Возможно, придётся заменить репозитории: [CentOS 8. Изменение адресов репозиториев]({{< relref "../notes/public/2022/20220210143900-centos_8_изменение_адресов_репозиториев.md" >}})
+-   Возможно, придётся заменить репозитории: [CentOS 8. Изменение адресов репозиториев]({{% relref "2022-02-10-centos8-changing-repository-addresses" %}})
 -   Удалите внешние репозитории:
     ```shell
     sudo yum -y remove epel-release
@@ -528,7 +528,7 @@ slug: "redhat-derivatives-update"
 
 #### <span class="section-num">4.2.2</span> Подготовка к обновлению {#подготовка-к-обновлению}
 
--   Возможно, придётся заменить репозитории: [CentOS 8. Изменение адресов репозиториев]({{< relref "../notes/public/2022/20220210143900-centos_8_изменение_адресов_репозиториев.md" >}})
+-   Возможно, придётся заменить репозитории: [CentOS 8. Изменение адресов репозиториев]({{% relref "2022-02-10-centos8-changing-repository-addresses" %}})
 -   Обновите систему:
     ```shell
     sudo dnf -y upgrade
@@ -650,7 +650,7 @@ slug: "redhat-derivatives-update"
 #### <span class="section-num">5.1.1</span> Общая информация {#общая-информация}
 
 -   Будем использовать проект Elevate.
--   Возможно, придётся мигрировать на Alma Linux ([Миграция на AlmaLinux]({{< relref "../notes/public/2026/20260319T145000--миграция_на_almalinux.md" >}})).
+-   Возможно, придётся мигрировать на Alma Linux ([Миграция на AlmaLinux]({{% relref "2026-03-19--migrating-almalinux" %}})).
 
 
 #### <span class="section-num">5.1.2</span> Подготовка к обновлению {#подготовка-к-обновлению}

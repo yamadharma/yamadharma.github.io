@@ -19,7 +19,7 @@ slug: "latex-packages-pdfx"
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
 -   CTAN: <https://ctan.org/pkg/pdfx>
--   Не поддерживает тегированный pdf ([Тегированный pdf]({{< relref "../notes/public/2026/20260403T214100--тегированныи_pdf.md" >}})).
+-   Не поддерживает тегированный pdf ([Тегированный pdf]({{% relref "2026-04-03--tagged-pdf" %}})).
 
 
 ## <span class="section-num">2</span> Проблемы {#проблемы}

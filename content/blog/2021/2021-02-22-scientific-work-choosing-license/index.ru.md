@@ -27,7 +27,7 @@ slug: "scientific-work-choosing-license"
 
 ## <span class="section-num">2</span> Лицензии Creative Commons {#лицензии-creative-commons}
 
--   Будем выбирать лицензию из пула Creative Commons (см. [Лицензии Creative Commons]({{< relref "20210222122400-лицензии_creative_commons.md" >}})).
+-   Будем выбирать лицензию из пула Creative Commons (см. [Лицензии Creative Commons]({{% relref "2021-02-22-creative-commons-licenses" %}})).
     -   Мы ходим закрепить приоритет за собой.
         -   Отметается лицензия **CC0**.
     -   О работе должно узнать как можно больше людей.
@@ -68,7 +68,7 @@ slug: "scientific-work-choosing-license"
     ```shell
     curl -L https://www.gnu.org/licenses/gpl-3.0.txt -o LICENSE
     ```
--   Если выбираете лицензию LaTeX Project Public License (LPPL) ([Система LaTeX]({{< relref "../2024/20240101205200-система_latex.md" >}})):
+-   Если выбираете лицензию LaTeX Project Public License (LPPL) ([Система LaTeX]({{% relref "2024-01-01-latex" %}})):
     ```shell
     curl -L https://www.latex-project.org/lppl.txt -o LICENSE
     ```

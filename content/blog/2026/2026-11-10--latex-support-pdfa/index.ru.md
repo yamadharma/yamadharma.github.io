@@ -16,16 +16,16 @@ LaTeX. Поддержка  PDF/A.
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [Стандарт PDF/A]({{< relref "../notes/public/2021/20210730104700-стандарт_pdf_a.md" >}})
+-   [Стандарт PDF/A]({{% relref "2021-07-30-pdf-a-standard" %}})
 
 
 ## <span class="section-num">2</span> Пакет pdfx {#пакет-pdfx}
 
--   [LaTeX. Пакет pdfx]({{< relref "../notes/public/2021/20210730112500-latex_пакет_pdfx.md" >}})
+-   [LaTeX. Пакет pdfx]({{% relref "2021-07-30-latex-packages-pdfx" %}})
 -   Самый распространённый способ.
 -   Поддерживает `pdfTeX`, `LuaTeX` и `XeTeX`.
 -   Пакет помогает создавать документы, соответствующие стандартам PDF/X и PDF/A.
--   Не поддерживает тегированный pdf ([Тегированный pdf]({{< relref "../notes/public/2026/20260403T214100--тегированныи_pdf.md" >}})).
+-   Не поддерживает тегированный pdf ([Тегированный pdf]({{% relref "2026-04-03--tagged-pdf" %}})).
 
 
 ## <span class="section-num">3</span> Утилита latex2pdfa {#утилита-latex2pdfa}

@@ -177,7 +177,7 @@ slug: "dhcp-server-installation"
 
 ## <span class="section-num">3</span> Установка {#установка}
 
--   Устанавливаем сервер Linux (см. [Rocky Linux. Установка сервера]({{< relref "../notes/public/2022/20220812135700-rocky_linux_9_установка_сервера.md" >}})).
+-   Устанавливаем сервер Linux (см. [Rocky Linux. Установка сервера]({{% relref "2022-08-12-rockylinux-server-installation" %}})).
 
 
 ### <span class="section-num">3.1</span> Установка из репозитория дистрибутива {#установка-из-репозитория-дистрибутива}
@@ -677,7 +677,7 @@ slug: "dhcp-server-installation"
 
 ## <span class="section-num">7</span> Виртуальные интерфейсы {#виртуальные-интерфейсы}
 
--   Для подключения к сети использовал интерфейсы VLAN (см. [Linux. Настройка vlan]({{< relref "../notes/public/2024/20240513103400-linux_настроика_vlan.md" >}}))
+-   Для подключения к сети использовал интерфейсы VLAN (см. [Linux. Настройка vlan]({{% relref "2024-05-13-linux-vlan-configuration" %}}))
 
 
 ### <span class="section-num">7.1</span> Миграция интерфейсов {#миграция-интерфейсов}
@@ -774,7 +774,7 @@ slug: "dhcp-server-installation"
 ### <span class="section-num">8.3</span> Доступ по сети {#доступ-по-сети}
 
 -   Для доступа к управляющему агенту из вне необходимо настроить сетевой доступ.
--   Например, это может понадобиться для интеграции с Netbox (см. [NetBox. Плагин netbox-kea]({{< relref "../notes/public/2024/20240722183400-netbox_плагин_netbox_kea.md" >}})).
+-   Например, это может понадобиться для интеграции с Netbox (см. [NetBox. Плагин netbox-kea]({{% relref "2024-07-22-netbox-plugin-netbox-kea" %}})).
 
 
 #### <span class="section-num">8.3.1</span> Брандмауэр {#брандмауэр}
@@ -991,4 +991,4 @@ curl -s -u 'kea:пароль' -X POST -H 'Content-Type: application/json' \
 
 ## <span class="section-num">12</span> После установки {#после-установки}
 
--   Настройте DDNS (см. [Динамическое обновление DNS-сервера BIND при помощи Kea DHCP]({{< relref "../notes/public/2024/20240618112300-динамическое_обновление_dns_сервера_bind_при_помощи_kea_dhcp.md" >}}))
+-   Настройте DDNS (см. [Динамическое обновление DNS-сервера BIND при помощи Kea DHCP]({{% relref "2024-06-18-dynamically-updating-bind-dns-kea-dhcp" %}}))

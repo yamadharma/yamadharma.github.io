@@ -128,7 +128,7 @@ Linux. Установка в kvm.
 
 ### <span class="section-num">3.1</span> Libvirt {#libvirt}
 
--   Можно использовать для управления образом libvirt (см. [Виртуализация. Libvirt]({{< relref "../notes/public/2024/20241126133900-виртуализация_libvirt.md" >}}))
+-   Можно использовать для управления образом libvirt (см. [Виртуализация. Libvirt]({{% relref "2024-11-26-virtualization-libvirt" %}}))
 
 
 ### <span class="section-num">3.2</span> Использование virt-install {#использование-virt-install}

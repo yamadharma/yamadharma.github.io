@@ -64,7 +64,7 @@ Gentoo. Создание ebuild для Go.
 #### <span class="section-num">2.1.2</span> Инструмент `dev-go/get-ego-vendor` {#инструмент-dev-go-get-ego-vendor}
 
 -   Утилита `get-ego-vendor` предназначена для генерации записей `EGO_SUM` и `EGO_VENDOR`.
--   В репозитории `guru` ([Gentoo. Дополнительные репозитории]({{< relref "../notes/public/2023/20231001134100-gentoo_дополнительные_репозитории.md" >}})):
+-   В репозитории `guru` ([Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
     ```shell
     emerge dev-go/get-ego-vendor
     ```

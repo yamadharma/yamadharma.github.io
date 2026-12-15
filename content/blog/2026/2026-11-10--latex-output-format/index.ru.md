@@ -18,5 +18,5 @@ LaTeX. Выходные форматы.
 
 ### <span class="section-num">1.1</span> pdf {#pdf}
 
--   [LaTeX. Пакет pdfx]({{< relref "../notes/public/2021/20210730112500-latex_пакет_pdfx.md" >}})
+-   [LaTeX. Пакет pdfx]({{% relref "2021-07-30-latex-packages-pdfx" %}})
 -

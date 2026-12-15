@@ -31,7 +31,7 @@ slug: "class-schedule-2025-2026"
 
 #### <span class="org-todo done DONE">DONE</span> <span class="section-num">1.1.2</span> Спецсеминар для аспирантов {#спецсеминар-для-аспирантов}
 
--   [Спецсеминар для аспирантов]({{< relref "20250918T124800--спецсеминар_для_аспирантов.md" >}})
+-   [Спецсеминар для аспирантов]({{% relref "2025-09-18--special-seminar-postgraduate-students" %}})
 
 
 #### <span class="org-todo done DONE">DONE</span> <span class="section-num">1.1.3</span> Computer Skills for Scientific Writing <code>[2/2]</code><code>[100%]</code> {#computer-skills-for-scientific-writing}

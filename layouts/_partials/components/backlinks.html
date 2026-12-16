@@ -1,27 +1,21 @@
-{{- $currentPage := . -}}
-{{- $backlinks := slice -}}
-{{- $pattern := `\{\{\s*%\s*relref\s+"([^"]+)"\s*%\}\}` -}}
+{{ $currentPage := . }}
+{{ $backlinks := slice }}
+{{ $pathBase := .File.ContentBaseName }}
+{{ $pathBaseRe := printf `["/(]%s["/)]` $pathBase }}
 
-{{- range $page := site.RegularPages -}}
-  {{- if ne $page $currentPage -}}
-    {{- range findRESubmatch $pattern $page.RawContent -}}
-      {{- $path := index . 1 -}}
-      {{- with $page.GetPage $path -}}
-        {{- if eq . $currentPage -}}
-          {{- $backlinks = $backlinks | append $page -}}
-        {{- end -}}
-      {{- end -}}
-    {{- end -}}
-  {{- end -}}
-{{- end -}}
+{{ range where site.RegularPages "RelPermalink" "ne" $currentPage.RelPermalink }}
+  {{ if (findRE $pathBaseRe .RawContent 1) }}
+    {{ $backlinks = $backlinks | append . }}
+  {{ end }}
+{{ end }}
 
-{{- if $backlinks -}}
-<section class="backlinks mt-8 p-4 border rounded">
+{{ if $backlinks }}
+<section class="backlinks mt-8">
   <h2 class="text-xl font-bold mb-2">Обратные ссылки</h2>
   <ul class="list-disc list-inside">
-    {{- range $backlinks -}}
+    {{ range $backlinks }}
     <li><a href="{{ .RelPermalink }}" class="text-primary-600 hover:underline">{{ .Title }}</a></li>
-    {{- end -}}
+    {{ end }}
   </ul>
 </section>
-{{- end -}}
+{{ end }}

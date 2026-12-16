@@ -1,0 +1,27 @@
+{{- $currentPage := . -}}
+{{- $backlinks := slice -}}
+{{- $pattern := `\{\{\s*%\s*relref\s+"([^"]+)"\s*%\}\}` -}}
+
+{{- range $page := site.RegularPages -}}
+  {{- if ne $page $currentPage -}}
+    {{- range findRESubmatch $pattern $page.RawContent -}}
+      {{- $path := index . 1 -}}
+      {{- with $page.GetPage $path -}}
+        {{- if eq . $currentPage -}}
+          {{- $backlinks = $backlinks | append $page -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if $backlinks -}}
+<section class="backlinks mt-8 p-4 border rounded">
+  <h2 class="text-xl font-bold mb-2">Обратные ссылки</h2>
+  <ul class="list-disc list-inside">
+    {{- range $backlinks -}}
+    <li><a href="{{ .RelPermalink }}" class="text-primary-600 hover:underline">{{ .Title }}</a></li>
+    {{- end -}}
+  </ul>
+</section>
+{{- end -}}

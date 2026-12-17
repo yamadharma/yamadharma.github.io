@@ -2,7 +2,7 @@
 title: "Семинар Математическое моделирование, 2026-2027"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-09-30T19:49:00+03:00
-lastmod: 2026-12-17T10:38:00+03:00
+lastmod: 2026-12-17T20:13:00+03:00
 tags: ["modeling"]
 categories: ["science"]
 draft: false
@@ -519,6 +519,17 @@ Objective. To develop a methodological analysis of the 1.2.2 passport: to restor
 Methods. Comparative analysis of the 1.2.2 and 05.13.18 passports; reconstruction of the computational experiment methodology from the works of A. A. Samarskii.
 Results. A complete study structure is proposed as a generalized experimental scheme “preparation---theory---computer---measurement”: the theoretical part covers a conceptual model and its mathematical representation, while the computer internally reproduces the same scheme. The Samarskii triad is shown to be a contraction of this structure, with the conceptual model and both measurement layers remaining unexplicated. The paper formulates a criterion for distinguishing modeling methods from subject-domain models (novelty lies in methods and software), a reviewer's checklist, and software requirements.
 Conclusion. The restored norms and structural scheme form a coherent methodological framework for dissertation review and author training.
+
+
+#### <span class="section-num">1.12.3</span> Видео {#видео}
+
+{{< tabs "Кулябов Д. С. - Структура модельного подхода" >}}
+
+{{< tab "RuTube" >}}{{< rutube 0e9dd08bf2f81d99cc4c161d7b8cf405 >}}{{< /tab >}}
+
+{{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239736 hd=2 >}}{{< /tab >}}
+
+{{< /tabs >}}
 
 
 ## <span class="section-num">2</span> Семинар Математическое моделирование, 2027-1 {#семинар-математическое-моделирование-2027-1}

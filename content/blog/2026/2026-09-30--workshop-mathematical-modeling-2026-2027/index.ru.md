@@ -2,7 +2,7 @@
 title: "Семинар Математическое моделирование, 2026-2027"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-09-30T19:49:00+03:00
-lastmod: 2026-12-12T22:31:00+03:00
+lastmod: 2026-12-17T10:38:00+03:00
 tags: ["modeling"]
 categories: ["science"]
 draft: false
@@ -485,7 +485,7 @@ The proposed structure provides a means to describe various model-based strategi
 {{< /tabs >}}
 
 
-### <span class="org-todo todo TODO">TODO</span> <span class="section-num">1.12</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-17 Чт&gt;</span></span> Кулябов Д. С. - Методический разбор паспорта специальности 1.2.2 {#кулябов-д-dot-с-dot-методический-разбор-паспорта-специальности-1-dot-2-dot-2}
+### <span class="org-todo done DONE">DONE</span> <span class="section-num">1.12</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-17 Чт&gt;</span></span> Кулябов Д. С. - Методический разбор паспорта специальности 1.2.2 {#кулябов-д-dot-с-dot-методический-разбор-паспорта-специальности-1-dot-2-dot-2}
 
 
 #### <span class="section-num">1.12.1</span> Докладчик {#докладчик}

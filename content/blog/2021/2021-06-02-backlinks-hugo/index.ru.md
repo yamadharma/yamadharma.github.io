@@ -2,7 +2,7 @@
 title: "Обратные ссылки в Hugo"
 author: ["Dmitry S. Kulyabov"]
 date: 2021-06-02T17:19:00+03:00
-lastmod: 2026-12-18T19:45:00+03:00
+lastmod: 2026-12-18T20:58:00+03:00
 tags: ["hugo", "sysadmin"]
 categories: ["computer-science"]
 draft: false
@@ -18,7 +18,7 @@ slug: "backlinks-hugo"
 
 ## <span class="section-num">1</span> Источники обратных ссылок {#источники-обратных-ссылок}
 
--   У меня обратные ссылки получаются из заметок в Org-roam, которые я стараюсь вести по методике Zettelkasten (см. [Метод Zettelkasten]({{< relref "20210218183700-метод_zettelkasten.md" >}})).
+-   У меня обратные ссылки получаются из заметок в Org-roam, которые я стараюсь вести по методике Zettelkasten (см. [Метод Zettelkasten]({{% relref "2021-02-18-zettelkasten-method" %}})).
 
 
 ## <span class="section-num">2</span> Создание обратных ссылок из emacs {#создание-обратных-ссылок-из-emacs}
@@ -250,7 +250,7 @@ slug: "backlinks-hugo"
 -   При экспорте _ox-hugo_ экспортирует ссылки как указатели на имя файла.
 -   Имя файла в каталоге _org-roam_ может отличаться от имени, которое имеет файл в каталоге для сайта.
 -   Имя для сайта задаётся полем `#+export_file_name:`.
--   Предлагается после экспорта заменять ссылки на файлы на внутренние ссылки Hugo типа `{{</* relref имя_файла */>}}` (см. [Синтаксис Markdown для генератора сайтов Hugo]({{< relref "../2020/20201126180600-синтаксис_страниц_для_генератора_саитов_hugo.md" >}})).
+-   Предлагается после экспорта заменять ссылки на файлы на внутренние ссылки Hugo типа `{{</* relref имя_файла */>}}` (см. [Синтаксис Markdown для генератора сайтов Hugo]({{% relref "2020-11-26-hugo-markdown" %}})).
 -   Имя файла предполагается брать из поля `#+export_file_name:`.
 -   Для этого был написан скрипт `content/org-roam-links`:
     ```python
@@ -327,7 +327,7 @@ slug: "backlinks-hugo"
         export_hugo_bundle_re = re.compile(
             r"(?:#\+|:)export_hugo_bundle:\s+\S+", re.IGNORECASE
         )
-        relref_re = re.compile(r"{{<\s{0,1}relref \"(.+).md\" >}}", re.IGNORECASE)
+        relref_re = re.compile(r"{{</*\s{0,1}relref \"(.+).md\" */>}}", re.IGNORECASE)
 
         links = find_md_links(filetext)
         for mdlink in links["regular"]:
@@ -359,9 +359,9 @@ slug: "backlinks-hugo"
                 else:
                     print_export_file_name_link = export_file_name_link[1]
 
-                hugolink = '{{% relref "' + print_export_file_name_link + '" %}}'
+                hugolink = '{{%/* relref "' + print_export_file_name_link + '" */%}}'
                 if isrelref:
-                    linkfrom = '{{< relref "' + linkpath + ".md" + '" >}}'
+                    linkfrom = '{{</* relref "' + linkpath + ".md" + '" */>}}'
                     filetext = filetext.replace(linkfrom, hugolink)
                 else:
                     filetext = filetext.replace(linkpath + ".md", hugolink)

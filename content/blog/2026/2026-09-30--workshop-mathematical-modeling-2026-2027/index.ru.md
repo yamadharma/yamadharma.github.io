@@ -2,7 +2,7 @@
 title: "Семинар Математическое моделирование, 2026-2027"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-09-30T19:49:00+03:00
-lastmod: 2026-12-17T20:13:00+03:00
+lastmod: 2026-12-18T11:12:00+03:00
 tags: ["modeling"]
 categories: ["science"]
 draft: false
@@ -528,6 +528,61 @@ Conclusion. The restored norms and structural scheme form a coherent methodologi
 {{< tab "RuTube" >}}{{< rutube 0e9dd08bf2f81d99cc4c161d7b8cf405 >}}{{< /tab >}}
 
 {{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239736 hd=2 >}}{{< /tab >}}
+
+{{< /tabs >}}
+
+
+### <span class="org-todo todo TODO">TODO</span> <span class="section-num">1.13</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-24 Чт&gt;</span></span> Геворкян М. Н. - Проективная геометрическая алгебра: предварительные сведения {#геворкян-м-dot-н-dot-проективная-геометрическая-алгебра-предварительные-сведения}
+
+
+#### <span class="section-num">1.13.1</span> Докладчик {#докладчик}
+
+-   Геворкян Мигран Нельсонович
+    -   доцент, к.ф.-м.н, доцент
+    -   кафедра теории вероятностей и кибербезопасности РУДН
+
+
+#### <span class="section-num">1.13.2</span> Информация {#информация}
+
+-   <https://events.rudn.ru/event/341/>
+-   Проективная геометрическая алгебра: предварительные сведения
+-   Геворкян Мигран Нельсонович
+    -   доцент, к.ф.-м.н, доцент
+    -   кафедра теории вероятностей и кибербезопасности РУДН
+
+В данном докладе излагаются предварительные сведения, необходимые для более полного
+понимания формализма проективной геометрической алгебры (PGA). PGA строится на основе
+четырехмерного евклидова пространства с вырожденной диагональной метрикой (1,1,1,0),
+поэтому методологически более правильно прежде познакомится с вариантами геометрических
+алгебр, построенных на пространствах с невырожденной метрикой.
+Геометрическая алгебра строится на основе конкретных реализаций алгебр Грассмана (внешнее
+произведение) и Клиффорда (геометрическое произведение). В предварительном докладе
+рассматриваются обе эти алгебры, построенные на базе двумерного и трехмерного евклидовых
+пространств с невырожденными метриками (1,1) и (1,1,1). Показывается, как в рамках алгебры
+Грассмана можно построить операции, эквивалентные векторному и смешанному произведениям,
+ориентированной площади и ориентированному объему, а в рамках алгебры Клиффорда построить
+объекты, изоморфные комплексным числам и кватернионам, а значит и описать вращение
+абсолютного твердого тела на плоскости и в пространстве.
+В заключении дается мотивация использования четырехмерного евклидова пространства для
+построения проективной геометрической алгебры.
+
+---
+
+-   The RP3 model of projective geometry
+-   Gevorkyan, Migran Nelsonovich
+    -   Docent, PhD, Associate Professor
+    -   Department of Probability Theory and Cybersecurity, RUDN University
+
+The report is devoted to the RPn models of projective geometry. This model is constructed for an n-dimensional projective space using an (n+1)-dimensional Euclidean space. Models for n=1, 2, 3 are considered sequentially. The main focus is on RPn, as it has the greatest practical significance.  Within this model, it is possible to develop analytical geometry by introducing homogeneous coordinates and to describe points, lines, and planes in vector form.  The projective linear transformation is also considered, which can be used to generalize affine transformations and, consequently, similarity and motion (isometry) transformations.
+
+
+#### <span class="section-num">1.13.3</span> Видео {#видео}
+
+{{< tabs "Геворкян М. Н. - Модель проективной геометрии RP3" >}}
+
+{{< tab "RuTube" >}}{{< rutube 227e3541c9d4a0fe6a4168d5bd16a61c >}}{{< /tab >}}
+
+{{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239708 hd=2 >}}{{< /tab >}}
 
 {{< /tabs >}}
 

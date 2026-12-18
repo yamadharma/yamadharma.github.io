@@ -1,10 +1,11 @@
 ---
 title: "Структура научного семинара"
 author: ["Dmitry S. Kulyabov"]
-date: 2026-12-18T20:31:00+03:00
-lastmod: 2026-12-18T21:15:00+03:00
+date: 2026-10-01T15:00:00+03:00
+lastmod: 2026-12-18T21:54:00+03:00
 type: "slides"
 draft: false
+slug: "structure-scientific-seminar"
 slides:
   theme: "black"
   highlight_style: "dracula"

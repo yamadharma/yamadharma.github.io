@@ -2,7 +2,7 @@
 title: "Семинар Математическое моделирование, 2026-2027"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-09-30T19:49:00+03:00
-lastmod: 2026-12-18T11:12:00+03:00
+lastmod: 2026-12-18T11:38:00+03:00
 tags: ["modeling"]
 categories: ["science"]
 draft: false
@@ -544,47 +544,74 @@ Conclusion. The restored norms and structural scheme form a coherent methodologi
 
 #### <span class="section-num">1.13.2</span> Информация {#информация}
 
--   <https://events.rudn.ru/event/341/>
+-   <https://events.rudn.ru/event/358/>
 -   Проективная геометрическая алгебра: предварительные сведения
 -   Геворкян Мигран Нельсонович
     -   доцент, к.ф.-м.н, доцент
     -   кафедра теории вероятностей и кибербезопасности РУДН
 
-В данном докладе излагаются предварительные сведения, необходимые для более полного
-понимания формализма проективной геометрической алгебры (PGA). PGA строится на основе
-четырехмерного евклидова пространства с вырожденной диагональной метрикой (1,1,1,0),
-поэтому методологически более правильно прежде познакомится с вариантами геометрических
-алгебр, построенных на пространствах с невырожденной метрикой.
-Геометрическая алгебра строится на основе конкретных реализаций алгебр Грассмана (внешнее
-произведение) и Клиффорда (геометрическое произведение). В предварительном докладе
-рассматриваются обе эти алгебры, построенные на базе двумерного и трехмерного евклидовых
-пространств с невырожденными метриками (1,1) и (1,1,1). Показывается, как в рамках алгебры
-Грассмана можно построить операции, эквивалентные векторному и смешанному произведениям,
-ориентированной площади и ориентированному объему, а в рамках алгебры Клиффорда построить
-объекты, изоморфные комплексным числам и кватернионам, а значит и описать вращение
-абсолютного твердого тела на плоскости и в пространстве.
-В заключении дается мотивация использования четырехмерного евклидова пространства для
-построения проективной геометрической алгебры.
+В данном докладе излагаются предварительные сведения, необходимые для более полного понимания формализма проективной геометрической алгебры (PGA).
+PGA строится на основе четырехмерного евклидова пространства с вырожденной диагональной метрикой (1,1,1,0), поэтому методологически более правильно прежде познакомится с вариантами геометрических алгебр, построенных на пространствах с невырожденной метрикой.
+Геометрическая алгебра строится на основе конкретных реализаций алгебр Грассмана (внешнее произведение) и Клиффорда (геометрическое произведение).
+В предварительном докладе рассматриваются обе эти алгебры, построенные на базе двумерного и трехмерного евклидовых пространств с невырожденными метриками (1,1) и (1,1,1).
+Показывается, как в рамках алгебры Грассмана можно построить операции, эквивалентные векторному и смешанному произведениям, ориентированной площади и ориентированному объему, а в рамках алгебры Клиффорда построить объекты, изоморфные комплексным числам и кватернионам, а значит и описать вращение абсолютного твердого тела на плоскости и в пространстве.
+В заключении дается мотивация использования четырехмерного евклидова пространства для построения проективной геометрической алгебры.
 
 ---
 
--   The RP3 model of projective geometry
+-   Projective Geometric Algebra: Preliminary Information
 -   Gevorkyan, Migran Nelsonovich
     -   Docent, PhD, Associate Professor
     -   Department of Probability Theory and Cybersecurity, RUDN University
 
-The report is devoted to the RPn models of projective geometry. This model is constructed for an n-dimensional projective space using an (n+1)-dimensional Euclidean space. Models for n=1, 2, 3 are considered sequentially. The main focus is on RPn, as it has the greatest practical significance.  Within this model, it is possible to develop analytical geometry by introducing homogeneous coordinates and to describe points, lines, and planes in vector form.  The projective linear transformation is also considered, which can be used to generalize affine transformations and, consequently, similarity and motion (isometry) transformations.
-
-
-#### <span class="section-num">1.13.3</span> Видео {#видео}
-
-{{< tabs "Геворкян М. Н. - Модель проективной геометрии RP3" >}}
-
-{{< tab "RuTube" >}}{{< rutube 227e3541c9d4a0fe6a4168d5bd16a61c >}}{{< /tab >}}
-
-{{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239708 hd=2 >}}{{< /tab >}}
-
-{{< /tabs >}}
+This report presents the preliminary information necessary for a more complete understanding of the formalism of Projective Geometric Algebra (PGA).
+PGA is based on a four‑dimensional Euclidean space with a degenerate diagonal metric (1,1,1,0), so it is methodologically more appropriate to first familiarize oneself with the variants of geometric algebras built on spaces with a non‑degenerate metric.
+Geometric algebra is built on the basis of specific realizations of Grassmann algebras (exterior product) and Clifford algebras (geometric product).
+The preliminary report examines both of these algebras, constructed on the basis of two‑dimensional and three‑dimensional Euclidean spaces with non‑degenerate metrics (1,1) and (1,1,1).
+It is shown how, within the framework of Grassmann algebra, one can construct operations equivalent to the vector and mixed products, oriented area, and oriented volume, and within the framework of Clifford algebra, one can construct objects isomorphic to complex numbers and quaternions, and therefore describe the rotation of an absolute rigid body in the plane and in space.
+In conclusion, a motivation is provided for using four‑dimensional Euclidean space to construct projective geometric algebra.
 
 
 ## <span class="section-num">2</span> Семинар Математическое моделирование, 2027-1 {#семинар-математическое-моделирование-2027-1}
+
+
+### <span class="org-todo todo TODO">TODO</span> <span class="section-num">2.1</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2027-01-21 Чт&gt;</span></span> Геворкян М. Н. - Проективная геометрическая алгебра: алгебра Грассмана {#геворкян-м-dot-н-dot-проективная-геометрическая-алгебра-алгебра-грассмана}
+
+
+#### <span class="section-num">2.1.1</span> Докладчик {#докладчик}
+
+-   Геворкян Мигран Нельсонович
+    -   доцент, к.ф.-м.н, доцент
+    -   кафедра теории вероятностей и кибербезопасности РУДН
+
+
+#### <span class="section-num">2.1.2</span> Информация {#информация}
+
+-   <https://events.rudn.ru/event/359/>
+-   Проективная геометрическая алгебра: алгебра Грассмана
+-   Геворкян Мигран Нельсонович
+    -   доцент, к.ф.-м.н, доцент
+    -   кафедра теории вероятностей и кибербезопасности РУДН
+
+Данный доклад посвящен проективной геометрической алгебры (PGA) и основывается на книге Projective Geometric Algebra Illuminated за авторством Эрика Ленгеля.
+В книге автор изложил свой подход к построению PGA, который, на наш взгляд, имеет целый ряд достоинств по сравнению с другими формализмами.
+В данном докладе подробно рассматривается материал второй главы книги, в которой излагается часть формализма, основанная на алгебре Грассмана.
+Эта часть формализма самодостаточна и позволяет решать весь спектр задач, касающихся взаимного расположения точек, прямых и плоскостей, их взаимного проектирования (перспективного и параллельного), вычисления углов, длин и расстояний.
+Можно сказать, что автор строит предметно-ориентированный математический формализм, что выливается во введение большого числа дополнительных операций, что усложняет восприятие материала.
+Также, из-за системного использования принципа двойственности, и без того не малое количество операций удваивается.
+Хотя основной акцент сделан на трехмерном проективном пространстве, автор все основные формулы записывает в инвариантном относительно размерности пространства виде, сохраняя только требование ортонормированности базиса.
+
+---
+
+-   Projective Geometric Algebra: Grassmann Algebra
+-   Gevorkyan, Migran Nelsonovich
+    -   Docent, PhD, Associate Professor
+    -   Department of Probability Theory and Cybersecurity, RUDN University
+
+This report is devoted to Projective Geometric Algebra (PGA) and is based on the book Projective Geometric Algebra Illuminated by Eric Lengyel.
+In the book, the author presents his approach to constructing PGA, which, in our view, has a number of advantages compared to other formalisms.
+This report provides a detailed examination of the material in the second chapter of the book, which outlines the part of the formalism based on Grassmann algebra.
+This part of the formalism is self‑contained and allows solving the entire range of problems related to the relative positions of points, lines, and planes, their mutual projection (perspective and parallel), and the calculation of angles, lengths, and distances.
+It can be said that the author builds a subject‑oriented mathematical formalism, which results in the introduction of a large number of additional operations, making the material more difficult to understand.
+Also, due to the systematic use of the duality principle, the already considerable number of operations is doubled.
+Although the main focus is on three‑dimensional projective space, the author writes all the main formulas in a form that is invariant with respect to the dimensionality of the space, retaining only the requirement of an orthonormal basis.

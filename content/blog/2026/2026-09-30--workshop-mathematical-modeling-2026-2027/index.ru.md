@@ -2,7 +2,7 @@
 title: "Семинар Математическое моделирование, 2026-2027"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-09-30T19:49:00+03:00
-lastmod: 2026-12-18T11:38:00+03:00
+lastmod: 2026-12-19T17:03:00+03:00
 tags: ["modeling"]
 categories: ["science"]
 draft: false
@@ -31,6 +31,7 @@ slug: "workshop-mathematical-modeling-2026-2027"
 
 #### <span class="section-num">1.1.2</span> Информация {#информация}
 
+-   [Выступление: Структура научного семинара 2026-10-01]({{% relref "2026-10-01--structure-scientific-seminar-event" %}})
 -   <https://events.rudn.ru/event/335/>
 -   Структура научного семинара
 -   Кулябов, Д. С.

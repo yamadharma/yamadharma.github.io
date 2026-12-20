@@ -2,7 +2,7 @@
 title: "Org-roam. Экспорт в Hugo"
 author: ["Dmitry S. Kulyabov"]
 date: 2022-11-23T19:40:00+03:00
-lastmod: 2026-03-10T20:06:00+03:00
+lastmod: 2026-12-20T17:51:00+03:00
 tags: ["hugo", "org-mode", "org-roam"]
 categories: ["computer-science"]
 draft: false
@@ -18,7 +18,7 @@ slug: "org-roam-hugo-export"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   Базируется на пакете ox-hugo (см. [Org-mode. Экспорт в Hugo]({{% relref "2020-12-17-org-mode-export-hugo" %}})).
+-   Базируется на пакете ox-hugo (см. [Org-mode. Экспорт в Hugo]({{< relref "../2020/20201217110100-org_mode_экспорт_в_hugo.md" >}})).
 
 
 ## <span class="section-num">2</span> Ошибки при экспорте {#ошибки-при-экспорте}
@@ -60,7 +60,7 @@ slug: "org-roam-hugo-export"
 
 ## <span class="section-num">3</span> Миграция на hugo page bundle {#миграция-на-hugo-page-bundle}
 
--   [Hugo. Использование page bundle]({{% relref "2026-03-03--hugo-page-bundle" %}})
+-   [Hugo. Использование page bundle]({{< relref "../2026/20260303T204800--hugo_использование_page_bundle.md" >}})
 
 
 ### <span class="section-num">3.1</span> Свойства для экспорта {#свойства-для-экспорта}
@@ -257,3 +257,8 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+
+
+## <span class="section-num">4</span> Типы материалов {#типы-материалов}
+
+-   [Org-roam. Экспорт в Hugo slides]({{< relref "../2026/20261220T174800--org_roam_экспорт_в_hugo_slides.md" >}})

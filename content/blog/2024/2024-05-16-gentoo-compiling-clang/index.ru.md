@@ -2,7 +2,7 @@
 title: "Gentoo. Компиляция системы clang"
 author: ["Dmitry S. Kulyabov"]
 date: 2024-05-16T15:18:00+03:00
-lastmod: 2026-08-30T15:56:00+03:00
+lastmod: 2026-12-22T11:40:00+03:00
 tags: ["gentoo", "sysadmin", "linux"]
 categories: ["computer-science"]
 draft: false
@@ -177,11 +177,7 @@ slug: "gentoo-compiling-clang"
 
 -   Можно задать компилятор для каждого пакета в отдельности в файле `/etc/portage/package.env`:
     ```conf-unix
-    =app-emulation/virtualbox-7.0*			compiler-gcc    # ld.lld error
-    =app-emulation/virtualbox-7.1*			compiler-gcc    # ld.lld error
     =app-emulation/virtualbox-7.2*			compiler-gcc    # ld.lld error
-    =app-emulation/virtualbox-kvm-7.0*		compiler-gcc    # ld.lld error
-    =app-emulation/virtualbox-kvm-7.1*		compiler-gcc    # ld.lld error
     =app-emulation/virtualbox-kvm-7.2*		compiler-gcc    # ld.lld error
     =dev-util/gengetopt-2.23*			compiler-gcc	#
     =sci-libs/coinor-osi-0.108.6			compiler-gcc		# bug: #919825
@@ -215,8 +211,8 @@ slug: "gentoo-compiling-clang"
     dev-haskell/resolv				compiler-gcc
     dev-java/commons-daemon				compiler-gcc
     dev-java/openjdk:11				compiler-gcc
-    dev-java/openjdk:17				compiler-clang-mold
-    dev-java/openjdk:21				compiler-clang-mold
+    # dev-java/openjdk:17				compiler-clang-mold
+    # dev-java/openjdk:21				compiler-clang-mold
     dev-java/openjdk:8				compiler-gcc
     dev-java/snappy					compiler-gcc
     dev-lang/ghc					compiler-gcc
@@ -316,7 +312,6 @@ slug: "gentoo-compiling-clang"
     net-vpn/networkmanager-vpnc			compiler-gcc
     sci-libs/djbfft					compiler-gcc
     sci-libs/netcdf-cxx				compiler-gcc
-    # sci-libs/vtk					compiler-clang-mold-18
     sci-physics/openmodelica			compiler-gcc
     sci-visualization/gnuplot			compiler-gcc
     sys-apps/flashrom				compiler-gcc
@@ -347,7 +342,7 @@ slug: "gentoo-compiling-clang"
     =app-emulation/wine-proton-11.0*		compiler-gcc
     media-gfx/asymptote				compiler-gcc
     net-libs/ldns					compiler-gcc
-    # sci-visualization/paraview			compiler-clang-mold-18
+    sci-libs/suitesparseconfig			compiler-gcc
     ```
 
 

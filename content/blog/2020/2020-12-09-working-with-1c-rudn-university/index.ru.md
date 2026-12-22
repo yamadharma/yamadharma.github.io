@@ -2,7 +2,7 @@
 title: "Работа с 1С в РУДН"
 author: ["Dmitry S. Kulyabov"]
 date: 2020-12-09T11:35:00+03:00
-lastmod: 2026-11-17T14:33:00+03:00
+lastmod: 2026-12-22T15:41:00+03:00
 tags: ["rudn", "sysadmin"]
 categories: ["computer-science"]
 draft: false
@@ -29,6 +29,8 @@ slug: "working-with-1c-rudn-university"
 
 
 ## <span class="section-num">2</span> Версии 1С {#версии-1с}
+
+-   <https://wiki.yandex.ru/homepage/support/1c/>
 
 | Версия      | Модуль 1С                           |
 |-------------|-------------------------------------|
@@ -183,4 +185,4 @@ slug: "working-with-1c-rudn-university"
 
 #### <span class="section-num">3.5.4</span> Подключение извне сети Университета {#подключение-извне-сети-университета}
 
--   Подключение извне корпоративной сети РУДН проводится с помощью VPN Континент ([Настройка vpn-клиента Континент АП]({{% relref "2025-02-05--configuring-continent-ap-vpn-client" %}})).
+-   Подключение извне корпоративной сети РУДН проводится с помощью VPN Континент ([Настройка vpn-клиента Континент АП]({{< relref "../2025/20250205T183200--настроика_vpn_клиента_континент_ап.md" >}})).

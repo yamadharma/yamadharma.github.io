@@ -2,7 +2,7 @@
 title: "Настройка vpn-клиента Континент АП"
 author: ["Dmitry S. Kulyabov"]
 date: 2025-02-05T18:32:00+03:00
-lastmod: 2026-02-20T19:23:00+03:00
+lastmod: 2026-12-23T15:11:00+03:00
 tags: ["security", "sysadmin"]
 categories: ["computer-science"]
 draft: false
@@ -76,7 +76,14 @@ slug: "configuring-continent-ap-vpn-client"
 ## <span class="section-num">4</span> Установка ZTN Client (Linux) {#установка-ztn-client--linux}
 
 
-### <span class="section-num">4.1</span> Установка {#установка}
+### <span class="section-num">4.1</span> Получение программ {#получение-программ}
+
+-   Скачать `ztn-4.5.0-1269.ks1.el.x86_64.tar.zst` : <https://disk.yandex.ru/d/knMwC4clAsgofQ>
+-   Скачать `profile.ts4` : <https://disk.yandex.ru/d/XA5Um-uMBWNlRQ>
+-   Доступ только по учётным данным РУДН.
+
+
+### <span class="section-num">4.2</span> Установка {#установка}
 
 -   Распакуйте программу в корень файловой системы:
     ```shell
@@ -84,7 +91,7 @@ slug: "configuring-continent-ap-vpn-client"
     ```
 
 
-### <span class="section-num">4.2</span> Дополнительные файлы {#дополнительные-файлы}
+### <span class="section-num">4.3</span> Дополнительные файлы {#дополнительные-файлы}
 
 -   Скрипт сервиса требует наличие функций в `/lib/lsb/init-functions`.
 -   Вариант скрипта можно найти на странице: <https://www.linuxfromscratch.org/lfs/view/development/scripts/apds02.html>.
@@ -97,7 +104,7 @@ slug: "configuring-continent-ap-vpn-client"
     ```
 
 
-### <span class="section-num">4.3</span> Подготовка {#подготовка}
+### <span class="section-num">4.4</span> Подготовка {#подготовка}
 
 -   Запустите _Continent Terminal Station_:
     ```shell
@@ -111,7 +118,7 @@ slug: "configuring-continent-ap-vpn-client"
     -   Вводите запрашиваемые символы для генерации случайных чисел.
 
 
-### <span class="section-num">4.4</span> Контрольные суммы {#контрольные-суммы}
+### <span class="section-num">4.5</span> Контрольные суммы {#контрольные-суммы}
 
 -   Это не  обязательно.
 -   Проверьте контрольные суммы:
@@ -129,7 +136,7 @@ slug: "configuring-continent-ap-vpn-client"
     ```
 
 
-### <span class="section-num">4.5</span> Регистрация {#регистрация}
+### <span class="section-num">4.6</span> Регистрация {#регистрация}
 
 -   Запустите для регистрации (графическая программа):
     ```shell
@@ -140,7 +147,7 @@ slug: "configuring-continent-ap-vpn-client"
 -   В поле Электронная почта следует указать свою корпоративную почту в формате `family-ab@rudn.ru`.
 
 
-### <span class="section-num">4.6</span> Настройка {#настройка}
+### <span class="section-num">4.7</span> Настройка {#настройка}
 
 -   Отключаем проверку сертификатов по CRL:
     ```shell
@@ -148,7 +155,7 @@ slug: "configuring-continent-ap-vpn-client"
     ```
 
 
-### <span class="section-num">4.7</span> Профиль {#профиль}
+### <span class="section-num">4.8</span> Профиль {#профиль}
 
 -   Если у вас остался старый профиль, удалите его:
     ```shell
@@ -163,7 +170,7 @@ slug: "configuring-continent-ap-vpn-client"
     -   Параметр `-path` должен указывать на файл профиля.
 
 
-### <span class="section-num">4.8</span> Вход по имени и паролю (не работает) {#вход-по-имени-и-паролю--не-работает}
+### <span class="section-num">4.9</span> Вход по имени и паролю (не работает) {#вход-по-имени-и-паролю--не-работает}
 
 -   На данный момент это не работает.
 -   Используйте сертификат.
@@ -173,10 +180,10 @@ slug: "configuring-continent-ap-vpn-client"
     ```
 
 
-### <span class="section-num">4.9</span> Вход по сертификату {#вход-по-сертификату}
+### <span class="section-num">4.10</span> Вход по сертификату {#вход-по-сертификату}
 
 
-#### <span class="section-num">4.9.1</span> Запрос сертификата {#запрос-сертификата}
+#### <span class="section-num">4.10.1</span> Запрос сертификата {#запрос-сертификата}
 
 -   Запросите сертификат:
     -   консольный вариант:
@@ -198,7 +205,7 @@ slug: "configuring-continent-ap-vpn-client"
 -   Файл family-ab.req будет в домашнем каталоге.
 
 
-#### <span class="section-num">4.9.2</span> Отправка запроса {#отправка-запроса}
+#### <span class="section-num">4.10.2</span> Отправка запроса {#отправка-запроса}
 
 -   Созданный файл необходимо направить:
     -   Вариант 1. Вложением с Вашей корпоративной почты по адресу support@rudn.ru, указав тему письма: «Запрос на сертификат VPN Континент АП»
@@ -206,7 +213,7 @@ slug: "configuring-continent-ap-vpn-client"
 -   Вы получите по почте сертификат `Фамилия Имя Отчество.cer`.
 
 
-#### <span class="section-num">4.9.3</span> Импорт сертификата {#импорт-сертификата}
+#### <span class="section-num">4.10.3</span> Импорт сертификата {#импорт-сертификата}
 
 -   Импортируйте полученный сертификат:
     ```shell
@@ -218,7 +225,7 @@ slug: "configuring-continent-ap-vpn-client"
     ```
 
 
-#### <span class="section-num">4.9.4</span> Активация входа по сертификату {#активация-входа-по-сертификату}
+#### <span class="section-num">4.10.4</span> Активация входа по сертификату {#активация-входа-по-сертификату}
 
 -   На данный момент это не работает.
 -   Переключите профиль на режим входа по имени и паролю:
@@ -227,7 +234,7 @@ slug: "configuring-continent-ap-vpn-client"
     ```
 
 
-### <span class="section-num">4.10</span> Просмотр конфигурации {#просмотр-конфигурации}
+### <span class="section-num">4.11</span> Просмотр конфигурации {#просмотр-конфигурации}
 
 -   Посмотрите параметры профиля:
     ```shell
@@ -243,7 +250,7 @@ slug: "configuring-continent-ap-vpn-client"
     ```
 
 
-### <span class="section-num">4.11</span> Подключение {#подключение}
+### <span class="section-num">4.12</span> Подключение {#подключение}
 
 -   Подключитесь к vpn:
     ```shell

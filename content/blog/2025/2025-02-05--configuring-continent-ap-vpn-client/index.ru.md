@@ -2,7 +2,7 @@
 title: "Настройка vpn-клиента Континент АП"
 author: ["Dmitry S. Kulyabov"]
 date: 2025-02-05T18:32:00+03:00
-lastmod: 2026-12-23T15:11:00+03:00
+lastmod: 2026-12-23T15:13:00+03:00
 tags: ["security", "sysadmin"]
 categories: ["computer-science"]
 draft: false
@@ -89,6 +89,7 @@ slug: "configuring-continent-ap-vpn-client"
     ```shell
     sudo tar --zstd -C / -xpvf ztn-4.5.0-1269.ks1.el.x86_64.tar.zst
     ```
+-   Создайте дополнительные каталоги и файлы:
 
 
 ### <span class="section-num">4.3</span> Дополнительные файлы {#дополнительные-файлы}

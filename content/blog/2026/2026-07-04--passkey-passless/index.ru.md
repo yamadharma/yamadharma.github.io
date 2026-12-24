@@ -2,7 +2,7 @@
 title: "Технология passkey. Реализация passless"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-07-04T21:20:00+03:00
-lastmod: 2026-10-14T21:36:00+03:00
+lastmod: 2026-12-24T10:47:00+03:00
 tags: ["linux", "sysadmin", "security"]
 categories: ["computer-science"]
 draft: false
@@ -20,7 +20,7 @@ slug: "passkey-passless"
 
 -   Репозиторий: <https://github.com/pando85/passless>
 -   Хранение:
-    -   менеджер паролей pass (см. [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}}));
+    -   менеджер паролей pass (см. [Менеджер паролей pass]({{< relref "../2021/20210428185000-менеджер_паролеи_pass.md" >}}));
     -   TPM 2.0;
     -   локальный файл.
 
@@ -49,7 +49,7 @@ slug: "passkey-passless"
 
 ### <span class="section-num">3.1</span> Gentoo {#gentoo}
 
--   Репозиторий karma (см. [Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})):
+-   Репозиторий karma (см. [Gentoo. Репозиторий karma]({{< relref "../2024/20240525205200-gentoo_репозитории_karma.md" >}})):
     ```shell
     emerge app-admin/passless
     ```
@@ -167,10 +167,34 @@ yay -S passless
     ```
 
 
-### <span class="section-num">4.7</span> Проверка работоспособности {#проверка-работоспособности}
+### <span class="section-num">4.7</span> Автонажатие {#автонажатие}
+
+-   По умолчанию passless использует службу уведомлений на рабочем столе, когда операция WebAuthn требует подтверждения присутствия пользователя.
+-   В доверенном развертывании без графического интерфейса можно явно заменить эти запросы подтверждения автоматическим одобрением.
+-   Запускаем passless следующим образом:
+    ```shell
+    PASSLESS_INTERACTION_MODE=automatic passless
+    ```
+
+-   Для службы systemd установите ту же переменную в среде выполнения службы:
+    ```ini
+    [Service]
+    Environment=PASSLESS_INTERACTION_MODE=automatic
+    ```
+-   Отредактируйте с помощью:
+    ```shell
+    systemctl --user edit passless.service
+    ```
+
+-   Значения `PASSLESS_INTERACTION_MODE`:
+    -   `automatic` : устраняет необходимость подтверждения человеком для запросов WebAuthn.
+    -   `desktop` (значение по умолчанию) : требует подтверждения.
 
 
-#### <span class="section-num">4.7.1</span> Проверить, видит ли система виртуальное устройство {#проверить-видит-ли-система-виртуальное-устройство}
+### <span class="section-num">4.8</span> Проверка работоспособности {#проверка-работоспособности}
+
+
+#### <span class="section-num">4.8.1</span> Проверить, видит ли система виртуальное устройство {#проверить-видит-ли-система-виртуальное-устройство}
 
 ```shell
 passless client devices
@@ -179,7 +203,7 @@ passless client devices
 -   Должен вывести список устройств.
 
 
-#### <span class="section-num">4.7.2</span> Проверить, что устройство распознаётся как FIDO2 {#проверить-что-устройство-распознаётся-как-fido2}
+#### <span class="section-num">4.8.2</span> Проверить, что устройство распознаётся как FIDO2 {#проверить-что-устройство-распознаётся-как-fido2}
 
 -   Можно использовать броузер или утилиту `fido2-token` (из пакета `sys-auth/libfido2`):
     ```shell
@@ -189,7 +213,7 @@ passless client devices
 -   В выводе должно появиться устройство `Virtual FIDO2 Authenticator`.
 
 
-### <span class="section-num">4.8</span> Управление учётными данными {#управление-учётными-данными}
+### <span class="section-num">4.9</span> Управление учётными данными {#управление-учётными-данными}
 
 -   Список всех ключей:
     ```shell
@@ -202,7 +226,7 @@ passless client devices
     ```
 
 
-### <span class="section-num">4.9</span> Работа с TPM {#работа-с-tpm}
+### <span class="section-num">4.10</span> Работа с TPM {#работа-с-tpm}
 
 -   Укажите в конфигурационном файле `backend = "tpm"`.
 -   Все учётные данные будут защищены аппаратным TPM 2.0, а PIN будет использоваться только для разблокировки доступа к TPM-ключу.
@@ -221,7 +245,7 @@ passless
 ```
 
 
-### <span class="section-num">4.10</span> Поддержка pass {#поддержка-pass}
+### <span class="section-num">4.11</span> Поддержка pass {#поддержка-pass}
 
 -   passless может хранить FIDO2-учётные данные (passkey) непосредственно в хранилище `pass`.
 -   Преимущества:
@@ -230,7 +254,7 @@ passless
     -   Синхронизация через Git: можно синхронизировать passkey между устройствами так же, как и обычные пароли.
 
 
-#### <span class="section-num">4.10.1</span> Настройка бэкенда `pass` в passless {#настройка-бэкенда-pass-в-passless}
+#### <span class="section-num">4.11.1</span> Настройка бэкенда `pass` в passless {#настройка-бэкенда-pass-в-passless}
 
 -   Сгенерируйте файл конфигурации:
     ```shell
@@ -262,7 +286,7 @@ passless
     ```
 
 
-#### <span class="section-num">4.10.2</span> Инициализация хранилища passless {#инициализация-хранилища-passless}
+#### <span class="section-num">4.11.2</span> Инициализация хранилища passless {#инициализация-хранилища-passless}
 
 -   После смены бэкенда на `pass` необходимо инициализировать хранилище.
 -   Если у вас уже были созданы учётные данные с другим бэкендом (`soft`), они не будут перенесены автоматически.
@@ -273,7 +297,7 @@ passless
     ```
 
 
-#### <span class="section-num">4.10.3</span> Проверка работы {#проверка-работы}
+#### <span class="section-num">4.11.3</span> Проверка работы {#проверка-работы}
 
 -   Посмотрите список учётных данных (пока пустой):
     ```shell
@@ -281,7 +305,7 @@ passless
     ```
 
 
-#### <span class="section-num">4.10.4</span> Синхронизация между устройствами {#синхронизация-между-устройствами}
+#### <span class="section-num">4.11.4</span> Синхронизация между устройствами {#синхронизация-между-устройствами}
 
 -   Благодаря использованию `pass` и Git вы можете синхронизировать свои FIDO2-ключи между компьютерами.
 -   Настройте синхронизацию хранилища `pass` через git.

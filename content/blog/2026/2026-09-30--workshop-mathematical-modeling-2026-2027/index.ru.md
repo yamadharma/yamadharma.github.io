@@ -2,7 +2,7 @@
 title: "Семинар Математическое моделирование, 2026-2027"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-09-30T19:49:00+03:00
-lastmod: 2026-12-19T17:03:00+03:00
+lastmod: 2026-12-24T18:24:00+03:00
 tags: ["modeling"]
 categories: ["science"]
 draft: false
@@ -31,7 +31,7 @@ slug: "workshop-mathematical-modeling-2026-2027"
 
 #### <span class="section-num">1.1.2</span> Информация {#информация}
 
--   [Выступление: Структура научного семинара 2026-10-01]({{% relref "2026-10-01--structure-scientific-seminar-event" %}})
+-   [Выступление: Структура научного семинара 2026-10-01]({{< relref "20261218T203100--выступление_структура_научного_семинара_2026_10_01.md" >}})
 -   <https://events.rudn.ru/event/335/>
 -   Структура научного семинара
 -   Кулябов, Д. С.
@@ -533,7 +533,7 @@ Conclusion. The restored norms and structural scheme form a coherent methodologi
 {{< /tabs >}}
 
 
-### <span class="org-todo todo TODO">TODO</span> <span class="section-num">1.13</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-24 Чт&gt;</span></span> Геворкян М. Н. - Проективная геометрическая алгебра: предварительные сведения {#геворкян-м-dot-н-dot-проективная-геометрическая-алгебра-предварительные-сведения}
+### <span class="org-todo done DONE">DONE</span> <span class="section-num">1.13</span> <span class="timestamp-wrapper"><span class="timestamp">&lt;2026-12-24 Чт&gt;</span></span> Геворкян М. Н. - Проективная геометрическая алгебра: предварительные сведения {#геворкян-м-dot-н-dot-проективная-геометрическая-алгебра-предварительные-сведения}
 
 
 #### <span class="section-num">1.13.1</span> Докладчик {#докладчик}
@@ -571,6 +571,17 @@ Geometric algebra is built on the basis of specific realizations of Grassmann al
 The preliminary report examines both of these algebras, constructed on the basis of two‑dimensional and three‑dimensional Euclidean spaces with non‑degenerate metrics (1,1) and (1,1,1).
 It is shown how, within the framework of Grassmann algebra, one can construct operations equivalent to the vector and mixed products, oriented area, and oriented volume, and within the framework of Clifford algebra, one can construct objects isomorphic to complex numbers and quaternions, and therefore describe the rotation of an absolute rigid body in the plane and in space.
 In conclusion, a motivation is provided for using four‑dimensional Euclidean space to construct projective geometric algebra.
+
+
+#### <span class="section-num">1.13.3</span> Видео {#видео}
+
+{{< tabs "Геворкян М. Н. - Проективная геометрическая алгебра: предварительные сведения" >}}
+
+{{< tab "RuTube" >}}{{< rutube dbfdc64986699a5c9dbeb926db583967 >}}{{< /tab >}}
+
+{{< tab "VKvideo" >}}{{< vkvideo oid=-230024722 id=456239739 hd=2 >}}{{< /tab >}}
+
+{{< /tabs >}}
 
 
 ## <span class="section-num">2</span> Семинар Математическое моделирование, 2027-1 {#семинар-математическое-моделирование-2027-1}

@@ -2,7 +2,7 @@
 title: "Настройка vpn-клиента Континент АП"
 author: ["Dmitry S. Kulyabov"]
 date: 2025-02-05T18:32:00+03:00
-lastmod: 2026-12-23T15:47:00+03:00
+lastmod: 2026-12-24T18:49:00+03:00
 tags: ["security", "sysadmin"]
 categories: ["computer-science"]
 draft: false
@@ -78,12 +78,43 @@ slug: "configuring-continent-ap-vpn-client"
 
 ### <span class="section-num">4.1</span> Получение программ {#получение-программ}
 
--   Скачать `ztn-4.5.0-1269.ks1.el.x86_64.tar.zst` : <https://disk.yandex.ru/d/knMwC4clAsgofQ>
--   Скачать `profile.ts4` : <https://disk.yandex.ru/d/XA5Um-uMBWNlRQ>
 -   Доступ только по учётным данным РУДН.
 
 
+#### <span class="section-num">4.1.1</span> Debian, Ubuntu, Gentoo {#debian-ubuntu-gentoo}
+
+-   `ztn-4.5.0-1269.ks1_amd64.deb` : <https://disk.yandex.ru/d/GXW-xChdqMTiQQ>
+
+
+#### <span class="section-num">4.1.2</span> Без менеджера пакетов {#без-менеджера-пакетов}
+
+-   `ztn-4.5.0-1269.ks1.el.x86_64.tar.zst` : <https://disk.yandex.ru/d/knMwC4clAsgofQ>
+
+
+#### <span class="section-num">4.1.3</span> Профиль {#профиль}
+
+-   `profile.ts4` : <https://disk.yandex.ru/d/XA5Um-uMBWNlRQ>
+
+
 ### <span class="section-num">4.2</span> Установка {#установка}
+
+
+#### <span class="section-num">4.2.1</span> Debian, Ubuntu {#debian-ubuntu}
+
+```shell
+apt install ztn-4.5.0-1269.ks1_amd64.deb
+```
+
+
+#### <span class="section-num">4.2.2</span> Gentoo {#gentoo}
+
+-   Установка из оверлея karma ([Gentoo. Репозиторий karma]({{< relref "../2024/20240525205200-gentoo_репозитории_karma.md" >}})):
+    ```shell
+    emerge net-vpn/ztn
+    ```
+
+
+#### <span class="section-num">4.2.3</span> Без менеджера пакетов {#без-менеджера-пакетов}
 
 -   Распакуйте программу в корень файловой системы:
     ```shell

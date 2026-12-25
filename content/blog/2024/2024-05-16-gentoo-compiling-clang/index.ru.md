@@ -2,7 +2,7 @@
 title: "Gentoo. Компиляция системы clang"
 author: ["Dmitry S. Kulyabov"]
 date: 2024-05-16T15:18:00+03:00
-lastmod: 2026-12-23T14:35:00+03:00
+lastmod: 2026-12-25T20:10:00+03:00
 tags: ["gentoo", "sysadmin", "linux"]
 categories: ["computer-science"]
 draft: false
@@ -346,6 +346,7 @@ slug: "gentoo-compiling-clang"
     mail-filter/bogofilter				compiler-gcc
     sci-libs/cholmod				compiler-gcc
     media-libs/openal				compiler-gcc
+    gnome-extra/gnome-power-manager			compiler-gcc
     ```
 
 

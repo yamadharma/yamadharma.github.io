@@ -2,7 +2,7 @@
 title: "DNS. Bind. DNSSEC"
 author: ["Dmitry S. Kulyabov"]
 date: 2023-09-16T19:52:00+03:00
-lastmod: 2023-12-27T10:11:00+03:00
+lastmod: 2026-12-25T12:36:00+03:00
 tags: ["sysadmin", "network"]
 categories: ["computer-science"]
 draft: false
@@ -60,24 +60,21 @@ slug: "dns-bind-dnssec"
     ```shell
     dnssec-keygen -a ECDSAP256SHA256 -b 2048 -n ZONE example.com
     ```
+
+
+#### <span class="section-num">2.2.1</span> Права доступа {#права-доступа}
+
 -   Задаём владельца для сгенерированных файлов:
     -   Red Hat:
         ```shell
         chown -R named:named /var/named/keys
+        chmod 640 /var/named/keys/*
         ```
     -   Debian, Ubuntu:
         ```shell
         chown -R bind:bind /etc/bind/keys
+        chmod 640 /var/bind/keys/*
         ```
-
-
-### <span class="section-num">2.3</span> Права доступа {#права-доступа}
-
--   Поправим права доступа:
-    ```shell
-    chown -R named:named /var/named/keys
-    chmod 640 /var/named/keys/*
-    ```
 
 
 ## <span class="section-num">3</span> Подпись зоны {#подпись-зоны}

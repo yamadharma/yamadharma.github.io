@@ -2,7 +2,7 @@
 title: "DNS. Bind. DNSSEC"
 author: ["Dmitry S. Kulyabov"]
 date: 2023-09-16T19:52:00+03:00
-lastmod: 2026-12-25T12:36:00+03:00
+lastmod: 2026-12-25T16:08:00+03:00
 tags: ["sysadmin", "network"]
 categories: ["computer-science"]
 draft: false

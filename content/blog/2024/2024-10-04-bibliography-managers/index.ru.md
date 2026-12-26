@@ -2,7 +2,7 @@
 title: "Менеджеры библиографии"
 author: ["Dmitry S. Kulyabov"]
 date: 2024-10-04T19:20:00+03:00
-lastmod: 2026-12-26T18:49:00+03:00
+lastmod: 2026-12-26T20:14:00+03:00
 tags: ["bib"]
 categories: ["computer-science", "science"]
 draft: false
@@ -52,3 +52,8 @@ slug: "bibliography-managers"
 ### <span class="section-num">2.2</span> BibSonomy {#bibsonomy}
 
 -   Сайт: <https://www.bibsonomy.org/>
+
+
+## <span class="section-num">3</span> Функционал {#функционал}
+
+-   [Цитируй, пока пишешь (cite-as-you-write)]({{< relref "../2026/20261226T201200--цитируи_пока_пишешь_cite_as_you_write.md" >}})

@@ -2,7 +2,9 @@
 title: "Менеджеры библиографии. Jabref"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-12-26T18:48:00+03:00
-lastmod: 2026-12-26T19:06:00+03:00
+lastmod: 2026-12-26T20:14:00+03:00
+tags: ["latex", "bib"]
+categories: ["computer-science"]
 draft: false
 slug: "bibliography-managers-jabref"
 ---
@@ -20,7 +22,7 @@ slug: "bibliography-managers-jabref"
 -   Написан на Java.
 
 
-## <span class="section-num">2</span> Общее устройство {#общее-устройство}
+## <span class="section-num">2</span> Программы {#программы}
 
 -   Все программы используют библиотеку jablib.
 -   Содержит подпроекты: `jablib` (библиотека), `jabgui`, `jabkit`, `jabls` (с обёрткой `jabls-cli`), `jabsrv-cli` (для HTTP-сервера).
@@ -63,15 +65,18 @@ slug: "bibliography-managers-jabref"
     -   `pdf update`, `pdf extract-references` : запись метаданных XMP и встроенного BibTeX в PDF, извлечение записей из списка литературы PDF.
 
 
-### <span class="section-num">2.3</span> jabls --- Language Server {#jabls-language-server}
+### <span class="section-num">2.3</span> Language Server jabls {#language-server-jabls}
 
-Это JabRef Language Server --- реализация протокола LSP (Language Server Protocol), того самого, на котором работают языковые серверы для программирования. Его назначение --- **интеграция JabRef с редакторами кода и IDE**. [`11`](https://deepwiki.com/JabRef/jabref)
+-   JabRef Language Server.
+-   Реализация протокола LSP (Language Server Protocol).
 
-Что он делает на практике: - **Диагностика .bib-файлов на лету**: пока вы редактируете файл, jabls проверяет целостность BibTeX/BibLaTeX --- ошибки консистентности, проблемы с citation keys, форматированием --- и подчёркивает их прямо в редакторе. [`12`](https://texlyre.github.io/blog/authors/all-fares-abawi-articles) - **Интеграция с VS Code**: jabls --- движок официального расширения JabRef для VS Code. [`12`](https://texlyre.github.io/blog/authors/all-fares-abawi-articles) - **Работа только по TCP-сокету**: в отличие от большинства LSP-серверов, которые общаются через stdin/stdout, jabls слушает TCP-порт (по умолчанию 2087) --- для интеграции его иногда мостят через socat/lsp-ws-proxy. [`12`](https://texlyre.github.io/blog/authors/all-fares-abawi-articles) - Диагностики у него «read-only»: сервер не правит ваш .bib, только сообщает о проблемах. - Дополняется обёрткой `jabls-cli` --- тем же приложением в виде запускаемого файла. [`13`](https://jbundle.avelino.run/examples/jabref)
+-   Диагностика .bib-файлов на лету
+    -   проверяет целостность BibTeX/BibLaTeX (ошибки консистентности, проблемы с citation keys, форматирование);
+-   Интеграция с VS Code
+-   Работа по TCP-сокету
 
-Запуск через JBang: `jbang jabls@jabref`, с `--help` можно посмотреть опции. Именно jabls позволяет писать библиографию в редакторе с мгновенной проверкой ошибок, не открывая сам JabRef. [`6`](https://github.com/JabRef/jabref/blob/main/.jbang/README.md)
 
+### <span class="section-num">2.4</span> REST-API jablssrv (jabsrv) {#rest-api-jablssrv--jabsrv}
 
-### <span class="section-num">2.4</span> jablssrv (jabsrv) --- четвёртый модуль {#бонус-jablssrv-jabsrv-четвёртый-модуль}
-
-Раз уж вы копнули глубже --- упомяну и его: **jabsrv** --- HTTP-сервер, который открывает функциональность JabRef по REST (Jersey + Grizzly), например endpoint CAYW (cite-as-you-write) --- механизм «цитируй, пока пишешь», знакомый по Better BibTeX для Zotero. Пользователю напрямую он почти не нужен, но архитектурно это такой же фасад над jablib. [`11`](https://deepwiki.com/JabRef/jabref)
+-   jabsrv --- HTTP-сервер, реализующий REST API (Jersey + Grizzly)
+    -   реализует механизм _цитируй, пока пишешь_ ([Цитируй, пока пишешь (cite-as-you-write)]({{< relref "20261226T201200--цитируи_пока_пишешь_cite_as_you_write.md" >}})).

@@ -2,7 +2,7 @@
 title: "Создание bib-файла с процитированными ссылками"
 author: ["Dmitry S. Kulyabov"]
 date: 2022-11-20T19:44:00+03:00
-lastmod: 2024-02-17T20:54:00+03:00
+lastmod: 2026-12-26T20:43:00+03:00
 tags: ["bib", "tex"]
 categories: ["computer-science"]
 draft: false
@@ -29,7 +29,7 @@ slug: "bib-file-cited"
 
 -   CTAN: <https://ctan.org/pkg/bibexport>
 -   Поставляется в составе дистрибутива _TeX Live_.
--   Работает с полями bibtex, не поддерживает biblatex (см. [bibtex vs biblatex]({{% relref "2022-09-11-bibtex-biblatex" %}})).
+-   Работает с полями bibtex, не поддерживает biblatex (см. [bibtex vs biblatex]({{< relref "20220911202200-bibtex_vs_biblatex.md" >}})).
 -   Можно добавить свои поля.
 -   Не совместим с _biber_.
 
@@ -66,15 +66,23 @@ slug: "bib-file-cited"
 
     -   `extracted.bib` : имя, которое вы хотите дать своему новому bib-файлу.
 -   Если используется централизованная база библиографии, то необходимо добавить в компилируемый файл эту библиографическую базу:
-    ```latex
-    \addbibresource{~/work/bib/bib/main.bib}
-    ```
+
 -   После этого можно использовать предыдущую команду.
 
 
-### <span class="section-num">2.3</span> Jabref {#jabref}
+### <span class="section-num">2.3</span> bibtool {#bibtool}
 
--   Сайт: <https://www.jabref.org/>
+-   Сайт: <http://www.gerd-neugebauer.de/software/TeX/BibTool/en/>
+-   CTAN: <https://www.ctan.org/pkg/bibtool>
+-   Использование:
+    ```shell
+    bibtool -x article.aux -o NewBib.bib
+    ```
+
+
+### <span class="section-num">2.4</span> Jabref 5 {#jabref-5}
+
+-   [Менеджеры библиографии. Jabref]({{< relref "../2026/20261226T184800--менеджеры_библиографии_jabref.md" >}})
 -   Работает также с _biblatex_ и _biber_.
 -   Можно работать как в режиме командной строки, так и в режиме графического интерфейса.
 -   В версиях 5.10, 5.11 возникают проблемы при работе с командной строкой (<https://github.com/JabRef/jabref/issues/10380>).
@@ -97,11 +105,21 @@ slug: "bib-file-cited"
     -   В результате получается подбаза данных, содержащая только записи, используемые в файле `.tex`.
 
 
-### <span class="section-num">2.4</span> bibtool {#bibtool}
+### <span class="section-num">2.5</span> Jabref 6 {#jabref-6}
 
--   Сайт: <http://www.gerd-neugebauer.de/software/TeX/BibTool/en/>
--   CTAN: <https://www.ctan.org/pkg/bibtool>
--   Использование:
+-   [Менеджеры библиографии. Jabref]({{< relref "../2026/20261226T184800--менеджеры_библиографии_jabref.md" >}})
+-   Работает также с _biblatex_ и _biber_.
+-   Утилита командной строки: `jabkit`:
     ```shell
-    bibtool -x article.aux -o NewBib.bib
+    jabkit generate-bib-from-aux --aux=infile.aux --input=base-BibTeX-file.bib --output=outfile.bib
     ```
+
+-   Удобно использовать централизованную базу bib-данных:
+    ```shell
+    jabkit generate-bib-from-aux --aux=infile.aux --input=`readlink -f ~/work/bib/bib/main.bib` --output=outfile.bib
+    ```
+-   Пояснение.
+    -   Когда вы компилируете документ LaTeX (например, `infile.tex`), создаётся файл `.aux` (`infile.aux`).
+    -   Среди прочего, он содержит список записей, используемых в вашем документе.
+    -   JabRef извлекает используемые ссылки из `.bib`-файла `base-BibTeX-file.bib` в новый `.bib`-файл (`outfile.bib`).
+    -   В результате получается подбаза данных, содержащая только записи, используемые в файле `.tex`.

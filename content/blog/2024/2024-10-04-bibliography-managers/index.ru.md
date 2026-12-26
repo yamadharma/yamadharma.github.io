@@ -2,7 +2,7 @@
 title: "Менеджеры библиографии"
 author: ["Dmitry S. Kulyabov"]
 date: 2024-10-04T19:20:00+03:00
-lastmod: 2024-10-05T18:56:00+03:00
+lastmod: 2026-12-26T18:49:00+03:00
 tags: ["bib"]
 categories: ["computer-science", "science"]
 draft: false
@@ -23,6 +23,7 @@ slug: "bibliography-managers"
 
 -   Сайт: <https://www.jabref.org/>
 -   Написан на Java.
+-   [Менеджеры библиографии. Jabref]({{< relref "../2026/20261226T184800--менеджеры_библиографии_jabref.md" >}})
 
 
 ### <span class="section-num">1.2</span> Zotero {#zotero}

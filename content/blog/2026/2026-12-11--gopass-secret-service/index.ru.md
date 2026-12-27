@@ -2,7 +2,7 @@
 title: "gopass. Поддержка Secret Service"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-12-11T21:02:00+03:00
-lastmod: 2026-12-14T08:28:00+03:00
+lastmod: 2026-12-27T17:57:00+03:00
 draft: false
 slug: "gopass-secret-service"
 ---
@@ -156,7 +156,7 @@ gopass. Поддержка Secret Service.
 
 #### <span class="section-num">2.3.5</span> gpg-agent {#gpg-agent}
 
--   Использую для хранения ssh и gpg-ключей gpg-agent ([Агент для ключей gpg-agent]({{% relref "2024-08-23-gpg-agent" %}})).
+-   Использую для хранения ssh и gpg-ключей gpg-agent ([Агент для ключей gpg-agent]({{< relref "../2024/20240823135500-агент_для_ключеи_gpg_agent.md" >}})).
 -   Проверить `pinentry` `~/.gnupg/gpg-agent.conf`.
 -   `pinentry-gnome3` в качестве кэша использует gnome-keyring.
 -   Поэтому может зависать, ожидая его.
@@ -171,3 +171,17 @@ gopass. Поддержка Secret Service.
     ```shell
     gpgconf --kill gpg-agent
     ```
+
+
+#### <span class="section-num">2.3.6</span> Дополнительные настройки {#дополнительные-настройки}
+
+<!--list-separator-->
+
+1.  kwalletd
+
+    -   Отключим kwallet в конфиге.
+    -   Добавим в `~/.config/kwalletrc`:
+        ```ini
+        [Wallet]
+        Enabled=false
+        ```

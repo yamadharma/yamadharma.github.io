@@ -18,13 +18,13 @@ slug: "computer-classes"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [Регламент работы дисплейных классов]({{< relref "2022-09-12-regulations-display-classes" >}})
--   [Регламент доступа к суперкомпьютеру РУДН]({{< relref "2022-09-07-regulations-access-supercomputer-rudn" >}})
+-   [Регламент работы дисплейных классов]({{% relref "2022-09-12-regulations-display-classes" %}})
+-   [Регламент доступа к суперкомпьютеру РУДН]({{% relref "2022-09-07-regulations-access-supercomputer-rudn" %}})
 
 
 ## <span class="section-num">2</span> Программное обеспечение {#программное-обеспечение}
 
--   [Программное обеспечение для дисплейных классов]({{< relref "2021-09-26-computer-classes-software" >}})
+-   [Программное обеспечение для дисплейных классов]({{% relref "2021-09-26-computer-classes-software" %}})
 
 
 ## <span class="section-num">3</span> Нумерация дисплейных классов {#нумерация-дисплейных-классов}

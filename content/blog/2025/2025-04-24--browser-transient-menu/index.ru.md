@@ -9,7 +9,7 @@ draft: false
 slug: "browser-transient-menu"
 ---
 
-Броузер. Реализация transient menu (см. [Интерфейс. Transient menu]({{< relref "2025-04-24--transient-menu-interface" >}})).
+Броузер. Реализация transient menu (см. [Интерфейс. Transient menu]({{% relref "2025-04-24--transient-menu-interface" %}})).
 
 <!--more-->
 

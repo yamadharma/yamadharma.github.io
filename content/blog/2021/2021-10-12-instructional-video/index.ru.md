@@ -18,9 +18,9 @@ slug: "instructional-video"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [Виды учебного видео]({{< relref "2021-10-12-types-instructional-videos" >}})
+-   [Виды учебного видео]({{% relref "2021-10-12-types-instructional-videos" %}})
 
 
 ## <span class="section-num">2</span> Практическая информация {#практическая-информация}
 
--   [Подготовка скринкаста для занятия]({{< relref "2021-10-09-preparing-screencast-lesson" >}})
+-   [Подготовка скринкаста для занятия]({{% relref "2021-10-09-preparing-screencast-lesson" %}})

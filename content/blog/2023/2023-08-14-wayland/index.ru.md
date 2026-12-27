@@ -18,16 +18,16 @@ Wayland.
 
 ## <span class="section-num">1</span> Настройка {#настройка}
 
--   [Wayland. Менеджер окон Sway]({{< relref "2024-08-21-wayland-sway" >}})
--   [Wayland. Режим работы]({{< relref "2023-08-14-wayland-operation-mode" >}})
--   [Wayland. Настройка приложений]({{< relref "2023-08-14-wayland-application-setup" >}})
+-   [Wayland. Менеджер окон Sway]({{% relref "2024-08-21-wayland-sway" %}})
+-   [Wayland. Режим работы]({{% relref "2023-08-14-wayland-operation-mode" %}})
+-   [Wayland. Настройка приложений]({{% relref "2023-08-14-wayland-application-setup" %}})
 
 
 ## <span class="section-num">2</span> Миграция {#миграция}
 
--   [Wayland. Аналоги приложений]({{< relref "2023-10-11-wayland-applications" >}})
--   [Wayland. Удалённый доступ. Waypipe]({{< relref "2024-09-01-wayland-remote-desktop-waypipe" >}})
--   [Wayland. Удалённый доступ. VNC]({{< relref "2025-02-21--wayland-remote-desktop-vnc" >}})
+-   [Wayland. Аналоги приложений]({{% relref "2023-10-11-wayland-applications" %}})
+-   [Wayland. Удалённый доступ. Waypipe]({{% relref "2024-09-01-wayland-remote-desktop-waypipe" %}})
+-   [Wayland. Удалённый доступ. VNC]({{% relref "2025-02-21--wayland-remote-desktop-vnc" %}})
 
 
 ## <span class="section-num">3</span> Ресурсы {#ресурсы}

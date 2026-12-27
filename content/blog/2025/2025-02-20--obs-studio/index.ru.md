@@ -21,7 +21,7 @@ OBS Studio.
 
 ## <span class="section-num">2</span> Сценарии применения {#сценарии-применения}
 
--   [OBS Studio. Стриминг]({{< relref "2025-02-16--obs-studio-streaming" >}})
+-   [OBS Studio. Стриминг]({{% relref "2025-02-16--obs-studio-streaming" %}})
 
 
 ## <span class="section-num">3</span> Плагины {#плагины}
@@ -65,7 +65,7 @@ OBS Studio.
     -   Синхронизация запуска трансляции на несколько платформ по нажатию на одну кнопку.
     -   Выбор аудиодорожек для каждого потока.
 -   Установка
-    -   Gentoo (оверлей `guru`, см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+    -   Gentoo (оверлей `guru`, см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
         ```shell
         emerge media-video/obs-multi-rtmp
         ```
@@ -73,4 +73,4 @@ OBS Studio.
 
 ## <span class="section-num">4</span> Управление {#управление}
 
--   [OBS Studio. Удалённое управление]({{< relref "2025-07-08--obs-studio-remote-control" >}})
+-   [OBS Studio. Удалённое управление]({{% relref "2025-07-08--obs-studio-remote-control" %}})

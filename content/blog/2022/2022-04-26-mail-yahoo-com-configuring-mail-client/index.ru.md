@@ -79,7 +79,7 @@ slug: "mail-yahoo-com-configuring-mail-client"
 -   порт --- 995.
 
 
-## <span class="section-num">3</span> Парольные файлы для _pass_ (см. [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}})) {#парольные-файлы-для-pass--см-dot-менеджер-паролей-pass-20210428185000-менеджер-паролеи-pass-dot-md}
+## <span class="section-num">3</span> Парольные файлы для _pass_ (см. [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}})) {#парольные-файлы-для-pass--см-dot-менеджер-паролей-pass-20210428185000-менеджер-паролеи-pass-dot-md}
 
 -   Для входа через web-интерфейс: `yahoo.com/account@yahoo.com.gpg`.
 -   Пароль приложения: `yahoo.com/account@yahoo.com@apppassword.gpg`.

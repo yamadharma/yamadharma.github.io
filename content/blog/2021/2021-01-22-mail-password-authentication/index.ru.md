@@ -28,7 +28,7 @@ slug: "mail-password-authentication"
             [{ "machine": "SERVER", "port": "PORT", "login": "USER", "password": "PASSWORD" }]
             ```
     -   _Secret Service API_ (<https://www.freedesktop.org/wiki/Specifications/secret-storage-spec/>),
-    -   стандартный менеджер паролей Unix _pass_ (см. [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}})).
+    -   стандартный менеджер паролей Unix _pass_ (см. [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}})).
 
 
 ## <span class="section-num">2</span> Настройка Emacs {#настройка-emacs}
@@ -99,7 +99,7 @@ chmod 600 ~/.authinfo.gpg
 
 ### <span class="section-num">3.4</span> Шифрование файла паролей {#шифрование-файла-паролей}
 
-Для безопасности следует зашифровать файл паролей (см. [Работа с PGP]({{< relref "2020-12-18-using-pgp" >}})).
+Для безопасности следует зашифровать файл паролей (см. [Работа с PGP]({{% relref "2020-12-18-using-pgp" %}})).
 
 -   Зашифровать файл:
     ```shell
@@ -117,4 +117,4 @@ chmod 600 ~/.authinfo.gpg
 
 ### <span class="section-num">3.5</span> Настройка подключения к Google {#настройка-подключения-к-google}
 
--   [Почта. Подключение к Google]({{< relref "2020-12-25-mail-google-connect" >}})
+-   [Почта. Подключение к Google]({{% relref "2020-12-25-mail-google-connect" %}})

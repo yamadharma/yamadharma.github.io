@@ -19,7 +19,7 @@ slug: "emacs-packages-org-gtd"
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
 -   Репозиторий: <https://github.com/Trevoke/org-gtd.el>
--   Пакет пытается максимально точно воспроизвести рабочий процесс GTD (см. [Метод GTD]({{< relref "2021-07-12-gtd-method" >}})).
+-   Пакет пытается максимально точно воспроизвести рабочий процесс GTD (см. [Метод GTD]({{% relref "2021-07-12-gtd-method" %}})).
 
 <!--listend-->
 

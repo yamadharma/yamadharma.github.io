@@ -17,8 +17,8 @@ slug: "books-2013"
 
 ## <span class="section-num">1</span> Список книг {#список-книг}
 
--   <span class="timestamp-wrapper"><span class="timestamp">[2013-01-03 Чт 13:17] </span></span> [Горобец, Б. С. (2009): Круг Ландау]({{< relref "2013-05-05-gorobets_book-mv_landau-entourage_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
--   <span class="timestamp-wrapper"><span class="timestamp">[2013-10-20 Вс 17:55] </span></span> [Бондаренко, Б. Е. (1976) Пирамида]({{< relref "2013-11-14--bondarenko_book_pyramid_ru" >}}) [<a href="#citeproc_bib_item_2">2</a>]
+-   <span class="timestamp-wrapper"><span class="timestamp">[2013-01-03 Чт 13:17] </span></span> [Горобец, Б. С. (2009): Круг Ландау]({{% relref "2013-05-05-gorobets_book-mv_landau-entourage_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   <span class="timestamp-wrapper"><span class="timestamp">[2013-10-20 Вс 17:55] </span></span> [Бондаренко, Б. Е. (1976) Пирамида]({{% relref "2013-11-14--bondarenko_book_pyramid_ru" %}}) [<a href="#citeproc_bib_item_2">2</a>]
 
 
 ## <span class="section-num">2</span> Библиография {#библиография}

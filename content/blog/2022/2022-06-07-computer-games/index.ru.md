@@ -17,11 +17,11 @@ slug: "computer-games"
 
 ## <span class="section-num">1</span> Стратегии {#стратегии}
 
--   [Disciples]({{< relref "2022-06-07-disciples-game" >}})
-    -   [Disciples II]({{< relref "2022-06-07-disciples2" >}})
--   [Heroes of Might and Magic]({{< relref "2022-06-07-homm" >}})
+-   [Disciples]({{% relref "2022-06-07-disciples-game" %}})
+    -   [Disciples II]({{% relref "2022-06-07-disciples2" %}})
+-   [Heroes of Might and Magic]({{% relref "2022-06-07-homm" %}})
 
 
 ## <span class="section-num">2</span> Ролевые {#ролевые}
 
--   [Might And Magic]({{< relref "2023-04-02-might-magic" >}})
+-   [Might And Magic]({{% relref "2023-04-02-might-magic" %}})

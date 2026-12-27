@@ -607,7 +607,7 @@ Wayland. Панель Waybar
 
     5.  Мониторинг `pomm`
 
-        -   [Emacs. Пакет pomm]({{< relref "2025-02-08--emacs-pomm" >}})
+        -   [Emacs. Пакет pomm]({{% relref "2025-02-08--emacs-pomm" %}})
             ```js-json
             // pomm pomodoro timer
             "custom/pomm": {
@@ -912,7 +912,7 @@ window#waybar {
 
 ### <span class="section-num">4.3</span> Мониторинг pomm {#мониторинг-pomm}
 
--   [Emacs. Пакет pomm]({{< relref "2025-02-08--emacs-pomm" >}})
+-   [Emacs. Пакет pomm]({{% relref "2025-02-08--emacs-pomm" %}})
 -   Для мониторинга `pomm` можно использовать скрипт:
     ```shell
     ## Interface to pomm.el

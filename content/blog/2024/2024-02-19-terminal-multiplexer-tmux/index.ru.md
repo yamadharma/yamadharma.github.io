@@ -24,12 +24,12 @@ slug: "terminal-multiplexer-tmux"
 
 ## <span class="section-num">2</span> Плагины {#плагины}
 
--   [tmux. Tmux Plugin Manager]({{< relref "2025-05-21--tmux-tmux-plugin-manager" >}})
+-   [tmux. Tmux Plugin Manager]({{% relref "2025-05-21--tmux-tmux-plugin-manager" %}})
 
 
 ## <span class="section-num">3</span> Конфигурации {#конфигурации}
 
--   [tmux. Конфигурация Oh My Tmux]({{< relref "2025-05-21--tmux-oh-my-tmux" >}})
+-   [tmux. Конфигурация Oh My Tmux]({{% relref "2025-05-21--tmux-oh-my-tmux" %}})
 
 
 ## <span class="section-num">4</span> Ресурсы {#ресурсы}

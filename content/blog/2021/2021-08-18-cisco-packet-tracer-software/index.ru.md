@@ -38,4 +38,4 @@ slug: "cisco-packet-tracer-software"
 
 -   Начиная с версии PacketTracer7 для работы требуется наличие учётной записи в Network Academy: <https://www.netacad.com/> или <https://skillsforall.com/>.
 -   В начале марта 2022 года Cisco заблокировало учётные записи пользователей из России и доступ с ip-адресов России.
--   [Работа без учётной записи в Cisco Packet Tracer]({{< relref "2022-05-07-cisco-packet-tracer-accountless" >}})
+-   [Работа без учётной записи в Cisco Packet Tracer]({{% relref "2022-05-07-cisco-packet-tracer-accountless" %}})

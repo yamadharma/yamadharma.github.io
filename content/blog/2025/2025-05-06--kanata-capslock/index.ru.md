@@ -18,7 +18,7 @@ kanata. Клавиша Caps Lock.
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [Клавиатура. Клавиша Caps Lock]({{< relref "2025-05-06--keyboard-capslock" >}})
+-   [Клавиатура. Клавиша Caps Lock]({{% relref "2025-05-06--keyboard-capslock" %}})
 
 
 ## <span class="section-num">2</span> Замена `Caps Lock` на `Escape` {#замена-caps-lock-на-escape}

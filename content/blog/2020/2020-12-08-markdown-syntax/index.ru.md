@@ -18,7 +18,7 @@ slug: "markdown-syntax"
 
 ## <span class="section-num">1</span> Варианты языка Markdown {#варианты-языка-markdown}
 
--   Генератор статистических сайтов [Hugo](https://gohugo.io/) (см. [Генератор статических сайтов Hugo]({{< relref "2020-12-07-hugo-site-generator" >}})) использует вариант Markdown на основе библиотеки [Goldmark](https://github.com/yuin/goldmark/) (см. [Синтаксис markdown для генератора сайтов Hugo]({{< relref "2020-11-26-hugo-markdown" >}})).
+-   Генератор статистических сайтов [Hugo](https://gohugo.io/) (см. [Генератор статических сайтов Hugo]({{% relref "2020-12-07-hugo-site-generator" %}})) использует вариант Markdown на основе библиотеки [Goldmark](https://github.com/yuin/goldmark/) (см. [Синтаксис markdown для генератора сайтов Hugo]({{% relref "2020-11-26-hugo-markdown" %}})).
 
 
 ## <span class="section-num">2</span> Базовый синтаксис Markdown {#базовый-синтаксис-markdown}
@@ -194,7 +194,7 @@ $$ {#eq:eq:sin2+cos2}
       <img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" alt="alternative text for search engines" width="240" height="180" border="10" />
     </a>
     ````
--   Можно добавить изображение со ссылкой на видео в виде `markdown` (см. [Миниатюры видео для youtube]({{< relref "2022-02-05-youtube-video-thumbnail" >}})):
+-   Можно добавить изображение со ссылкой на видео в виде `markdown` (см. [Миниатюры видео для youtube]({{% relref "2022-02-05-youtube-video-thumbnail" %}})):
     ````markdown
     [![alternative text for search engines](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID)
     ````

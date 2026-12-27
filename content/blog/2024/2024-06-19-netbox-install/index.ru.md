@@ -22,7 +22,7 @@ slug: "netbox-install"
 ## <span class="section-num">2</span> Предварительная подготовка {#предварительная-подготовка}
 
 -   Будем устанавливать на отдельную операционную систему.
--   [Rocky Linux. Установка сервера]({{< relref "2022-08-12-rockylinux-server-installation" >}})
+-   [Rocky Linux. Установка сервера]({{% relref "2022-08-12-rockylinux-server-installation" %}})
 
 
 ## <span class="section-num">3</span> Установка компонент {#установка-компонент}
@@ -350,7 +350,7 @@ slug: "netbox-install"
 
 ### <span class="section-num">3.7</span> Установка https-сертификата LetsEncrypt {#установка-https-сертификата-letsencrypt}
 
--   [Клиенты ACME. Certbot]({{< relref "2022-05-02-acme-clients-certbot" >}})
+-   [Клиенты ACME. Certbot]({{% relref "2022-05-02-acme-clients-certbot" %}})
 
 
 #### <span class="section-num">3.7.1</span> Установка _certbot_ {#установка-certbot}

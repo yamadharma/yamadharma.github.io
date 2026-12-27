@@ -27,9 +27,9 @@ slug: "doctoral-thesis"
 
 ## <span class="section-num">2</span> Структура диссертации {#структура-диссертации}
 
--   [Структура диссертации]({{< relref "2024-01-14-dissertation-structure" >}})
+-   [Структура диссертации]({{% relref "2024-01-14-dissertation-structure" %}})
 
 
 ## <span class="section-num">3</span> Оформление диссертации {#оформление-диссертации}
 
--   [Оформление диссертации]({{< relref "2021-04-20-making-thesis" >}})
+-   [Оформление диссертации]({{% relref "2021-04-20-making-thesis" %}})

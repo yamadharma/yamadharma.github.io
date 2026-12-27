@@ -56,12 +56,12 @@ slug: "research-mininet"
 
 ### <span class="section-num">2.2</span> Сравнение натурного эксперимента (mininet), имитационной модели (ns-2, ns-3), математической модели {#сравнение-натурного-эксперимента--mininet--имитационной-модели--ns-2-ns-3--математической-модели}
 
--   [Исследования. Натурный эксперимент (mininet) и имитационная модель (ns-2, ns-3)]({{< relref "2023-09-24-research-mininet-ns" >}})
+-   [Исследования. Натурный эксперимент (mininet) и имитационная модель (ns-2, ns-3)]({{% relref "2023-09-24-research-mininet-ns" %}})
 
 
 ## <span class="section-num">3</span> Инструментальные средства {#инструментальные-средства}
 
--   [Исследования. Mininet. Подготовка стенда]({{< relref "2022-02-23-research-mininet-stand-preparation" >}})
+-   [Исследования. Mininet. Подготовка стенда]({{% relref "2022-02-23-research-mininet-stand-preparation" %}})
 
 
 ## <span class="section-num">4</span> Задания студентам {#задания-студентам}

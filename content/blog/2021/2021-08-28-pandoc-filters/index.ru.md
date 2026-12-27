@@ -95,17 +95,17 @@ slug: "pandoc-filters"
 
 ### <span class="section-num">3.1</span> Включения других файлов в документ {#включения-других-файлов-в-документ}
 
--   [Pandoc. Фильтры. Включение файлов]({{< relref "2023-03-23-pandoc-filters-include" >}})
+-   [Pandoc. Фильтры. Включение файлов]({{% relref "2023-03-23-pandoc-filters-include" %}})
 
 
 ### <span class="section-num">3.2</span> Перекрёстные ссылки {#перекрёстные-ссылки}
 
--   [Pandoc. Фильтры. Перекрёстные ссылки]({{< relref "2023-11-05-pandoc-filters-cross-referencing" >}})
+-   [Pandoc. Фильтры. Перекрёстные ссылки]({{% relref "2023-11-05-pandoc-filters-cross-referencing" %}})
 
 
 ### <span class="section-num">3.3</span> Mustache {#mustache}
 
--   [Подстановка Mustache]({{< relref "2025-09-03--mustache-substitution" >}})
+-   [Подстановка Mustache]({{% relref "2025-09-03--mustache-substitution" %}})
 
 
 #### <span class="section-num">3.3.1</span> lustache {#lustache}

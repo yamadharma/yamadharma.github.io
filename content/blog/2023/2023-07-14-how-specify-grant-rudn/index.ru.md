@@ -42,4 +42,4 @@ slug: "how-specify-grant-rudn"
     -   Публикация выполнена в рамках проекта &lt;номер темы НИР/НИОКР&gt; Системы грантовой поддержки научных проектов РУДН
 -   Английский
     -   This publication has been supported by the RUDN University Scientific Projects Grant System, project No &lt;номер темы НИР/НИОКР&gt;
--   Следует правильно указывать аффилиацию (см. [Оформление аффилиации РУДН]({{< relref "2023-04-27-rudn-affiliation" >}})).
+-   Следует правильно указывать аффилиацию (см. [Оформление аффилиации РУДН]({{% relref "2023-04-27-rudn-affiliation" %}})).

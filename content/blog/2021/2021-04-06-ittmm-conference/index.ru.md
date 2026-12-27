@@ -2,7 +2,7 @@
 title: "Конференция ITTMM"
 author: ["Dmitry S. Kulyabov"]
 date: 2021-04-06T16:11:00+03:00
-lastmod: 2026-04-10T15:09:00+03:00
+lastmod: 2026-11-20T20:55:00+03:00
 tags: ["science-admin"]
 categories: ["science"]
 draft: false
@@ -27,6 +27,7 @@ slug: "ittmm-conference"
 ### <span class="section-num">2.1</span> 2026 {#2026}
 
 -   <https://events.rudn.su/event/306/>
+-   eLybrary: <https://elibrary.ru/item.asp?id=93630202>
 
 
 #### <span class="section-num">2.1.1</span> Секции {#секции}

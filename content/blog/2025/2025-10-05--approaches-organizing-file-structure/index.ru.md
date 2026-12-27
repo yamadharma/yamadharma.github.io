@@ -63,7 +63,7 @@ slug: "approaches-organizing-file-structure"
 ## <span class="section-num">4</span> Специализированные системы {#специализированные-системы}
 
 -   Johnny Decimal
-    -   [Система именования каталогов Johnny Decimal]({{< relref "2025-07-11--johnny-decimal-naming-system" >}})
+    -   [Система именования каталогов Johnny Decimal]({{% relref "2025-07-11--johnny-decimal-naming-system" %}})
 
     -   Числовая иерархия
     -   Строгая структура

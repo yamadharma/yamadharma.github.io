@@ -147,7 +147,7 @@ NAS. TerraMaster.
 
 ### <span class="section-num">5.2</span> Plex Media Server {#plex-media-server}
 
--   [Plex Media Server]({{< relref "2025-01-27--plex-media-server" >}})
+-   [Plex Media Server]({{% relref "2025-01-27--plex-media-server" %}})
 -   В стандартном репозитории.
 
 
@@ -156,7 +156,7 @@ NAS. TerraMaster.
 
 ### <span class="section-num">6.1</span> Entware {#entware}
 
--   [Репозиторий программного обеспечения Entware]({{< relref "2024-12-20--entware-software-repository" >}})
+-   [Репозиторий программного обеспечения Entware]({{% relref "2024-12-20--entware-software-repository" %}})
 
 
 #### <span class="section-num">6.1.1</span> Установка {#установка}
@@ -509,7 +509,7 @@ apt install mc
 -   Создал на одном диске TRAID.
 -   Было запрошено создание тома и файловой системы.
 -   От файловой системы _HyperLock WORM_ отказался (не стал включать поддержку).
--   Установил BTRFS (см. [Файловая система btrfs]({{< relref "2021-08-27-btrfs-file-system" >}})).
+-   Установил BTRFS (см. [Файловая система btrfs]({{% relref "2021-08-27-btrfs-file-system" %}})).
 
 
 #### <span class="section-num">12.1.3</span> <span class="timestamp-wrapper"><span class="timestamp">[2024-12-12 Чт]</span></span> Добавление диска {#добавление-диска}

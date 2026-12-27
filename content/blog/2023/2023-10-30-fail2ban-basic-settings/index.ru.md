@@ -87,7 +87,7 @@ fail2ban. Основные настройки.
 
 ## <span class="section-num">3</span> Настройка для Proxmox {#настройка-для-proxmox}
 
--   [Linux. Дистрибутив Proxmox]({{< relref "2024-06-04-linux-proxmox-distribution" >}})
+-   [Linux. Дистрибутив Proxmox]({{% relref "2024-06-04-linux-proxmox-distribution" %}})
 
 
 ### <span class="section-num">3.1</span> Время блокирования {#время-блокирования}

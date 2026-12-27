@@ -26,7 +26,7 @@ slug: "reader-foliate"
 
 ## <span class="section-num">2</span> Установка по умолчанию {#установка-по-умолчанию}
 
--   Можно установить _foliate_ как просмотрщик по умолчанию (см. [XDG. Приложения MIME]({{< relref "2023-04-02-xdg-mime-applications" >}})).
+-   Можно установить _foliate_ как просмотрщик по умолчанию (см. [XDG. Приложения MIME]({{% relref "2023-04-02-xdg-mime-applications" %}})).
 -   Проверим, какие ассоциации актуальны:
     ```shell
     cat /usr/share/applications/com.github.johnfactotum.Foliate.desktop | grep -i MimeType | cut -d "=" -f 2 | tr ';' '\n' | xargs -l1 xdg-mime query default

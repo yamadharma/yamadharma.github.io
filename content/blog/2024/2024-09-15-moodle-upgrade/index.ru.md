@@ -2,7 +2,7 @@
 title: "Moodle. Обновление"
 author: ["Dmitry S. Kulyabov"]
 date: 2024-09-15T16:37:00+03:00
-lastmod: 2026-02-08T11:06:00+03:00
+lastmod: 2026-11-23T18:29:00+03:00
 tags: ["education", "sysadmin"]
 categories: ["science", "computer-science"]
 draft: false
@@ -34,37 +34,73 @@ Moodle. Обновление.
 
 #### <span class="section-num">1.1.2</span> Обновление Postgres {#обновление-postgres}
 
--   Версии, которая идёт в комплекте с дистрибутивом, достаточно.
--   Но лучше установить версию поновее.
--   Смотрим, какие версии в наличии:
+<!--list-separator-->
+
+1.  Установка
+
+    -   Версии, которая идёт в комплекте с дистрибутивом, достаточно.
+    -   Но лучше установить версию поновее.
+    -   Смотрим, какие версии в наличии:
+        ```shell
+        dnf module list postgresql
+        ```
+    -   Установим postgresql-16:
+        ```shell
+        sudo dnf module reset postgresql
+        sudo dnf module enable postgresql:16
+        sudo dnf -y install postgresql-server postgresql-upgrade
+        ```
+    -   Проверьте установленную версию:
+        ```shell
+        postgres -V
+        ```
+
+<!--list-separator-->
+
+2.  Настройка
+
+    -   Инициализируем базу данных:
+        ```shell
+        postgresql-setup --initdb --unit postgresql
+        ```
+    -   Проверим, что в `/var/lib/pgsql/data/postgresql.conf` установлен алгоритм шифрования:
+        ```conf-unix
+        password_encryption = scram-sha-256
+        ```
+    -   Запустим postgres:
+        ```shell
+        systemctl enable --now postgresql
+        ```
+
+
+#### <span class="section-num">1.1.3</span> Аутентификация {#аутентификация}
+
+-   Сервер настроен на ident/peer-аутентификацию для локальных подключений, а не на проверку пароля.
+-   Найдите файл `pg_hba.conf`:
     ```shell
-    dnf module list postgresql
+    sudo -u postgres psql -c 'SHOW hba_file;'
     ```
--   Установим postgresql-16:
+
+-   Отредактируйте его.
+
+-   Найдите строки вида:
+    ```unix-conf
+    host    all             all             127.0.0.1/32            ident
+    ```
+
+-   Замените `peer` и `ident` на `scram-sha-256` (или `md5` для старых версий):
+    ```unix-conf
+    host    all             all             127.0.0.1/32            scram-sha-256
+    host    all             all             ::1/128                 scram-sha-256
+    ```
+
+-   Перечитайте конфигурацию:
     ```shell
-    sudo dnf module reset postgresql
-    sudo dnf module enable postgresql:16
-    sudo dnf -y install postgresql-server postgresql-upgrade
-    ```
--   Проверьте установленную версию:
-    ```shell
-    postgres -V
-    ```
--   Инициализируем базу данных:
-    ```shell
-    postgresql-setup --initdb --unit postgresql
-    ```
--   Проверим, что в `/var/lib/pgsql/data/postgresql.conf` установлен алгоритм шифрования:
-    ```conf-unix
-    password_encryption = scram-sha-256
-    ```
--   Запустим postgres:
-    ```shell
-    systemctl enable --now postgresql
+    sudo systemctl reload postgresql
     ```
 
 
-#### <span class="section-num">1.1.3</span> Восстановление базы данных {#восстановление-базы-данных}
+#### <span class="section-num">1.1.4</span> Восстановление базы данных {#восстановление-базы-данных}
 
 -   Подключимся к базе данных:
     ```shell
@@ -111,23 +147,28 @@ Moodle. Обновление.
     ```shell
     sudo dnf config-manager --set-enabled crb
     sudo dnf install epel-release
-    sudo dnf install dnf-utils http://rpms.remirepo.net/enterprise/remi-release-9.rpm
+    sudo dnf install dnf-utils http://rpms.remirepo.net/enterprise/remi-release-10.rpm
     ```
 -   Смотрим, какие версии в наличии:
     ```shell
     sudo dnf module list php
     ```
--   Установим php-8.2:
+-   Установим php-8.4:
     ```shell
     sudo dnf module reset php
-    sudo dnf module enable php:remi-8.2
+    sudo dnf module enable php:remi-8.4
     sudo dnf -y install php php-cli php-pgsql php-opcache php-pdo php-pecl-mcrypt php-sodium
     sudo dnf -y update
     ```
--   Перезапустим сервисы:
+-   Перезапустим сервисы (для apache):
     ```shell
     sudo systemctl restart php-fpm.service
     sudo systemctl restart httpd.service
+    ```
+
+-   Перезапустим сервисы (для nginx):
+    ```shell
+    sudo systemctl restart nginx.service
     ```
 
 

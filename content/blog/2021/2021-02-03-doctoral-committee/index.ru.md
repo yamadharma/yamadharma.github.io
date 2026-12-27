@@ -95,18 +95,18 @@ slug: "doctoral-committee"
 
 ### <span class="section-num">4.1</span> Паспорта специальностей {#паспорта-специальностей}
 
--   [Паспорт научной специальности]({{< relref "2023-11-16-passport-scientific-specialty" >}})
+-   [Паспорт научной специальности]({{% relref "2023-11-16-passport-scientific-specialty" %}})
 
 
 ## <span class="section-num">5</span> Рабочая документация {#рабочая-документация}
 
--   [Памятка при удалённой защите дисертации]({{< relref "2020-11-10-memo-remote-dissertation-defense" >}})
+-   [Памятка при удалённой защите дисертации]({{% relref "2020-11-10-memo-remote-dissertation-defense" %}})
 
 
 ## <span class="section-num">6</span> Процедурные вопросы {#процедурные-вопросы}
 
--   [Процедура защиты диссертации]({{< relref "2023-06-18-thesis-defense-procedure" >}})
--   [Аристер, Н. И., Резник, С. Д. (2011): Управление диссертационным советом Практическое пособие]({{< relref "2023-12-07-arister_book_dissertation-council-management_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Процедура защиты диссертации]({{% relref "2023-06-18-thesis-defense-procedure" %}})
+-   [Аристер, Н. И., Резник, С. Д. (2011): Управление диссертационным советом Практическое пособие]({{% relref "2023-12-07-arister_book_dissertation-council-management_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ## <span class="section-num">7</span> Подготовка документов {#подготовка-документов}

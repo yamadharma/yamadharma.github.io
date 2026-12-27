@@ -19,7 +19,7 @@ Emacs. Отложенное чтение. wallabag.el.
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
 -   Репозиторий: <https://github.com/chenyanming/wallabag.el>
--   Интерфейс для использование приложения отложенного чтения Wallabag (см. [Отложенное чтение. Wallabag]({{< relref "2024-12-05-read-it-later-wallabag" >}}))
+-   Интерфейс для использование приложения отложенного чтения Wallabag (см. [Отложенное чтение. Wallabag]({{% relref "2024-12-05-read-it-later-wallabag" %}}))
 
 
 ## <span class="section-num">2</span> Установка {#установка}

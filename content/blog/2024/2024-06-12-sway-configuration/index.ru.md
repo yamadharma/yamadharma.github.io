@@ -66,7 +66,7 @@ emerge gui-wm/sway
 
 ### <span class="section-num">3.1</span> Сочетания клавиш {#сочетания-клавиш}
 
--   [Sway. Сочетания клавиш]({{< relref "2024-08-24-sway-keybindings" >}})
+-   [Sway. Сочетания клавиш]({{% relref "2024-08-24-sway-keybindings" %}})
 
 
 ### <span class="section-num">3.2</span> Статусные панели {#статусные-панели}
@@ -119,7 +119,7 @@ emerge gui-wm/sway
 
 #### <span class="section-num">3.2.2</span> Waybar {#waybar}
 
--   [Wayland. Панель Waybar]({{< relref "2024-11-21-wayland-waybar" >}})
+-   [Wayland. Панель Waybar]({{% relref "2024-11-21-wayland-waybar" %}})
 
 <!--listend-->
 
@@ -202,7 +202,7 @@ emerge gui-wm/sway
 
 #### <span class="section-num">3.3.1</span> Tessen {#tessen}
 
--   [Менеджер паролей pass. Tessen]({{< relref "2024-12-01-password-manager-pass-tessen" >}})
+-   [Менеджер паролей pass. Tessen]({{% relref "2024-12-01-password-manager-pass-tessen" %}})
 
 <!--listend-->
 

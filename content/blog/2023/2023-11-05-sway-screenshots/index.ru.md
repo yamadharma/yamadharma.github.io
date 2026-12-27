@@ -114,7 +114,7 @@ bindsym $mod+Print exec grim -t png -g "$(slurp)" - | swappy -f -
 ### <span class="section-num">3.1</span> Установка {#установка}
 
 -   Gentoo:
-    -   присутствует в оверлее `guru` (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+    -   присутствует в оверлее `guru` (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
 
 <!--listend-->
 

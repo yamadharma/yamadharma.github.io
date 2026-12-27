@@ -89,7 +89,7 @@ slug: "emacs-bibliography-org-cite"
 
 2.  csl
 
-    -   Используется форматирование на основе Citation Style Language (см. [Citation Style Language (CSL)]({{< relref "2022-10-10-citation-style-language" >}})).
+    -   Используется форматирование на основе Citation Style Language (см. [Citation Style Language (CSL)]({{% relref "2022-10-10-citation-style-language" %}})).
     -   Для этого используется пакет `citeproc-el`.
     -   Конфигурация:
         ```emacs-lisp
@@ -125,7 +125,7 @@ slug: "emacs-bibliography-org-cite"
 
 2.  biblatex
 
-    -   Для экспорта в BibLaTeX, альтернативного библиографического процессора, используемого с LaTeX (см. [bibtex vs biblatex]({{< relref "2022-09-11-bibtex-biblatex" >}})).
+    -   Для экспорта в BibLaTeX, альтернативного библиографического процессора, используемого с LaTeX (см. [bibtex vs biblatex]({{% relref "2022-09-11-bibtex-biblatex" %}})).
     -   Загрузка:
         ```emacs-lisp
         (require 'oc-biblatex)

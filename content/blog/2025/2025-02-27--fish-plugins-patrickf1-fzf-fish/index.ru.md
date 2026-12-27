@@ -30,7 +30,7 @@ Fish. Плагин PatrickF1/fzf.fish.
     emerge sys-apps/bat
     emerge sys-apps/fd
     ```
--   Установка (системный пакет, репозиторий `guru`, см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+-   Установка (системный пакет, репозиторий `guru`, см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
     ```shell
     fisher install PatrickF1/fzf.fish
     ```

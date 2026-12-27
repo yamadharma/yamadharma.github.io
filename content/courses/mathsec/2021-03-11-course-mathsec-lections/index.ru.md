@@ -24,7 +24,7 @@ menu:
 
 ## <span class="section-num">1</span> Формат лекционных занятий {#формат-лекционных-занятий}
 
-Лекционные занятия по курсу строятся по определённому формату (см. [Курс МОЗИиИБ. Структура лекций]({{< relref "2021-03-18-course-mathsec-lectures-structure" >}})).
+Лекционные занятия по курсу строятся по определённому формату (см. [Курс МОЗИиИБ. Структура лекций]({{% relref "2021-03-18-course-mathsec-lectures-structure" %}})).
 
 
 ## <span class="section-num">2</span> Список лекций {#список-лекций}
@@ -127,7 +127,7 @@ menu:
 Лекция состоит из двух тем:
 
 -   установочная информация;
--   основные понятия информационной безопасности (см. [Курс МОЗИиИБ. Основные понятия информационной безопасности]({{< relref "2021-02-24-course-mathsec-basic-concepts" >}})).
+-   основные понятия информационной безопасности (см. [Курс МОЗИиИБ. Основные понятия информационной безопасности]({{% relref "2021-02-24-course-mathsec-basic-concepts" %}})).
 
 
 #### <span class="section-num">4.1.1</span> Установочная лекция {#установочная-лекция}
@@ -249,34 +249,34 @@ menu:
 
 ### <span class="section-num">4.2</span> Лекция № 2 {#лекция-2}
 
--   [Курс МОЗИиИБ. Модульная арифметика]({{< relref "2021-04-08-course-mathsec-modular-arithmetic" >}})
+-   [Курс МОЗИиИБ. Модульная арифметика]({{% relref "2021-04-08-course-mathsec-modular-arithmetic" %}})
 
 
 ### <span class="section-num">4.3</span> Лекция № 3 {#лекция-3}
 
--   [Курс МОЗИиИБ. Современные шифры с симметричным ключом]({{< relref "2021-06-06-course-mathsec-modern-symmetric-key-ciphers" >}})
+-   [Курс МОЗИиИБ. Современные шифры с симметричным ключом]({{% relref "2021-06-06-course-mathsec-modern-symmetric-key-ciphers" %}})
 
 
 ### <span class="section-num">4.4</span> Лекция № 4 {#лекция-4}
 
--   [Курс МОЗИиИБ. Стандарт шифрования данных (DES)]({{< relref "2021-06-08-course-mathsec-data-encryption-standard" >}})
+-   [Курс МОЗИиИБ. Стандарт шифрования данных (DES)]({{% relref "2021-06-08-course-mathsec-data-encryption-standard" %}})
 
 
 ### <span class="section-num">4.5</span> Лекция № 5 {#лекция-5}
 
--   [Курс МОЗИиИБ. Криптография с ассимметричным ключом]({{< relref "2021-09-21-course-mathsec-asymmetric-cryptography" >}})
+-   [Курс МОЗИиИБ. Криптография с ассимметричным ключом]({{% relref "2021-09-21-course-mathsec-asymmetric-cryptography" %}})
 
 
 ### <span class="section-num">4.6</span> Лекция № 6 {#лекция-6}
 
--   [Курс МОЗИиИБ. Целостность сообщения и установление подлинности сообщения]({{< relref "2021-10-14-course-mathsec-message-integrity-authentication" >}})
+-   [Курс МОЗИиИБ. Целостность сообщения и установление подлинности сообщения]({{% relref "2021-10-14-course-mathsec-message-integrity-authentication" %}})
 
 
 ### <span class="section-num">4.7</span> Лекция № 7 {#лекция-7}
 
--   [Курс МОЗИиИБ. Установление подлинности объекта]({{< relref "2021-10-16-course-mathsec-object-authentication" >}})
+-   [Курс МОЗИиИБ. Установление подлинности объекта]({{% relref "2021-10-16-course-mathsec-object-authentication" %}})
 
 
 ### <span class="section-num">4.8</span> Лекция № 8 {#лекция-8}
 
--   [Курс МОЗИиИБ. Управление ключами]({{< relref "2021-10-18-course-mathsec-key-management" >}})
+-   [Курс МОЗИиИБ. Управление ключами]({{% relref "2021-10-18-course-mathsec-key-management" %}})

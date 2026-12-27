@@ -19,7 +19,7 @@ slug: "librenms-installation"
 ## <span class="section-num">1</span> Необходимые пакеты {#необходимые-пакеты}
 
 -   Установка осуществляется на Rockylinux
--   Установите сервер (см. [Rocky Linux. Установка сервера]({{< relref "2022-08-12-rockylinux-server-installation" >}})).
+-   Установите сервер (см. [Rocky Linux. Установка сервера]({{% relref "2022-08-12-rockylinux-server-installation" %}})).
 -   Установите необходимое программное обеспечение:
     ```shell
     dnf -y install epel-release
@@ -186,7 +186,7 @@ slug: "librenms-installation"
 #### <span class="section-num">9.1.3</span> Конфигурация SSL {#конфигурация-ssl}
 
 -   Будем использовать сертификат Lets' Encrypt.
--   [Клиенты ACME. Certbot]({{< relref "2022-05-02-acme-clients-certbot" >}})
+-   [Клиенты ACME. Certbot]({{% relref "2022-05-02-acme-clients-certbot" %}})
 
 -   Создайте librenms.conf:
     ```shell

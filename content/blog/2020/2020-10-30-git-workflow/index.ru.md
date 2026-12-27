@@ -22,4 +22,4 @@ slug: "git-workflow"
 
 ## <span class="section-num">2</span> Git flow {#git-flow}
 
--   [Рабочий процесс Gitflow]({{< relref "2021-04-18-gitflow-workflow" >}})
+-   [Рабочий процесс Gitflow]({{% relref "2021-04-18-gitflow-workflow" %}})

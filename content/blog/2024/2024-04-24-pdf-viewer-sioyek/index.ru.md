@@ -21,7 +21,7 @@ slug: "pdf-viewer-sioyek"
 -   Репозиторий: <https://github.com/ahrm/sioyek>
 -   Документация: <https://sioyek-documentation.readthedocs.io/>
 -   Поддерживаемые форматы: pdf, epub.
--   Управляется с помощью клавиатурных комбинаций, аналогично Zathura (см. [Pdf. Просмотр. Zathura]({{< relref "2023-09-20-pdf-viewer-zathura" >}})).
+-   Управляется с помощью клавиатурных комбинаций, аналогично Zathura (см. [Pdf. Просмотр. Zathura]({{% relref "2023-09-20-pdf-viewer-zathura" %}})).
 -   Использует стиль Vim для клавиатурных сочетаний.
 -   Основан на MuPDF (<https://mupdf.com/>).
 
@@ -31,7 +31,7 @@ slug: "pdf-viewer-sioyek"
 
 ### <span class="section-num">2.1</span> Gentoo {#gentoo}
 
--   Используйте репозиторий `guru` (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+-   Используйте репозиторий `guru` (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
     ```shell
     eselect repository enable guru
     emaint sync -r guru
@@ -53,7 +53,7 @@ slug: "pdf-viewer-sioyek"
 
 ### <span class="section-num">3.2</span> Установка как приложения по умолчанию {#установка-как-приложения-по-умолчанию}
 
--   Приложение по умолчанию устанавливается с помощью _xdg-utils_ (см. [XDG. Приложения MIME]({{< relref "2023-04-02-xdg-mime-applications" >}})):
+-   Приложение по умолчанию устанавливается с помощью _xdg-utils_ (см. [XDG. Приложения MIME]({{% relref "2023-04-02-xdg-mime-applications" %}})):
     ```shell
     xdg-mime default sioyek.desktop application/pdf
     ```
@@ -61,7 +61,7 @@ slug: "pdf-viewer-sioyek"
 
 ## <span class="section-num">4</span> Привязка клавиш по умолчанию {#привязка-клавиш-по-умолчанию}
 
--   В своих привязках я ориентировался на просмотрщик Zathura (см. [Pdf. Просмотр. Zathura]({{< relref "2023-09-20-pdf-viewer-zathura" >}})) и раскладку Emacs (см. [Emacs. Клавиатура]({{< relref "2023-08-19-emacs-keyboard" >}})).
+-   В своих привязках я ориентировался на просмотрщик Zathura (см. [Pdf. Просмотр. Zathura]({{% relref "2023-09-20-pdf-viewer-zathura" %}})) и раскладку Emacs (см. [Emacs. Клавиатура]({{% relref "2023-08-19-emacs-keyboard" %}})).
 
 
 ### <span class="section-num">4.1</span> Открытие файлов {#открытие-файлов}
@@ -290,7 +290,7 @@ slug: "pdf-viewer-sioyek"
 
 #### <span class="section-num">4.15.1</span> Мои настройки {#мои-настройки}
 
--   Поместим разделяемую базу данных в папку, синхронизируемую между устройствами (см. [Синхронизация файлов с помощью syncthing]({{< relref "2021-08-01-synchronizing-files-syncthing" >}})):
+-   Поместим разделяемую базу данных в папку, синхронизируемую между устройствами (см. [Синхронизация файлов с помощью syncthing]({{% relref "2021-08-01-synchronizing-files-syncthing" %}})):
     ```conf-unix
     ## Path to shared.db database file. If not set, we use the default path.
     ## you can set this to be a file in a synced folder (e.g. dropbox folder) to automatically sync

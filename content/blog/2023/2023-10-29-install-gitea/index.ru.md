@@ -30,7 +30,7 @@ slug: "install-gitea"
 
 ## <span class="section-num">2</span> Пререквизиты {#пререквизиты}
 
--   Установите базовый сервер (см. [Rocky Linux. Установка сервера]({{< relref "2022-08-12-rockylinux-server-installation" >}})).
+-   Установите базовый сервер (см. [Rocky Linux. Установка сервера]({{% relref "2022-08-12-rockylinux-server-installation" %}})).
 
 
 ### <span class="section-num">2.1</span> Пользователь {#пользователь}
@@ -283,7 +283,7 @@ slug: "install-gitea"
 
 ### <span class="section-num">4.6</span> Настройка SSL {#настройка-ssl}
 
--   Установите _certbot_ (см. [Клиенты ACME. Certbot]({{< relref "2022-05-02-acme-clients-certbot" >}}))
+-   Установите _certbot_ (см. [Клиенты ACME. Certbot]({{% relref "2022-05-02-acme-clients-certbot" %}}))
 -   Создайте сертификат.
 -   Конфигурационный файл _Nginx_ будет иметь вид:
     ```conf-unix
@@ -345,7 +345,7 @@ slug: "install-gitea"
 
 ### <span class="section-num">6.1</span> fail2ban {#fail2ban}
 
--   Настроим fail2ban (см. [fail2ban. Основные настройки]({{< relref "2023-10-30-fail2ban-basic-settings" >}}))
+-   Настроим fail2ban (см. [fail2ban. Основные настройки]({{% relref "2023-10-30-fail2ban-basic-settings" %}}))
 -   Документация: <https://docs.gitea.com/next/administration/fail2ban-setup>
 -   Добавьте фильтр `/etc/fail2ban/filter.d/gitea.conf`:
     ```conf-unix

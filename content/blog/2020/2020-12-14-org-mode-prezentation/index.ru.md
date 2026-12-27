@@ -15,4 +15,4 @@ slug: "org-mode-prezentation"
 
 {{< toc >}}
 
--   [Org-mode. Презентации. Beamer]({{< relref "2021-06-16-org-mode-prezentation-beamer" >}})
+-   [Org-mode. Презентации. Beamer]({{% relref "2021-06-16-org-mode-prezentation-beamer" %}})

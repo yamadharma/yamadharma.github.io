@@ -23,7 +23,7 @@ Emacs. Автоформатирование.
 
 ### <span class="section-num">1.1</span> apheleia {#apheleia}
 
--   [Emacs. Автоформатирование. apheleia]({{< relref "2025-11-15--emacs-autoformatting-apheleia" >}})
+-   [Emacs. Автоформатирование. apheleia]({{% relref "2025-11-15--emacs-autoformatting-apheleia" %}})
 -   Репозиторий: <https://github.com/radian-software/apheleia>
 -   Запускает форматировщик кода для буфера.
 

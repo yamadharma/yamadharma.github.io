@@ -25,9 +25,9 @@ slug: "workspace-laboratory-work"
 
 ## <span class="section-num">2</span> Используемые стандарты и программные продукты {#используемые-стандарты-и-программные-продукты}
 
--   Стандарт Git Flow (см. [Варианты Git Workflow]({{< relref "2020-10-30-git-workflow" >}})).
--   Стандарт [Семантическое версионирование]({{< relref "2020-12-11-semantic-versioning" >}}).
--   Стандарт [Общепринятые коммиты]({{< relref "2020-12-11-conventional-commits" >}}).
+-   Стандарт Git Flow (см. [Варианты Git Workflow]({{% relref "2020-10-30-git-workflow" %}})).
+-   Стандарт [Семантическое версионирование]({{% relref "2020-12-11-semantic-versioning" %}}).
+-   Стандарт [Общепринятые коммиты]({{% relref "2020-12-11-conventional-commits" %}}).
 
 
 ## <span class="section-num">3</span> Дополнительное программное обеспечение {#дополнительное-программное-обеспечение}
@@ -53,7 +53,7 @@ slug: "workspace-laboratory-work"
 
 1.  Windows
 
-    -   Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})):
+    -   Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})):
         ```shell
         choco install quarto
         ```
@@ -100,7 +100,7 @@ slug: "workspace-laboratory-work"
 
     2.  Gentoo
 
-        -   Gentoo, репозиторий karma (см. [Gentoo. Репозиторий karma]({{< relref "2024-05-25-gentoo-karma-repository" >}})):
+        -   Gentoo, репозиторий karma (см. [Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})):
             ```shell
             emerge quarto
             ```
@@ -143,7 +143,7 @@ slug: "workspace-laboratory-work"
         emerge nodejs
         emerge yarn
         ```
-    -   pnpm ставим из оверлея `guru` (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+    -   pnpm ставим из оверлея `guru` (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
         ```shell
         eselect repository enable guru
         emerge --sync guru
@@ -161,7 +161,7 @@ slug: "workspace-laboratory-work"
     sudo dnf -y install yarn pnpm
     ```
 -   Windows
-    -   Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})):
+    -   Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})):
         ```shell
         choco install nodejs
         choco install yarn
@@ -257,7 +257,7 @@ slug: "workspace-laboratory-work"
 
 ## <span class="section-num">4</span> Общие правила {#общие-правила}
 
--   Для именования каталогов и файлов будем использовать соглашение Denote (см. [Denote. Соглашение об именовании]({{< relref "2025-01-03--denote-naming-convention" >}})).
+-   Для именования каталогов и файлов будем использовать соглашение Denote (см. [Denote. Соглашение об именовании]({{% relref "2025-01-03--denote-naming-convention" %}})).
 -   Рабочее пространство по предмету располагается в следующей иерархии:
     ```bash
     ~/work/study/
@@ -298,7 +298,7 @@ slug: "workspace-laboratory-work"
 
 ### <span class="section-num">5.1</span> Сознание репозитория курса на основе шаблона {#сознание-репозитория-курса-на-основе-шаблона}
 
--   Репозиторий на основе шаблона можно создать либо вручную, через web-интерфейс, либо с помощью утилит `gh` для github (см. [github: утилиты командной строки]({{< relref "2021-08-04-github-command-line-utilities" >}})).
+-   Репозиторий на основе шаблона можно создать либо вручную, через web-интерфейс, либо с помощью утилит `gh` для github (см. [github: утилиты командной строки]({{% relref "2021-08-04-github-command-line-utilities" %}})).
 
 
 #### <span class="section-num">5.1.1</span> Создание с помощью утилит {#создание-с-помощью-утилит}
@@ -364,8 +364,8 @@ slug: "workspace-laboratory-work"
 
 ### <span class="section-num">5.4</span> Использование git flow {#использование-git-flow}
 
--   Будем использовать для работы git flow (см. [Рабочий процесс Gitflow]({{< relref "2021-04-18-gitflow-workflow" >}})).
--   [Практический сценарий использования git]({{< relref "2021-01-17-git-practical-use-case" >}})
+-   Будем использовать для работы git flow (см. [Рабочий процесс Gitflow]({{% relref "2021-04-18-gitflow-workflow" %}})).
+-   [Практический сценарий использования git]({{% relref "2021-01-17-git-practical-use-case" %}})
 
 
 #### <span class="section-num">5.4.1</span> Конфигурация git-flow {#конфигурация-git-flow}
@@ -410,7 +410,7 @@ slug: "workspace-laboratory-work"
     mkdir -p ../release
     cp CHANGELOG.md ../release
     ```
--   Создадим релиз на github. Для этого будем использовать утилиты работы с github (см. [github: утилиты командной строки]({{< relref "2021-08-04-github-command-line-utilities" >}})):
+-   Создадим релиз на github. Для этого будем использовать утилиты работы с github (см. [github: утилиты командной строки]({{% relref "2021-08-04-github-command-line-utilities" %}})):
     ```shell
     gh release create v1.0.0 -F ../release/CHANGELOG.md
     ```

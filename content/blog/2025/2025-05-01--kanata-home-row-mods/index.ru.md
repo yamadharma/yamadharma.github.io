@@ -9,7 +9,7 @@ draft: false
 slug: "kanata-home-row-mods"
 ---
 
-kanata. Настройка Home Row Mods (см. [Клавиатура. Раскладка Home Row Mode]({{< relref "2025-04-25--keyboard-home-row-mode" >}})).
+kanata. Настройка Home Row Mods (см. [Клавиатура. Раскладка Home Row Mode]({{% relref "2025-04-25--keyboard-home-row-mode" %}})).
 
 <!--more-->
 

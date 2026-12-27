@@ -18,7 +18,7 @@ slug: "pxe-server"
 
 ## <span class="section-num">1</span> Общая настройка {#общая-настройка}
 
--   Установите сервер Linux (см. [Rocky Linux. Установка сервера]({{< relref "2022-08-12-rockylinux-server-installation" >}})).
+-   Установите сервер Linux (см. [Rocky Linux. Установка сервера]({{% relref "2022-08-12-rockylinux-server-installation" %}})).
 
 
 ## <span class="section-num">2</span> Сетевые сервисы {#сетевые-сервисы}

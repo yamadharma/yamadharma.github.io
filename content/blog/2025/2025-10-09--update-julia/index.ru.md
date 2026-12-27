@@ -16,7 +16,7 @@ slug: "update-julia"
 
 ## <span class="section-num">1</span> Управление версией Julia {#управление-версией-julia}
 
--   [Julia. Утилита juliaup]({{< relref "2025-05-18--julia-juliaup" >}})
+-   [Julia. Утилита juliaup]({{% relref "2025-05-18--julia-juliaup" %}})
 
 
 ## <span class="section-num">2</span> Перенести пакеты Julia из одной версии в другую {#перенести-пакеты-julia-из-одной-версии-в-другую}

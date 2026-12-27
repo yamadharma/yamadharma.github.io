@@ -34,8 +34,8 @@ slug: "imap-queries-command-line"
     -   логин: `user`;
     -   пароль: `password`.
 -   Пароли лучше хранить в базе данных паролей или менеджере паролей:
-    -   netrc: [Emacs. Почта. Парольная аутентификация]({{< relref "2021-01-22-mail-password-authentication" >}});
-    -   pass: [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}}).
+    -   netrc: [Emacs. Почта. Парольная аутентификация]({{% relref "2021-01-22-mail-password-authentication" %}});
+    -   pass: [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}}).
 
 
 ### <span class="section-num">1.2</span> Список папок {#список-папок}
@@ -58,7 +58,7 @@ slug: "imap-queries-command-line"
     ​* LIST (\HasNoChildren \Unmarked \Junk) "|" Spam
     ​* LIST (\HasNoChildren \Unmarked \Trash) "|" Trash
     ```
--   Если название папки нечитабельно, его можно расшифровать (см. [Почта. Кодировка папок IMAP]({{< relref "2021-07-04-mail-imap-folder-encoding" >}})).
+-   Если название папки нечитабельно, его можно расшифровать (см. [Почта. Кодировка папок IMAP]({{% relref "2021-07-04-mail-imap-folder-encoding" %}})).
 
 
 ### <span class="section-num">1.3</span> Количество сообщений {#количество-сообщений}

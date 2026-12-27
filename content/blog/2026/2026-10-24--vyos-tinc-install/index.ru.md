@@ -161,7 +161,7 @@ sudo chmod 755 /config/scripts/tinc-restore.sh
 
 ## <span class="section-num">6</span> Сконфигурите сеть {#сконфигурите-сеть}
 
--   [VPN. Настройка tinc]({{< relref "2026-10-25--vpn-tinc-configure" >}})
+-   [VPN. Настройка tinc]({{% relref "2026-10-25--vpn-tinc-configure" %}})
 -   Для вызова `tinc` используйте (замените $VPNNAME на имя сети):
     ```shell
     /config/opt/tinc/usr/sbin/tinc -c /config/opt/tinc/etc/tinc/$VPNNAME

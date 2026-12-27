@@ -18,7 +18,7 @@ slug: "1c-rudn-university-discipline-program-creation"
 
 ## <span class="section-num">1</span> Модуль 1С {#модуль-1с}
 
--   Используется модуль 1С _Управление вузом_ (см. [Работа с 1С в РУДН]({{< relref "2020-12-09-working-with-1c-rudn-university" >}}))
+-   Используется модуль 1С _Управление вузом_ (см. [Работа с 1С в РУДН]({{% relref "2020-12-09-working-with-1c-rudn-university" %}}))
 
 
 ## <span class="section-num">2</span> Замечания {#замечания}

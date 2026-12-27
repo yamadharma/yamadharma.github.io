@@ -21,7 +21,7 @@ slug: "science-articles"
 
 ### <span class="section-num">1.1</span> 2021 {#2021}
 
--   [Аналитико-численная реализация алгебры поливекторов на языке Julia]({{< relref "2021-08-23-article-analytic-numerical-implementation-algebra-polyvectors-julia-language" >}})
+-   [Аналитико-численная реализация алгебры поливекторов на языке Julia]({{% relref "2021-08-23-article-analytic-numerical-implementation-algebra-polyvectors-julia-language" %}})
 
 
 ## <span class="section-num">2</span> Электродинамика {#электродинамика}
@@ -29,7 +29,7 @@ slug: "science-articles"
 
 ### <span class="section-num">2.1</span> 2021 {#2021}
 
--   [Эйконал]({{< relref "2021-11-03-eikonal" >}})
+-   [Эйконал]({{% relref "2021-11-03-eikonal" %}})
 
 
 ## <span class="section-num">3</span> Моделирование {#моделирование}
@@ -37,7 +37,7 @@ slug: "science-articles"
 
 ### <span class="section-num">3.1</span> 2025 {#2025}
 
--   [Статья: Воспроизводимые исследования при моделировании сетей]({{< relref "2025-07-13--paper-reproducible-research-network-modeling" >}})
+-   [Статья: Воспроизводимые исследования при моделировании сетей]({{% relref "2025-07-13--paper-reproducible-research-network-modeling" %}})
 
 
 ## <span class="section-num">4</span> Библиография {#библиография}

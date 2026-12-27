@@ -19,7 +19,7 @@ slug: "emacs-mail-gnus"
 
 ## <span class="section-num">1</span> Аутентификация {#аутентификация}
 
-Для аутентификации будем использовать файл формата `.authinfo` (см. [Почта. Парольная аутентификация]({{< relref "2021-01-22-mail-password-authentication" >}})).
+Для аутентификации будем использовать файл формата `.authinfo` (см. [Почта. Парольная аутентификация]({{% relref "2021-01-22-mail-password-authentication" %}})).
 
 
 ## <span class="section-num">2</span> Чтение сообщений {#чтение-сообщений}

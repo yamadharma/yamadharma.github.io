@@ -147,4 +147,4 @@ slug: "continuous-integration-github-actions"
 
 ## <span class="section-num">5</span> Варианты использования {#варианты-использования}
 
--   [github action при клонировании репозитория]({{< relref "2025-07-02--github-action-clone-repo" >}})
+-   [github action при клонировании репозитория]({{% relref "2025-07-02--github-action-clone-repo" %}})

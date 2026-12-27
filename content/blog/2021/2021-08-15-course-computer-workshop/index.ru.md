@@ -205,8 +205,8 @@ slug: "course-computer-workshop"
 
 ## <span class="section-num">5</span> Оценивание {#оценивание}
 
--   [Критериальное оценивание лабораторных работ]({{< relref "2020-10-12-criteria-based-assessment-laboratory-work" >}})
--   [Критериальное оценивание докладов]({{< relref "2020-12-08-criteria-assessment-presentation" >}})
+-   [Критериальное оценивание лабораторных работ]({{% relref "2020-10-12-criteria-based-assessment-laboratory-work" %}})
+-   [Критериальное оценивание докладов]({{% relref "2020-12-08-criteria-assessment-presentation" %}})
 
 
 ## <span class="section-num">6</span> Ресурсы {#ресурсы}

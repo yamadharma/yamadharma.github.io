@@ -22,14 +22,14 @@ projects: ["geometrization"]
 
 ## <span class="section-num">1</span> Электродинамика {#электродинамика}
 
--   [Геометризация электродинамики]({{< relref "2022-04-06-geometrization-electrodynamics" >}})
+-   [Геометризация электродинамики]({{% relref "2022-04-06-geometrization-electrodynamics" %}})
 
 
 ## <span class="section-num">2</span> Частная теория относительности {#частная-теория-относительности}
 
--   [Теория относительности]({{< relref "2024-01-07-relativity" >}})
+-   [Теория относительности]({{% relref "2024-01-07-relativity" %}})
 
 
 ## <span class="section-num">3</span> Разное {#разное}
 
--   [Клифордова структура]({{< relref "2026-07-14--clifford-structure" >}})
+-   [Клифордова структура]({{% relref "2026-07-14--clifford-structure" %}})

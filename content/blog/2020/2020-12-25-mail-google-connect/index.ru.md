@@ -47,7 +47,7 @@ Google по умолчанию блокирует подключение сто�
 
 ## <span class="section-num">4</span> Имена файлов паролей паролей для pass {#имена-файлов-паролей-паролей-для-pass}
 
--   Пароли храню в хранилище _pass_ (см. [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}})).
+-   Пароли храню в хранилище _pass_ (см. [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}})).
 -   Шаблон имени файла пароля:
     ```shell
     account@google.com@server

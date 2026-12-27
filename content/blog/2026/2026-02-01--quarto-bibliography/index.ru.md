@@ -26,7 +26,7 @@ Quarto. Библиография.
 
 ### <span class="section-num">2.1</span> Подготовьте файл библиографии {#подготовьте-файл-библиографии}
 
--   Создайте файл (например, `references.bib`) в формате BibTeX (см. [BibTeX]({{< relref "2021-09-28-bibtex" >}})).
+-   Создайте файл (например, `references.bib`) в формате BibTeX (см. [BibTeX]({{% relref "2021-09-28-bibtex" %}})).
 
 
 ### <span class="section-num">2.2</span> Подключите файл в документе Quarto {#подключите-файл-в-документе-quarto}

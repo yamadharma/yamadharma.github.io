@@ -21,14 +21,14 @@ Domain Name System (DNS).
 
 ### <span class="section-num">1.1</span> Bind {#bind}
 
--   [DNS. Bind]({{< relref "2023-09-19-dns-bind" >}})
+-   [DNS. Bind]({{% relref "2023-09-19-dns-bind" %}})
 
 
 ### <span class="section-num">1.2</span> PowerDNS {#powerdns}
 
--   [DNS. PowerDNS Recursor]({{< relref "2023-05-23-dns-powerdns-recursor" >}})
+-   [DNS. PowerDNS Recursor]({{% relref "2023-05-23-dns-powerdns-recursor" %}})
 
 
 ## <span class="section-num">2</span> Инфраструктура DNS {#инфраструктура-dns}
 
--   [Общедоступные резольверы DNS]({{< relref "2023-05-26-public-dns-resolvers" >}})
+-   [Общедоступные резольверы DNS]({{% relref "2023-05-26-public-dns-resolvers" %}})

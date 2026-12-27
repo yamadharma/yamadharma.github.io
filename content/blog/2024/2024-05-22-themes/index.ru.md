@@ -18,9 +18,9 @@ slug: "themes"
 
 ## <span class="section-num">1</span> Редакторы {#редакторы}
 
--   [Emacs. Темы]({{< relref "2023-02-15-emacs-themes" >}})
+-   [Emacs. Темы]({{% relref "2023-02-15-emacs-themes" %}})
 
 
 ## <span class="section-num">2</span> Linux {#linux}
 
--   [Linux. Темы оформления]({{< relref "2024-05-07-linux-themes" >}})
+-   [Linux. Темы оформления]({{% relref "2024-05-07-linux-themes" %}})

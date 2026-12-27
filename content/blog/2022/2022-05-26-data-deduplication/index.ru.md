@@ -110,5 +110,5 @@ slug: "data-deduplication"
 
 ## <span class="section-num">5</span> Реализации {#реализации}
 
--   [Дедупликация файлов в Linux]({{< relref "2022-05-26-file-deduplication-linux" >}})
--   [Дедупликация файловой системы btrfs]({{< relref "2022-05-26-deduplication-btrfs-filesystem" >}})
+-   [Дедупликация файлов в Linux]({{% relref "2022-05-26-file-deduplication-linux" %}})
+-   [Дедупликация файловой системы btrfs]({{% relref "2022-05-26-deduplication-btrfs-filesystem" %}})

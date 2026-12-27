@@ -62,7 +62,7 @@ slug: "university-administrative-positions"
 ### <span class="section-num">2.3</span> Кафедральный уровень {#кафедральный-уровень}
 
 -   Заведующий кафедрой
-    -   [Должность. Заведующий кафедрой]({{< relref "2025-08-05--position-head-department" >}})
+    -   [Должность. Заведующий кафедрой]({{% relref "2025-08-05--position-head-department" %}})
     -   Распределение нагрузки преподавателей.
     -   Организация НИР.
 

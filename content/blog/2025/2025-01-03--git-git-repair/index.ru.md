@@ -35,7 +35,7 @@ git. Пакет gir-repair.
 
 ## <span class="section-num">2</span> Установка {#установка}
 
--   Gentoo (оверлей `haskell`, см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+-   Gentoo (оверлей `haskell`, см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
     ```shell
     emerge dev-vcs/git-repair
     ```

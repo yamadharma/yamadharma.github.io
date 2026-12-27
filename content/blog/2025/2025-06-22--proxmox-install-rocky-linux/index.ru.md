@@ -18,8 +18,8 @@ Proxmox. Установка Rocky Linux.
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [Linux. Дистрибутив Proxmox]({{< relref "2024-06-04-linux-proxmox-distribution" >}})
--   [Замена Centos]({{< relref "2021-05-25-replacing-centos" >}})
+-   [Linux. Дистрибутив Proxmox]({{% relref "2024-06-04-linux-proxmox-distribution" %}})
+-   [Замена Centos]({{% relref "2021-05-25-replacing-centos" %}})
 
 
 ## <span class="section-num">2</span> Установка Rocky Linux в Proxmox из командной строки {#установка-rocky-linux-в-proxmox-из-командной-строки}
@@ -80,6 +80,6 @@ Proxmox. Установка Rocky Linux.
         qm start <VMID>
         ```
     -   Подключитесь к консоли VM через веб-интерфейс Proxmox и следуйте инструкциям по установке Rocky Linux.
-    -   [Rocky Linux. Установка сервера]({{< relref "2022-08-12-rockylinux-server-installation" >}})
+    -   [Rocky Linux. Установка сервера]({{% relref "2022-08-12-rockylinux-server-installation" %}})
 6.  Guest agent
-    -   Установите quemu-guest-agent (см. [KVM. QEMU Guest Agent]({{< relref "2024-09-05-kvm-qemu-guest-agent" >}})).
+    -   Установите quemu-guest-agent (см. [KVM. QEMU Guest Agent]({{% relref "2024-09-05-kvm-qemu-guest-agent" %}})).

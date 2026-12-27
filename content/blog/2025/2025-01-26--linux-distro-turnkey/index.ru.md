@@ -22,7 +22,7 @@ Linux. Дистрибутив Turnkey.
 -   Репозиторий: <https://github.com/turnkeylinux-apps/>
 -   Набор подготовленных образов Linux с конкретными приложениями.
 -   Сделан на основе Debian 12.
--   Поддерживается для установки на Proxmox (см. [Linux. Дистрибутив Proxmox]({{< relref "2024-06-04-linux-proxmox-distribution" >}})).
+-   Поддерживается для установки на Proxmox (см. [Linux. Дистрибутив Proxmox]({{% relref "2024-06-04-linux-proxmox-distribution" %}})).
 
 
 ## <span class="section-num">2</span> Общая структура дистрибутивов {#общая-структура-дистрибутивов}
@@ -47,7 +47,7 @@ Linux. Дистрибутив Turnkey.
 ### <span class="section-num">3.2</span> SSL-сертификаты {#ssl-сертификаты}
 
 -   Автоматически создаётся самоподписанный сертификат.
--   Через меню _Confconsole Advanced menu_ можно создать сертификат Let's Encypt SSL (см. [Провайдеры ACME]({{< relref "2022-05-02-acme-providers" >}})).
+-   Через меню _Confconsole Advanced menu_ можно создать сертификат Let's Encypt SSL (см. [Провайдеры ACME]({{% relref "2022-05-02-acme-providers" %}})).
 -   Соединения:
     -   `http://12.34.56.789/` : не зашифрованное соединение;
     -   `https://12.34.56.789/` — соединение зашифровано с помощью самоподписанного SSL-сертификата.

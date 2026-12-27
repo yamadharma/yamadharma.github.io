@@ -40,7 +40,7 @@ slug: "virtualization-libvirt"
 ### <span class="section-num">1.2</span> Фронтенды {#фронтенды}
 
 -   virsh (командная строка)
--   virt-manager (графический) (см. [Виртуализация. Virt-manager]({{< relref "2024-11-26-virtualization-virt-manager" >}}))
+-   virt-manager (графический) (см. [Виртуализация. Virt-manager]({{% relref "2024-11-26-virtualization-virt-manager" %}}))
 
 
 ## <span class="section-num">2</span> Установка {#установка}

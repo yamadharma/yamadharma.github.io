@@ -15,4 +15,4 @@ slug: "ns2-network-simulator"
 
 {{< toc >}}
 
--   [Установка NS-2. Ubuntu]({{< relref "2021-04-21-installation-ns2-ubuntu" >}})
+-   [Установка NS-2. Ubuntu]({{% relref "2021-04-21-installation-ns2-ubuntu" %}})

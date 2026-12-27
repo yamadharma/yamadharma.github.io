@@ -37,7 +37,7 @@ slug: "emacs-configuration-sets"
 ### <span class="section-num">1.3</span> Desire {#desire}
 
 -   Набор конфигураций на основе пакета desire.
--   [Emacs. Пакет Desire]({{< relref "2024-06-11-emacs-desire-package" >}})
+-   [Emacs. Пакет Desire]({{% relref "2024-06-11-emacs-desire-package" %}})
 
 
 ### <span class="section-num">1.4</span> MinEmacs (NG) {#minemacs--ng}

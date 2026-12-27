@@ -21,7 +21,7 @@ Disciples II.
 
 ### <span class="section-num">1.1</span> Мод Норвежской Сёмги {#мод-норвежской-сёмги}
 
--   [Disciples II. Моды. Мод Норвежской сёмги]({{< relref "2022-06-17-disciples2-mods-norvezskayasemga" >}})
+-   [Disciples II. Моды. Мод Норвежской сёмги]({{% relref "2022-06-17-disciples2-mods-norvezskayasemga" %}})
 
 
 ### <span class="section-num">1.2</span> Мод Мотлина {#мод-мотлина}

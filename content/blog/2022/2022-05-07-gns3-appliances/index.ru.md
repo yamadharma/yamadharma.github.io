@@ -58,8 +58,8 @@ slug: "gns3-appliances"
 
 ### <span class="section-num">4.1</span> Arista EOS {#arista-eos}
 
--   [Arista EOS]({{< relref "2022-07-16-arista-eos" >}})
--   [GNS3. Установка Arista EOS]({{< relref "2022-07-16-gns3-install-arista-eos" >}})
+-   [Arista EOS]({{% relref "2022-07-16-arista-eos" %}})
+-   [GNS3. Установка Arista EOS]({{% relref "2022-07-16-gns3-install-arista-eos" %}})
 
 
 #### <span class="section-num">4.1.1</span> Arista vEOS {#arista-veos}
@@ -99,7 +99,7 @@ slug: "gns3-appliances"
 
 ### <span class="section-num">5.2</span> FRRouting {#frrouting}
 
--   [Маршрутизация. FRRouting]({{< relref "2022-06-02-routing-frrouting" >}})
+-   [Маршрутизация. FRRouting]({{% relref "2022-06-02-routing-frrouting" %}})
 -   Магазин: <https://www.gns3.com/marketplace/appliances/frr>.
 -   Сайт: <https://frrouting.org/>.
 -   Репозиторий: <https://github.com/FRRouting/frr>
@@ -116,8 +116,8 @@ slug: "gns3-appliances"
 
 ### <span class="section-num">5.3</span> VyOS {#vyos}
 
--   [Маршрутизация. VyOS]({{< relref "2022-06-03-routing-vyos" >}})
--   [GNS3. Образ VyOS]({{< relref "2022-07-14-gns3-vyos" >}})
+-   [Маршрутизация. VyOS]({{% relref "2022-06-03-routing-vyos" %}})
+-   [GNS3. Образ VyOS]({{% relref "2022-07-14-gns3-vyos" %}})
 -   Магазин: <https://www.gns3.com/marketplace/appliances/vyos>.
 -   Сайт: <https://vyos.net/>.
 -   Коммерческий сайт: <https://vyos.io/>.

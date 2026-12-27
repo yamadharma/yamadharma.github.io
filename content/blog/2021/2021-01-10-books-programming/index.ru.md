@@ -21,7 +21,7 @@ slug: "books-programming"
 
 ### <span class="section-num">1.1</span> 2023 {#2023}
 
--   [Фарли, Д. (2023): Современная программная инженерия ПО в эпоху эджайла и непрерывного развертывания]({{< relref "2023-12-10-farley_book_modern-software-engineering_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Фарли, Д. (2023): Современная программная инженерия ПО в эпоху эджайла и непрерывного развертывания]({{% relref "2023-12-10-farley_book_modern-software-engineering_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ## <span class="section-num">2</span> Темы {#темы}
@@ -32,12 +32,12 @@ slug: "books-programming"
 
 #### <span class="section-num">2.1.1</span> Для начинающих {#для-начинающих}
 
--   [Капаноглу, С. (2023): Кодер с улицы Правила нарушать рекомендуется]({{< relref "2023-07-14-kapanoglu_book_street-coder_ru" >}}) [<a href="#citeproc_bib_item_2">2</a>]
+-   [Капаноглу, С. (2023): Кодер с улицы Правила нарушать рекомендуется]({{% relref "2023-07-14-kapanoglu_book_street-coder_ru" %}}) [<a href="#citeproc_bib_item_2">2</a>]
 
 
 #### <span class="section-num">2.1.2</span> Программная инженерия {#программная-инженерия}
 
--   [Фарли, Д. (2023): Современная программная инженерия ПО в эпоху эджайла и непрерывного развертывания]({{< relref "2023-12-10-farley_book_modern-software-engineering_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Фарли, Д. (2023): Современная программная инженерия ПО в эпоху эджайла и непрерывного развертывания]({{% relref "2023-12-10-farley_book_modern-software-engineering_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ### <span class="section-num">2.2</span> Языки программирования {#языки-программирования}
@@ -45,12 +45,12 @@ slug: "books-programming"
 
 #### <span class="section-num">2.2.1</span> Modelica {#modelica}
 
--   <span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 21:39] </span></span> [Tiller M. M. - Modelica by Example]({{< relref "2021-01-10-tiller-modelica-by-example" >}})
+-   <span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 21:39] </span></span> [Tiller M. M. - Modelica by Example]({{% relref "2021-01-10-tiller-modelica-by-example" %}})
 
 
 ### <span class="section-num">2.3</span> Статьи по программированию {#статьи-по-программированию}
 
--   [Литературное программирование]({{< relref "2023-08-05-literate-programming" >}})
+-   [Литературное программирование]({{% relref "2023-08-05-literate-programming" %}})
 
 
 ## <span class="section-num">3</span> Библиография {#библиография}

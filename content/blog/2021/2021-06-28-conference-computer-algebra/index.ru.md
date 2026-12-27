@@ -50,7 +50,7 @@ slug: "conference-computer-algebra"
 
 ### <span class="section-num">3.1</span> Подготовка конференции {#подготовка-конференции}
 
--   [Подготовка конференции Компьютерная алгебра 2023]({{< relref "2022-09-08-conference-computer-algebra-2023-preparation" >}})
+-   [Подготовка конференции Компьютерная алгебра 2023]({{% relref "2022-09-08-conference-computer-algebra-2023-preparation" %}})
 
 
 ## <span class="section-num">4</span> 4<sup>th</sup> International Conference "Computer Algebra" (2021) {#4-international-conference-computer-algebra--2021}

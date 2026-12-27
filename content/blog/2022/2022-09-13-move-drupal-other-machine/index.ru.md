@@ -26,7 +26,7 @@ slug: "move-drupal-other-machine"
 
 ### <span class="section-num">2.1</span> Настройка машины {#настройка-машины}
 
--   Следует установить на машину стек LAMP (см. [Rocky Linux. Установка сервера]({{< relref "2022-08-12-rockylinux-server-installation" >}})).
+-   Следует установить на машину стек LAMP (см. [Rocky Linux. Установка сервера]({{% relref "2022-08-12-rockylinux-server-installation" %}})).
 
 
 #### <span class="section-num">2.1.1</span> Необходимое программное обеспечение {#необходимое-программное-обеспечение}

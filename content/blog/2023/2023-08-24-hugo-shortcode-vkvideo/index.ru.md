@@ -19,7 +19,7 @@ Shortcode для видео _VK Video_ для Hugo.
 ## <span class="section-num">1</span> Общее описание {#общее-описание}
 
 -   Видеохостинг _VK Video_: <https://vk.com/video>.
--   [VKVideo. Виджет для вставки видео]({{< relref "2026-02-24--vkvideo-video-embed" >}})
+-   [VKVideo. Виджет для вставки видео]({{% relref "2026-02-24--vkvideo-video-embed" %}})
 -   Реализация сделана на скорую руку.
 
 

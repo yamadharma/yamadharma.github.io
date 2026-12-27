@@ -2,7 +2,7 @@
 title: "Настройка vpn-клиента Континент АП"
 author: ["Dmitry S. Kulyabov"]
 date: 2025-02-05T18:32:00+03:00
-lastmod: 2026-02-20T19:23:00+03:00
+lastmod: 2026-12-27T12:10:00+03:00
 tags: ["security", "sysadmin"]
 categories: ["computer-science"]
 draft: false
@@ -76,15 +76,66 @@ slug: "configuring-continent-ap-vpn-client"
 ## <span class="section-num">4</span> Установка ZTN Client (Linux) {#установка-ztn-client--linux}
 
 
-### <span class="section-num">4.1</span> Установка {#установка}
+### <span class="section-num">4.1</span> Получение программ {#получение-программ}
+
+-   Доступ только по учётным данным РУДН.
+
+
+#### <span class="section-num">4.1.1</span> Debian, Ubuntu, Gentoo {#debian-ubuntu-gentoo}
+
+-   `ztn-4.5.0-1269.ks1_amd64.deb` : <https://disk.yandex.ru/d/GXW-xChdqMTiQQ>
+
+
+#### <span class="section-num">4.1.2</span> Без менеджера пакетов {#без-менеджера-пакетов}
+
+-   `ztn-4.5.0-1269.ks1.el.x86_64.tar.zst` : <https://disk.yandex.ru/d/knMwC4clAsgofQ>
+
+
+#### <span class="section-num">4.1.3</span> Профиль {#профиль}
+
+-   `profile.ts4` : <https://disk.yandex.ru/d/XA5Um-uMBWNlRQ>
+
+
+### <span class="section-num">4.2</span> Установка {#установка}
+
+
+#### <span class="section-num">4.2.1</span> Debian, Ubuntu {#debian-ubuntu}
+
+```shell
+apt install ztn-4.5.0-1269.ks1_amd64.deb
+```
+
+
+#### <span class="section-num">4.2.2</span> Gentoo {#gentoo}
+
+-   Установка из оверлея karma ([Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})):
+    ```shell
+    emerge net-vpn/ztn
+    ```
+
+
+#### <span class="section-num">4.2.3</span> Без менеджера пакетов {#без-менеджера-пакетов}
 
 -   Распакуйте программу в корень файловой системы:
     ```shell
     sudo tar --zstd -C / -xpvf ztn-4.5.0-1269.ks1.el.x86_64.tar.zst
     ```
+-   Создайте дополнительные каталоги и файлы (взято из пакетного скрипта):
+    ```shell
+    sudo mkdir -p -m 755 /etc/cts/cert/ca /etc/cts/cert/tlsca /etc/cts/cert/user /etc/cts/cert/as /etc/cts/cert/crl /etc/cts/cert/res
+    sudo mkdir -p /opt/securitycode/storage/etc
+    sudo cp /etc/cts/libstorage.ini /opt/securitycode/storage/etc/
+    sudo mkdir -p -m 700 /usr/share/polkit-1/rules.d
+    sudo ln -sf /etc/cts/cts.polkit.rules /usr/share/polkit-1/rules.d/cts.rules
+    sudo cp /etc/cts/defconfig1 /etc/cts/cfg
+    for app in cts ctsic ctsreg ctsdiagnostics; do sudo ln -sf /usr/share/cts/bin/$app /usr/local/bin/$app; done
+    sudo mkdir -p /usr/share/autostart /usr/share/gnome/autostart /var/log/cts-sns-checks
+    sudo ln -sf /etc/xdg/autostart/ctsg.desktop /usr/share/autostart/ctsg.desktop
+    sudo ln -sf /etc/xdg/autostart/ctsg.desktop /usr/share/gnome/autostart/ctsg.desktop
+    ```
 
 
-### <span class="section-num">4.2</span> Дополнительные файлы {#дополнительные-файлы}
+### <span class="section-num">4.3</span> Дополнительные файлы {#дополнительные-файлы}
 
 -   Скрипт сервиса требует наличие функций в `/lib/lsb/init-functions`.
 -   Вариант скрипта можно найти на странице: <https://www.linuxfromscratch.org/lfs/view/development/scripts/apds02.html>.
@@ -97,7 +148,7 @@ slug: "configuring-continent-ap-vpn-client"
     ```
 
 
-### <span class="section-num">4.3</span> Подготовка {#подготовка}
+### <span class="section-num">4.4</span> Подготовка {#подготовка}
 
 -   Запустите _Continent Terminal Station_:
     ```shell
@@ -109,9 +160,10 @@ slug: "configuring-continent-ap-vpn-client"
     ```
 
     -   Вводите запрашиваемые символы для генерации случайных чисел.
+-   Графическая генерация энтропии у меня не сработала.
 
 
-### <span class="section-num">4.4</span> Контрольные суммы {#контрольные-суммы}
+### <span class="section-num">4.5</span> Контрольные суммы {#контрольные-суммы}
 
 -   Это не  обязательно.
 -   Проверьте контрольные суммы:
@@ -129,7 +181,7 @@ slug: "configuring-continent-ap-vpn-client"
     ```
 
 
-### <span class="section-num">4.5</span> Регистрация {#регистрация}
+### <span class="section-num">4.6</span> Регистрация {#регистрация}
 
 -   Запустите для регистрации (графическая программа):
     ```shell
@@ -140,7 +192,7 @@ slug: "configuring-continent-ap-vpn-client"
 -   В поле Электронная почта следует указать свою корпоративную почту в формате `family-ab@rudn.ru`.
 
 
-### <span class="section-num">4.6</span> Настройка {#настройка}
+### <span class="section-num">4.7</span> Настройка {#настройка}
 
 -   Отключаем проверку сертификатов по CRL:
     ```shell
@@ -148,7 +200,7 @@ slug: "configuring-continent-ap-vpn-client"
     ```
 
 
-### <span class="section-num">4.7</span> Профиль {#профиль}
+### <span class="section-num">4.8</span> Профиль {#профиль}
 
 -   Если у вас остался старый профиль, удалите его:
     ```shell
@@ -163,20 +215,20 @@ slug: "configuring-continent-ap-vpn-client"
     -   Параметр `-path` должен указывать на файл профиля.
 
 
-### <span class="section-num">4.8</span> Вход по имени и паролю (не работает) {#вход-по-имени-и-паролю--не-работает}
+### <span class="section-num">4.9</span> Вход по имени и паролю (не работает) {#вход-по-имени-и-паролю--не-работает}
 
 -   На данный момент это не работает.
--   Используйте сертификат.
+-   Вместо входа по паролю используйте вход по сертификату.
 -   Переключите профиль на режим входа по имени и паролю:
     ```shell
     /usr/share/cts/bin/cts edit profile -name Cluster-KFW-1 -auth login -login family-ab@rudn.ru -default yes
     ```
 
 
-### <span class="section-num">4.9</span> Вход по сертификату {#вход-по-сертификату}
+### <span class="section-num">4.10</span> Вход по сертификату {#вход-по-сертификату}
 
 
-#### <span class="section-num">4.9.1</span> Запрос сертификата {#запрос-сертификата}
+#### <span class="section-num">4.10.1</span> Запрос сертификата {#запрос-сертификата}
 
 -   Запросите сертификат:
     -   консольный вариант:
@@ -187,26 +239,38 @@ slug: "configuring-continent-ap-vpn-client"
         ```shell
         /usr/share/cts/bin/ctsg
         ```
+-   В графическом варианте у меня опять не сработала генерация энтропии.
 -   Заполните поля для типа _Физическое лицо_.
--   Почту укажите свою рабочую.
--   ИНН: введите 12 единиц.
--   СНИЛС: введите 11 единиц.
--   DNS имя: не надо.
--   URI ссылка: не надо.
--   IP адрес: не надо.
+    -   поле _Фамилия_
+    -   поле _Имя Отчество_: вписываете и Имя и Отчество (если есть)
+        -   поле _Общее имя_: полностью Фамилия Имя Отчество (если у вас несколько устройств в этом поле можете добавить идентификатор --- Дом, Ноутбук и т.д., итоговый сертификат будет иметь имя, взятое из этого поля)
+        -   например: `Фамилия Имя Отчество # hostname # linux`
+    -   поле _Организация_
+        -   можно набрать: `РУДН`
+    -   поле _Подразделение_: (не надо)
+    -   поле _Должность_: (не надо)
+    -   поле _Страна_: автоматом проставит `RU`
+    -   поля Адрес (область, населенный пункт, улица дом): (не надо)
+    -   поле _Электронная почта_: рабочая почта (не надо)
+    -   ИНН: введите 12 единиц.
+    -   СНИЛС: введите 11 единиц.
+-   Далее:
+    -   DNS имя: (не надо)
+    -   URI ссылка: (не надо)
+    -   IP адрес: (не надо)
+-   _Хранилище ключей_: выбираем _Текущий пользователь_
 -   Имя файла как в почте: family-ab
 -   Файл family-ab.req будет в домашнем каталоге.
+-   Придумываем и вводим два раза ваш пароль от контейнера сертификата.
 
 
-#### <span class="section-num">4.9.2</span> Отправка запроса {#отправка-запроса}
+#### <span class="section-num">4.10.2</span> Отправка запроса {#отправка-запроса}
 
--   Созданный файл необходимо направить:
-    -   Вариант 1. Вложением с Вашей корпоративной почты по адресу support@rudn.ru, указав тему письма: «Запрос на сертификат VPN Континент АП»
-    -   Вариант 2. Оставив обращение через раздел «Техническая поддержка» в Личном кабинете РУДН. Категория обращения «Не работает интернет, сетевые ресурсы» (IT-инфраструктура), суть проблемы «Запрос на сертификат VPN Континент АП» к обращению необходимо приложить файл запроса, добавить краткое описание и отправить обращение.
+-   Созданный файл необходимо направить вложением с Вашей корпоративной почты по адресу support@rudn.ru, указав тему письма: «Запрос на сертификат VPN Континент АП»
 -   Вы получите по почте сертификат `Фамилия Имя Отчество.cer`.
 
 
-#### <span class="section-num">4.9.3</span> Импорт сертификата {#импорт-сертификата}
+#### <span class="section-num">4.10.3</span> Импорт сертификата {#импорт-сертификата}
 
 -   Импортируйте полученный сертификат:
     ```shell
@@ -218,7 +282,7 @@ slug: "configuring-continent-ap-vpn-client"
     ```
 
 
-#### <span class="section-num">4.9.4</span> Активация входа по сертификату {#активация-входа-по-сертификату}
+#### <span class="section-num">4.10.4</span> Активация входа по сертификату {#активация-входа-по-сертификату}
 
 -   На данный момент это не работает.
 -   Переключите профиль на режим входа по имени и паролю:
@@ -227,7 +291,7 @@ slug: "configuring-continent-ap-vpn-client"
     ```
 
 
-### <span class="section-num">4.10</span> Просмотр конфигурации {#просмотр-конфигурации}
+### <span class="section-num">4.11</span> Просмотр конфигурации {#просмотр-конфигурации}
 
 -   Посмотрите параметры профиля:
     ```shell
@@ -243,7 +307,7 @@ slug: "configuring-continent-ap-vpn-client"
     ```
 
 
-### <span class="section-num">4.11</span> Подключение {#подключение}
+### <span class="section-num">4.12</span> Подключение {#подключение}
 
 -   Подключитесь к vpn:
     ```shell
@@ -253,6 +317,26 @@ slug: "configuring-continent-ap-vpn-client"
     ```shell
     cts connect -profile Cluster-KFW-1 -store-password
     ```
+-   Можно запустить графический клиент (будет свёрнут в трей):
+    ```shell
+    ctsg &
+    ```
+-   Клиент записан в автостарт, поэтому он будет запускаться сам.
+
+
+### <span class="section-num">4.13</span> Особенности работы {#особенности-работы}
+
+
+#### <span class="section-num">4.13.1</span> Ошибка: Система используется несколькими пользователями. Невозможно установить соединение {#ошибка-система-используется-несколькими-пользователями-dot-невозможно-установить-соединение}
+
+-   Ограничение не на несколько сессий вообще, а на сессии разных пользователей одновременно.
+-   Конфликт возникает, когда в системе одновременно работают два разных пользователя: например, кроме Вас запущен ещё и `root`.
+-   Проверьте запущенных пользователей:
+    ```shell
+    who
+    ps -eo user,pid,cmd | awk '$1=="root" && /bash|zsh/ && !/awk/'
+    ```
+-   Отключите (временно) второго пользователя.
 
 
 ## <span class="section-num">5</span> Установка ZTN Client (Windows) {#установка-ztn-client--windows}

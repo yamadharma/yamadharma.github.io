@@ -32,7 +32,7 @@ slug: "limitations-capacity-tex-registers"
 
 ### <span class="section-num">2.1</span> TeX Live {#tex-live}
 
--   Рассматривается дистрибутив, установленный установщиком TeX Live (см. [Установка TeX Live]({{< relref "2021-04-23-install-texlive" >}})).
+-   Рассматривается дистрибутив, установленный установщиком TeX Live (см. [Установка TeX Live]({{% relref "2021-04-23-install-texlive" %}})).
 -   Системный уровень
     -   Все команды выполняются с полномочиями администратора:
         ```shell

@@ -18,7 +18,7 @@ _PDF/A (Portable Document Format/A)_ есть стандарт для долго
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   Является подмножеством формата PDF (см. [Формат PDF]({{< relref "2022-06-30-pdf-format" >}})), из которого исключены некоторые особенности, не подходящие для долгосрочного архивного хранения.
+-   Является подмножеством формата PDF (см. [Формат PDF]({{% relref "2022-06-30-pdf-format" %}})), из которого исключены некоторые особенности, не подходящие для долгосрочного архивного хранения.
 
 
 ### <span class="section-num">1.1</span> Версии {#версии}
@@ -160,4 +160,4 @@ _PDF/A (Portable Document Format/A)_ есть стандарт для долго
 
 ### <span class="section-num">4.1</span> LaTeX {#latex}
 
--   [LaTeX. Пакет pdfx]({{< relref "2021-07-30-latex-packages-pdfx" >}})
+-   [LaTeX. Пакет pdfx]({{% relref "2021-07-30-latex-packages-pdfx" %}})

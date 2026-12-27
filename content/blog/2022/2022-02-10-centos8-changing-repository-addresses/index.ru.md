@@ -30,7 +30,7 @@ slug: "centos8-changing-repository-addresses"
 ### <span class="section-num">1.2</span> Причины {#причины}
 
 -   31 января 2022 года удалены все пакеты для _CentOS8_ с официальных зеркал.
--   Вызвано прекращением поддержки _CentOS8_ (см. [Замена Centos]({{< relref "2021-05-25-replacing-centos" >}})).
+-   Вызвано прекращением поддержки _CentOS8_ (см. [Замена Centos]({{% relref "2021-05-25-replacing-centos" %}})).
 -   Теперь они перенесены на <https://vault.centos.org>.
 
 

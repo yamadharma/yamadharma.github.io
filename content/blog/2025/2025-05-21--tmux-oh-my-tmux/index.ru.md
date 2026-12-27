@@ -25,7 +25,7 @@ slug: "tmux-oh-my-tmux"
 
 -   Навигация:
     -   Добавляет вторичный префикс `Ctrl + a` (как в Screen).
-    -   Удобно при назначении `Ctrl` на `CapsLock` (см. [Клавиатура. Клавиша Caps Lock]({{< relref "2025-05-06--keyboard-capslock" >}})).
+    -   Удобно при назначении `Ctrl` на `CapsLock` (см. [Клавиатура. Клавиша Caps Lock]({{% relref "2025-05-06--keyboard-capslock" %}})).
     -   Основной префикс ---  `Ctrl + b`.
 -   Интеграция с Vim
     -   Переключайтесь между стилями навигации Vim и Tmux без конфликтов.
@@ -59,4 +59,4 @@ slug: "tmux-oh-my-tmux"
 
 ## <span class="section-num">5</span> Tmux plugin manager {#tmux-plugin-manager}
 
--   Конфигурация интегрирования с TPM (см. [tmux. Tmux Plugin Manager]({{< relref "2025-05-21--tmux-tmux-plugin-manager" >}})).
+-   Конфигурация интегрирования с TPM (см. [tmux. Tmux Plugin Manager]({{% relref "2025-05-21--tmux-tmux-plugin-manager" %}})).

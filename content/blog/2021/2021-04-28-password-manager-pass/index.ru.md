@@ -75,7 +75,7 @@ slug: "password-manager-pass"
 
 -   Реализация `pass` на go с дополнительными интегрированными функциями
 -   Сайт: <https://www.gopass.pw/>.
--   [Менеджер паролей gopass]({{< relref "2025-08-19--gopass-password-manager" >}})
+-   [Менеджер паролей gopass]({{% relref "2025-08-19--gopass-password-manager" %}})
 
 
 ### <span class="section-num">3.2</span> Графические интерфейсы {#графические-интерфейсы}
@@ -136,7 +136,7 @@ slug: "password-manager-pass"
 4.  pando85/Android-Password-Store
 
     -   Репозиторий: <https://github.com/pando85/Android-Password-Store>
-    -   Поддерживает технологию passkey (см. [Технология passkey. Реализация passless]({{< relref "2026-07-04--passkey-passless" >}})).
+    -   Поддерживает технологию passkey (см. [Технология passkey. Реализация passless]({{% relref "2026-07-04--passkey-passless" %}})).
 
 <!--list-separator-->
 
@@ -165,7 +165,7 @@ slug: "password-manager-pass"
 #### <span class="section-num">3.4.1</span> pass {#pass}
 
 -   Основной режим для управления хранилищем и редактирования записей.
--   [Emacs. Пакет pass]({{< relref "2023-12-02-emacs-pass" >}})
+-   [Emacs. Пакет pass]({{% relref "2023-12-02-emacs-pass" %}})
 -   Репозиторий: <https://github.com/NicolasPetton/pass>
 -   Позволяет редактировать базу данных паролей.
 -   Запуск:
@@ -466,7 +466,7 @@ slug: "password-manager-pass"
 
 ### <span class="section-num">8.1</span> Проверка утечки пароля {#проверка-утечки-пароля}
 
--   Проверка утечки пароля производится с помощью сервиса <https://haveibeenpwned.com/> (см. [Have I Been Pwned (HIBP)]({{< relref "2021-05-03-have-i-been-pwned-hibp" >}})).
+-   Проверка утечки пароля производится с помощью сервиса <https://haveibeenpwned.com/> (см. [Have I Been Pwned (HIBP)]({{% relref "2021-05-03-have-i-been-pwned-hibp" %}})).
 
 
 #### <span class="section-num">8.1.1</span> pass {#pass}
@@ -528,11 +528,11 @@ slug: "password-manager-pass"
 
 ### <span class="section-num">8.2</span> Одноразовые пароли {#одноразовые-пароли}
 
--   [Менеджер паролей pass. Одноразовые пароли]({{< relref "2023-08-24-password-manager-pass-one-time-passwords" >}})
+-   [Менеджер паролей pass. Одноразовые пароли]({{% relref "2023-08-24-password-manager-pass-one-time-passwords" %}})
 
 
 ## <span class="section-num">9</span> Интеграция с другими программами {#интеграция-с-другими-программами}
 
--   [Менеджер паролей pass. Интеграция с другими программами]({{< relref "2021-11-20-password-manager-pass-integration" >}})
--   [pass. Хранение ключей ssh]({{< relref "2026-07-27--pass-storing-ssh-keys" >}})
--   [pass. Хранение ключей gpg]({{< relref "2026-07-27--pass-storing-gpg-keys" >}})
+-   [Менеджер паролей pass. Интеграция с другими программами]({{% relref "2021-11-20-password-manager-pass-integration" %}})
+-   [pass. Хранение ключей ssh]({{% relref "2026-07-27--pass-storing-ssh-keys" %}})
+-   [pass. Хранение ключей gpg]({{% relref "2026-07-27--pass-storing-gpg-keys" %}})

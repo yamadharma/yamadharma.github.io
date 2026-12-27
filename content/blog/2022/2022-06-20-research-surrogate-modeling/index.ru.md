@@ -18,7 +18,7 @@ slug: "research-surrogate-modeling"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [Суррогатное моделирование]({{< relref "2020-12-23-surrogate-modeling" >}})
+-   [Суррогатное моделирование]({{% relref "2020-12-23-surrogate-modeling" %}})
 
 
 ## <span class="section-num">2</span> Что сделано {#что-сделано}

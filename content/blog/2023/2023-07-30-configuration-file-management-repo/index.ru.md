@@ -19,7 +19,7 @@ slug: "configuration-file-management-repo"
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
 -   Набор конфигурационных файлов.
--   Конфигурационные файлы сделаны в формате Chezmoi (см. [Управление файлами конфигурации. Домашний каталог. Chezmoi]({{< relref "2022-10-28-configuration-file-management-chezmoi" >}})).
+-   Конфигурационные файлы сделаны в формате Chezmoi (см. [Управление файлами конфигурации. Домашний каталог. Chezmoi]({{% relref "2022-10-28-configuration-file-management-chezmoi" %}})).
 
 
 ## <span class="section-num">2</span> Конфигурация для десктопа {#конфигурация-для-десктопа}
@@ -31,8 +31,8 @@ slug: "configuration-file-management-repo"
 
 -   Bash
 -   Tmux
--   i3wm (см. [Window manager i3]({{< relref "2021-05-14-window-manager-i3" >}}))
--   Sway (см. [Переход на Sway]({{< relref "2020-09-10-migration-sway" >}}))
+-   i3wm (см. [Window manager i3]({{% relref "2021-05-14-window-manager-i3" %}}))
+-   Sway (см. [Переход на Sway]({{% relref "2020-09-10-migration-sway" %}}))
 
 
 ### <span class="section-num">2.2</span> Установка {#установка}
@@ -40,7 +40,7 @@ slug: "configuration-file-management-repo"
 
 #### <span class="section-num">2.2.1</span> Создание собственного репозитория с помощью утилит {#создание-собственного-репозитория-с-помощью-утилит}
 
--   Будем использовать утилиты командной строки для работы с github (см. [github: утилиты командной строки]({{< relref "2021-08-04-github-command-line-utilities" >}})).
+-   Будем использовать утилиты командной строки для работы с github (см. [github: утилиты командной строки]({{% relref "2021-08-04-github-command-line-utilities" %}})).
 -   Создадим свой репозиторий для конфигурационных файлов на основе шаблона:
     ```shell
     gh repo create dotfiles --template="yamadharma/dotfiles-template" --private

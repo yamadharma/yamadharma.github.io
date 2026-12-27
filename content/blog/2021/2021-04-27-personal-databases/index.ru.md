@@ -36,7 +36,7 @@ slug: "personal-databases"
 Список таких баз крайне разнообразен:
 
 -   базы паролей;
--   базы заметок (Zettelkasten, см. [Метод Zettelkasten]({{< relref "2021-02-18-zettelkasten-method" >}}));
+-   базы заметок (Zettelkasten, см. [Метод Zettelkasten]({{% relref "2021-02-18-zettelkasten-method" %}}));
 -   базы документов.
 
 
@@ -45,22 +45,22 @@ slug: "personal-databases"
 
 ### <span class="section-num">3.1</span> Базы паролей {#базы-паролей}
 
--   pass (см. [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}}));
+-   pass (см. [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}}));
 -   KeePassXC.
 
 
 ### <span class="section-num">3.2</span> Адресная книга {#адресная-книга}
 
--   [Vdirsyncer. Синхронизация адресной книги и календаря]({{< relref "2021-09-12-vdirsyncer-synchronizing-address-book-calendar" >}})
+-   [Vdirsyncer. Синхронизация адресной книги и календаря]({{% relref "2021-09-12-vdirsyncer-synchronizing-address-book-calendar" %}})
 
 
 ### <span class="section-num">3.3</span> Календарь {#календарь}
 
--   [Vdirsyncer. Синхронизация адресной книги и календаря]({{< relref "2021-09-12-vdirsyncer-synchronizing-address-book-calendar" >}})
+-   [Vdirsyncer. Синхронизация адресной книги и календаря]({{% relref "2021-09-12-vdirsyncer-synchronizing-address-book-calendar" %}})
 
 
 ### <span class="section-num">3.4</span> Заметки {#заметки}
 
--   [Миграция с Evernote]({{< relref "2021-11-25-migration-from-evernote" >}})
--   [Org-roam]({{< relref "2022-11-23-org-roam" >}})
--   [Emacs. Персональная база знаний]({{< relref "2023-11-07-emacs-personal-knowledge-base" >}})
+-   [Миграция с Evernote]({{% relref "2021-11-25-migration-from-evernote" %}})
+-   [Org-roam]({{% relref "2022-11-23-org-roam" %}})
+-   [Emacs. Персональная база знаний]({{% relref "2023-11-07-emacs-personal-knowledge-base" %}})

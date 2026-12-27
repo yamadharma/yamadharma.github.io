@@ -25,7 +25,7 @@ slug: "mdpi-publishing-house"
 
 ## <span class="section-num">2</span> Научные журналы {#научные-журналы}
 
--   [Журнал Mathematics]({{< relref "2021-07-15-journal-mathematics" >}})
+-   [Журнал Mathematics]({{% relref "2021-07-15-journal-mathematics" %}})
 
 
 ## <span class="section-num">3</span> Особенности {#особенности}

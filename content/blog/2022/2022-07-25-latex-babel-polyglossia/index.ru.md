@@ -21,7 +21,7 @@ slug: "latex-babel-polyglossia"
 -   _polyglossia_ была создана для замены _babel_ для LuaLaTeX и XeLaTeX, поскольку _babel_ не поддерживал UTF-8.
 -   С 2013 года _babel_ поддерживает кодировку UTF-8.
 -   Пакеты примерно эквивалентны друг другу.
--   _pandoc_ (см. [Pandoc]({{< relref "2021-08-28-pandoc" >}})) в 2021 году перевёл latex-шаблон с _polyglossia_ на _babel_ (<https://github.com/jgm/pandoc/commit/dd7b83ac9111b63786c1042c4849d7cea79c668b>).
+-   _pandoc_ (см. [Pandoc]({{% relref "2021-08-28-pandoc" %}})) в 2021 году перевёл latex-шаблон с _polyglossia_ на _babel_ (<https://github.com/jgm/pandoc/commit/dd7b83ac9111b63786c1042c4849d7cea79c668b>).
 
 
 ### <span class="section-num">1.1</span> Polyglossia {#polyglossia}

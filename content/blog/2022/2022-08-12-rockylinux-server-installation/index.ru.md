@@ -21,7 +21,7 @@ slug: "rockylinux-server-installation"
 
 ### <span class="section-num">1.1</span> Rocky Linux {#rocky-linux}
 
--   Rocky Linux --- сборка RedHat Linux, пришедший на смену Centos (см. [Замена Centos]({{< relref "2021-05-25-replacing-centos" >}})).
+-   Rocky Linux --- сборка RedHat Linux, пришедший на смену Centos (см. [Замена Centos]({{% relref "2021-05-25-replacing-centos" %}})).
 -   Сайт: <https://rockylinux.org/>.
 -   Образы:
     -   <https://rockylinux.org/download>;
@@ -30,7 +30,7 @@ slug: "rockylinux-server-installation"
 
 ### <span class="section-num">1.2</span> Alma Linux {#alma-linux}
 
--   Альтернативная сборка RedHat Linux (см. [Замена Centos]({{< relref "2021-05-25-replacing-centos" >}})).
+-   Альтернативная сборка RedHat Linux (см. [Замена Centos]({{% relref "2021-05-25-replacing-centos" %}})).
 -   Сайт:	<https://almalinux.org/>
 
 
@@ -91,7 +91,7 @@ slug: "rockylinux-server-installation"
 
 ## <span class="section-num">2</span> Установка образа {#установка-образа}
 
--   [Proxmox. Установка Rocky Linux]({{< relref "2025-06-22--proxmox-install-rocky-linux" >}})
+-   [Proxmox. Установка Rocky Linux]({{% relref "2025-06-22--proxmox-install-rocky-linux" %}})
 
 
 ## <span class="section-num">3</span> После установки {#после-установки}
@@ -244,7 +244,7 @@ slug: "rockylinux-server-installation"
     dnf -y install fail2ban
     ```
 
--   Следует сконфигурировать (см. [fail2ban. Основные настройки]({{< relref "2023-10-30-fail2ban-basic-settings" >}})) и запустить:
+-   Следует сконфигурировать (см. [fail2ban. Основные настройки]({{% relref "2023-10-30-fail2ban-basic-settings" %}})) и запустить:
     ```shell
     systemctl enable --now fail2ban.service
     ```
@@ -259,7 +259,7 @@ slug: "rockylinux-server-installation"
 
 #### <span class="section-num">3.10.1</span> Автоматическое обновление {#автоматическое-обновление}
 
--   При необходимости можно использовать автоматическое обновление (см. [Автообновление систем на базе деривативов RedHat]({{< relref "2022-09-25-redhat-based-systems-auto-update" >}})).
+-   При необходимости можно использовать автоматическое обновление (см. [Автообновление систем на базе деривативов RedHat]({{% relref "2022-09-25-redhat-based-systems-auto-update" %}})).
 -   Установка программного обеспечения:
     ```shell
     sudo dnf -y install dnf-automatic
@@ -438,8 +438,8 @@ slug: "rockylinux-server-installation"
 
 ### <span class="section-num">4.7</span> DNS сервера {#dns-сервера}
 
--   [DNS. PowerDNS Recursor]({{< relref "2023-05-23-dns-powerdns-recursor" >}})
--   [DNS. Bind]({{< relref "2023-09-19-dns-bind" >}})
+-   [DNS. PowerDNS Recursor]({{% relref "2023-05-23-dns-powerdns-recursor" %}})
+-   [DNS. Bind]({{% relref "2023-09-19-dns-bind" %}})
 
 
 ### <span class="section-num">4.8</span> Контроль версий {#контроль-версий}
@@ -474,7 +474,7 @@ slug: "rockylinux-server-installation"
 
 #### <span class="section-num">4.10.1</span> podman {#podman}
 
--   [Контейнеры. podman]({{< relref "2024-12-04-containers-podman" >}})
+-   [Контейнеры. podman]({{% relref "2024-12-04-containers-podman" %}})
 
 
 #### <span class="section-num">4.10.2</span> docker {#docker}

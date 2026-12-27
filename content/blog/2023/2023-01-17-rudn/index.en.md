@@ -30,7 +30,7 @@ slug: "rudn"
 
 ### <span class="section-num">2.1</span> Affiliation {#affiliation}
 
--   [RUDN University affiliation]({{< relref "2023-04-27-rudn-affiliation" >}})
+-   [RUDN University affiliation]({{% relref "2023-04-27-rudn-affiliation" %}})
 
 
 ## <span class="section-num">3</span> History {#history}

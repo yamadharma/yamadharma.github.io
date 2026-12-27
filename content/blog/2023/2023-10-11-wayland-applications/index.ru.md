@@ -21,7 +21,7 @@ slug: "wayland-applications"
 
 ### <span class="section-num">1.1</span> Просмотр изображений {#просмотр-изображений}
 
--   [Wayland. Просмотрщик изображений Swayimg]({{< relref "2024-05-01-wayland-swayimg-image-viewer" >}})
+-   [Wayland. Просмотрщик изображений Swayimg]({{% relref "2024-05-01-wayland-swayimg-image-viewer" %}})
     -   Легковесный просмотрщик изображений.
     -   Управляется с клавиатуры.
     -   По умолчанию раскладка клавиатуры vi-подобная.
@@ -29,7 +29,7 @@ slug: "wayland-applications"
 
 ### <span class="section-num">1.2</span> Снимки экрана {#снимки-экрана}
 
--   [Sway. Скриншоты]({{< relref "2023-11-05-sway-screenshots" >}})
+-   [Sway. Скриншоты]({{% relref "2023-11-05-sway-screenshots" %}})
 
 
 ### <span class="section-num">1.3</span> Видеозапись экрана (скринкаст) {#видеозапись-экрана--скринкаст}
@@ -93,7 +93,7 @@ wf-recorder --audio -f $(date +%Y-%m-%d_%H-%M-%S).mkv -c h264_vaapi -d /dev/dri/
 -   Swaybar
     -   Sway поддерживает свою строку состояний `sway-bar`. Удобное и минималистическое приложение. Однако, удручает, что иконки в трее не активны.
 -   Waybar
-    -   [Wayland. Панель Waybar]({{< relref "2024-11-21-wayland-waybar" >}})
+    -   [Wayland. Панель Waybar]({{% relref "2024-11-21-wayland-waybar" %}})
 
 
 ### <span class="section-num">1.5</span> Уведомления {#уведомления}
@@ -308,7 +308,7 @@ $ wl-paste --list-types | wl-copy
 
 1.  Установка
 
-    -   Gentoo, оверлей `guru` (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+    -   Gentoo, оверлей `guru` (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
         ```shell
         emerge gui-apps/showmethekey
         ```

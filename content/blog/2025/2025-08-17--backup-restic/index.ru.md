@@ -49,7 +49,7 @@ sudo dnf install restic
 ## <span class="section-num">3</span> Сохранение пароля репозитория restic в `pass` {#сохранение-пароля-репозитория-restic-в-pass}
 
 -   Для безопасности будем хранить пароль в pass.
--   [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}})
+-   [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}})
 
 
 ### <span class="section-num">3.1</span> Пароль репозитория {#пароль-репозитория}

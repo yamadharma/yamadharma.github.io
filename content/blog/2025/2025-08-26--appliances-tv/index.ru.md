@@ -38,7 +38,7 @@ slug: "appliances-tv"
 ### <span class="section-num">1.2</span> Haisens {#haisens}
 
 -   Сайт: <https://ru.hisense.com/>
--   Smart OS: VIDAA (см. [SmartTV. Операционные системы]({{< relref "2023-05-14-smarttv-operating-systems" >}}))
+-   Smart OS: VIDAA (см. [SmartTV. Операционные системы]({{% relref "2023-05-14-smarttv-operating-systems" %}}))
 
 
 #### <span class="section-num">1.2.1</span> Модели {#модели}

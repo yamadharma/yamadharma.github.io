@@ -48,17 +48,17 @@ slug: "btrfs-file-system"
 
 ## <span class="section-num">3</span> Разное {#разное}
 
--   [Перенос Linux на btrfs]({{< relref "2021-05-21-installing-linux-btrfs" >}})
--   [Подтома btrfs]({{< relref "2021-08-27-btrfs-subvolumes" >}})
--   [btrfs. Контрольные суммы]({{< relref "2024-02-19-btrfs-checksumming" >}})
+-   [Перенос Linux на btrfs]({{% relref "2021-05-21-installing-linux-btrfs" %}})
+-   [Подтома btrfs]({{% relref "2021-08-27-btrfs-subvolumes" %}})
+-   [btrfs. Контрольные суммы]({{% relref "2024-02-19-btrfs-checksumming" %}})
 
 
 ## <span class="section-num">4</span> Обслуживание btrfs {#обслуживание-btrfs}
 
--   [Обслуживание btrfs]({{< relref "2021-09-23-btrfs-maintenence" >}})
--   [Дедупликация файловой системы btrfs]({{< relref "2022-05-26-deduplication-btrfs-filesystem" >}})
--   [Восстановление btrfs]({{< relref "2023-07-21-btrfs-recovery" >}})
--   [btrfs. Работа со снепшотами]({{< relref "2026-09-19--btrfs-snapshots" >}})
+-   [Обслуживание btrfs]({{% relref "2021-09-23-btrfs-maintenence" %}})
+-   [Дедупликация файловой системы btrfs]({{% relref "2022-05-26-deduplication-btrfs-filesystem" %}})
+-   [Восстановление btrfs]({{% relref "2023-07-21-btrfs-recovery" %}})
+-   [btrfs. Работа со снепшотами]({{% relref "2026-09-19--btrfs-snapshots" %}})
 
 
 ## <span class="section-num">5</span> Необходимое программное обеспечение {#необходимое-программное-обеспечение}

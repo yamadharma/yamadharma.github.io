@@ -18,8 +18,8 @@ Proxmox. Установка Windows.
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   Устанавливается виртуальная машина Windows на kvm (см. [Windows. Установка в kvm]({{< relref "2024-05-29-windows-install-kvm" >}}))
--   В качестве реализации управления виртуальными машинами используется Proxmox (см. [Linux. Дистрибутив Proxmox]({{< relref "2024-06-04-linux-proxmox-distribution" >}}))
+-   Устанавливается виртуальная машина Windows на kvm (см. [Windows. Установка в kvm]({{% relref "2024-05-29-windows-install-kvm" %}}))
+-   В качестве реализации управления виртуальными машинами используется Proxmox (см. [Linux. Дистрибутив Proxmox]({{% relref "2024-06-04-linux-proxmox-distribution" %}}))
 -   Информация:
     -   <https://pve.proxmox.com/wiki/Windows_2022_guest_best_practices>
     -   <https://pve.proxmox.com/wiki/Windows_10_guest_best_practices>
@@ -49,7 +49,7 @@ Proxmox. Установка Windows.
     ```shell
     qm set 200 --ostype win10
     ```
--   Подключим QEMU Guest Agent (см. [KVM. QEMU Guest Agent]({{< relref "2024-09-05-kvm-qemu-guest-agent" >}})):
+-   Подключим QEMU Guest Agent (см. [KVM. QEMU Guest Agent]({{% relref "2024-09-05-kvm-qemu-guest-agent" %}})):
     ```shell
     qm set 200 --agent enabled=1,fstrim_cloned_disks=1
     ```
@@ -89,7 +89,7 @@ Proxmox. Установка Windows.
     qm set 200 --tablet 1
     ```
 -   После этого запускаем установку из графического окружения.
--   [Windows. Установка в kvm]({{< relref "2024-05-29-windows-install-kvm" >}})
+-   [Windows. Установка в kvm]({{% relref "2024-05-29-windows-install-kvm" %}})
 -   Можно установить EFI:
     ```shell
     qm set 200 --bios ovmf

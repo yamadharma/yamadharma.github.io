@@ -21,7 +21,7 @@ slug: "books-culture"
 
 ### <span class="section-num">1.1</span> 2021 {#2021}
 
--   <span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 19:49] </span></span> [Чёрт И. - Анатомия шоу-бизнеса]({{< relref "2021-01-10-chert-anatomy-show-business" >}})
+-   <span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 19:49] </span></span> [Чёрт И. - Анатомия шоу-бизнеса]({{% relref "2021-01-10-chert-anatomy-show-business" %}})
 
 
 ## <span class="section-num">2</span> Темы {#темы}

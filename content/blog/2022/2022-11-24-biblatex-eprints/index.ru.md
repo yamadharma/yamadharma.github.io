@@ -30,7 +30,7 @@ slug: "biblatex-eprints"
     archivePrefix = "arXiv",
     eprint        = "hep-th/0707.3168",
     ```
--   В _biblatex_ используются другие названия полей (см. [bibtex vs biblatex]({{< relref "2022-09-11-bibtex-biblatex" >}})):
+-   В _biblatex_ используются другие названия полей (см. [bibtex vs biblatex]({{% relref "2022-09-11-bibtex-biblatex" %}})):
 
     <div class="table-caption">
       <span class="table-number">&#1058;&#1072;&#1073;&#1083;&#1080;&#1094;&#1072; 1:</span>

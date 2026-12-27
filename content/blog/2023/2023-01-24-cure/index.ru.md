@@ -18,7 +18,7 @@ slug: "cure"
 
 ## <span class="section-num">1</span> Где лечиться {#где-лечиться}
 
--   [Семейный доктор]({{< relref "2023-01-24-family-doctor" >}})
+-   [Семейный доктор]({{% relref "2023-01-24-family-doctor" %}})
 
 
 ## <span class="section-num">2</span> Препараты {#препараты}

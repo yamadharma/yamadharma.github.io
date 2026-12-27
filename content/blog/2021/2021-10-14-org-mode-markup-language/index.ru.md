@@ -40,7 +40,7 @@ slug: "org-mode-markup-language"
 
 ### <span class="section-num">1.2</span> Сноски {#сноски}
 
--   [Org-mode. Сноски]({{< relref "2026-04-01--org-mode-footnote" >}})
+-   [Org-mode. Сноски]({{% relref "2026-04-01--org-mode-footnote" %}})
 
 
 ## <span class="section-num">2</span> Заголовки разделов {#заголовки-разделов}

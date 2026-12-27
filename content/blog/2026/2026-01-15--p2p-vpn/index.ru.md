@@ -43,4 +43,4 @@ slug: "p2p-vpn"
 
 ### <span class="section-num">2.1</span> tinc {#tinc}
 
--   [Пиринговые VPN. tinc]({{< relref "2026-01-15--p2p-vpn-tinc" >}})
+-   [Пиринговые VPN. tinc]({{% relref "2026-01-15--p2p-vpn-tinc" %}})

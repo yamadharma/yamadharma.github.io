@@ -9,7 +9,7 @@ draft: false
 slug: "emacs-languagetool-support"
 ---
 
-Реализация для _Emacs_ интерфейса к _LanguageTool_ (см. [LanguageTool]({{< relref "2022-05-19-languagetool" >}})).
+Реализация для _Emacs_ интерфейса к _LanguageTool_ (см. [LanguageTool]({{% relref "2022-05-19-languagetool" %}})).
 
 <!--more-->
 

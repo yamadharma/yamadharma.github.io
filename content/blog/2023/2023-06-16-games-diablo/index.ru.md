@@ -30,7 +30,7 @@ slug: "games-diablo"
 
 ### <span class="section-num">2.2</span> Diablo II (2000) {#diablo-ii--2000}
 
--   [Игры. Diablo II]({{< relref "2023-06-16-games-diablo2" >}})
+-   [Игры. Diablo II]({{% relref "2023-06-16-games-diablo2" %}})
 
 
 ### <span class="section-num">2.3</span> Diablo III (2012) {#diablo-iii--2012}

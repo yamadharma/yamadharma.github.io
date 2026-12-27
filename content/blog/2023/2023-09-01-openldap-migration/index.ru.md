@@ -21,12 +21,12 @@ slug: "openldap-migration"
 
 ### <span class="section-num">1.1</span> Установка сервера {#установка-сервера}
 
--   [Rocky Linux. Установка сервера]({{< relref "2022-08-12-rockylinux-server-installation" >}})
+-   [Rocky Linux. Установка сервера]({{% relref "2022-08-12-rockylinux-server-installation" %}})
 
 
 ### <span class="section-num">1.2</span> Установка Openldap {#установка-openldap}
 
--   [Настройка Openldap]({{< relref "2023-09-02-configure-openldap-rocky-linux" >}})
+-   [Настройка Openldap]({{% relref "2023-09-02-configure-openldap-rocky-linux" %}})
 
 
 ## <span class="section-num">2</span> Дополнительная информация {#дополнительная-информация}

@@ -132,7 +132,7 @@ select!(df, :α, :β, :result)
 
 ## <span class="section-num">9</span> Интеграция с Literate.jl {#интеграция-с-literate-dot-jl}
 
--   [Julia. Литературное программирование]({{< relref "2025-05-12--julia-literate-programming" >}})
+-   [Julia. Литературное программирование]({{% relref "2025-05-12--julia-literate-programming" %}})
 
 <!--listend-->
 

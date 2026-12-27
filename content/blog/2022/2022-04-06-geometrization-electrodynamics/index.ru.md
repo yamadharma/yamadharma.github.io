@@ -19,8 +19,8 @@ projects: ["geometrization"]
 
 ## <span class="section-num">1</span> Геометризация электродинамики {#геометризация-электродинамики}
 
--   [Уравнения Максвелла. Дифференциальные формы]({{< relref "2022-03-24-maxwell-equations-differential-forms" >}})
--   [Тензор проницаемостей для локального линейного случая]({{< relref "2022-09-20-local-linear-case-constitutive-tensor" >}})
+-   [Уравнения Максвелла. Дифференциальные формы]({{% relref "2022-03-24-maxwell-equations-differential-forms" %}})
+-   [Тензор проницаемостей для локального линейного случая]({{% relref "2022-09-20-local-linear-case-constitutive-tensor" %}})
 
 
 ## <span class="section-num">2</span> Статьи по геометризации электродинамики {#статьи-по-геометризации-электродинамики}
@@ -28,14 +28,14 @@ projects: ["geometrization"]
 
 ### <span class="section-num">2.1</span> Структура уравнений Максвелла {#структура-уравнений-максвелла}
 
--   [Тамм, И. Е. (1924) Электродинамика анизотропной среды в специальной теории относительности]({{< relref "2026-10-18--tamm_1924_electrodynamics-anisotropic-medium_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>; <a href="#citeproc_bib_item_2">2</a>]
--   [Тамм, И. Е. (1925) Кристаллооптика теории относительности в связи с геометрией биквадратичной формы]({{< relref "2026-10-18--tamm_1925_crystal-optics-theory-relativity_ru" >}}) [<a href="#citeproc_bib_item_3">3</a>; <a href="#citeproc_bib_item_4">4</a>]
--   [Мандельштам, Л. И. &amp; Тамм, И. Е. (1925) Электродинамика анизотропных сред в специальной теории относительности]({{< relref "2026-11-01--tamm-mandelstam_1925_elektrodynamik-anisotropen-medien_ru" >}}) [<a href="#citeproc_bib_item_5">5</a>; <a href="#citeproc_bib_item_6">6</a>]
+-   [Тамм, И. Е. (1924) Электродинамика анизотропной среды в специальной теории относительности]({{% relref "2026-10-18--tamm_1924_electrodynamics-anisotropic-medium_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>; <a href="#citeproc_bib_item_2">2</a>]
+-   [Тамм, И. Е. (1925) Кристаллооптика теории относительности в связи с геометрией биквадратичной формы]({{% relref "2026-10-18--tamm_1925_crystal-optics-theory-relativity_ru" %}}) [<a href="#citeproc_bib_item_3">3</a>; <a href="#citeproc_bib_item_4">4</a>]
+-   [Мандельштам, Л. И. &amp; Тамм, И. Е. (1925) Электродинамика анизотропных сред в специальной теории относительности]({{% relref "2026-11-01--tamm-mandelstam_1925_elektrodynamik-anisotropen-medien_ru" %}}) [<a href="#citeproc_bib_item_5">5</a>; <a href="#citeproc_bib_item_6">6</a>]
 
 
 ### <span class="section-num">2.2</span> Разные подходы {#разные-подходы}
 
--   [Lindgren, J. et al. (2025) Electromagnetism as a purely geometric theory]({{< relref "2025-04-11--lindgren_2025_electromagnetism-purely-geometric_en" >}}) [<a href="#citeproc_bib_item_7">7</a>]
+-   [Lindgren, J. et al. (2025) Electromagnetism as a purely geometric theory]({{% relref "2025-04-11--lindgren_2025_electromagnetism-purely-geometric_en" %}}) [<a href="#citeproc_bib_item_7">7</a>]
 
 
 ## <span class="section-num">3</span> Библиография {#библиография}

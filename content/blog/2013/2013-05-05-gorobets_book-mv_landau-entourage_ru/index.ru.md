@@ -19,9 +19,9 @@ slug: "gorobets_book-mv_landau-entourage_ru"
 ## <span class="section-num">1</span> Тома {#тома}
 
 -   Книга содержит 3 тома.
-    -   [Горобец, Б. С. (2008): Круг Ландау Жизнь гения]({{< relref "2023-10-08-gorobets_book_landau-entourage_vol1_ru" >}}) [<a href="#citeproc_bib_item_2">2</a>]
-    -   [Горобец, Б. С. (2008): Круг Ландау Физика войны и мира]({{< relref "2023-10-08-gorobets_book_landau-entourage_vol2_ru" >}}) [<a href="#citeproc_bib_item_3">3</a>]
-    -   [Горобец, Б. С. (2009): Круг Ландау Круг Ландау и Лифшица]({{< relref "2023-10-08-gorobets_book_landau-entourage_vol3_ru" >}}) [<a href="#citeproc_bib_item_4">4</a>]
+    -   [Горобец, Б. С. (2008): Круг Ландау Жизнь гения]({{% relref "2023-10-08-gorobets_book_landau-entourage_vol1_ru" %}}) [<a href="#citeproc_bib_item_2">2</a>]
+    -   [Горобец, Б. С. (2008): Круг Ландау Физика войны и мира]({{% relref "2023-10-08-gorobets_book_landau-entourage_vol2_ru" %}}) [<a href="#citeproc_bib_item_3">3</a>]
+    -   [Горобец, Б. С. (2009): Круг Ландау Круг Ландау и Лифшица]({{% relref "2023-10-08-gorobets_book_landau-entourage_vol3_ru" %}}) [<a href="#citeproc_bib_item_4">4</a>]
 
 
 ## <span class="section-num">2</span> Резюме {#резюме}

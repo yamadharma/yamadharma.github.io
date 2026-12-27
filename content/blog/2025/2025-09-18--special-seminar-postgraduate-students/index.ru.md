@@ -66,9 +66,9 @@ slug: "special-seminar-postgraduate-students"
 
 ## <span class="section-num">6</span> Материалы для занятий {#материалы-для-занятий}
 
--   [Поступление в аспирантуру студентов]({{< relref "2021-02-07-admission-postgraduate-students" >}})
--   [Учебная траектория аспиранта]({{< relref "2024-06-02-educational-track-postgraduate" >}})
--   [Аспиранты. РУДН. Итоговая аттестация]({{< relref "2025-06-13--postgraduate-students-final-certification" >}})
+-   [Поступление в аспирантуру студентов]({{% relref "2021-02-07-admission-postgraduate-students" %}})
+-   [Учебная траектория аспиранта]({{% relref "2024-06-02-educational-track-postgraduate" %}})
+-   [Аспиранты. РУДН. Итоговая аттестация]({{% relref "2025-06-13--postgraduate-students-final-certification" %}})
 
 
 ## <span class="section-num">7</span> Материалы {#материалы}

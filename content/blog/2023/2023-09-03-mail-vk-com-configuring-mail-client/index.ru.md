@@ -19,7 +19,7 @@ slug: "mail-vk-com-configuring-mail-client"
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
 -   Сайт: <https://vk.mail.ru/>
--   Сделан на основе сервиса почты _mail.ru_ (см. [Почта. Mail.ru. Настройка почтового клиента]({{< relref "2021-07-04-mail-mail-ru-configuring-mail-client" >}})).
+-   Сделан на основе сервиса почты _mail.ru_ (см. [Почта. Mail.ru. Настройка почтового клиента]({{% relref "2021-07-04-mail-mail-ru-configuring-mail-client" %}})).
 -   Используются локализованные названия для папок IMAP.
 -   Папки почты по умолчанию:
     -   `INBOX`;

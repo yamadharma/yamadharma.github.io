@@ -18,7 +18,7 @@ slug: "books-science-writing"
 
 ## <span class="section-num">1</span> Рекомендации по научному письму {#рекомендации-по-научному-письму}
 
--   [Анучин, А. С. et al. (2022) Написание и оформление научных публикаций]({{< relref "2025-02-04--anuchin_book_writing-design-scientific-publications_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Анучин, А. С. et al. (2022) Написание и оформление научных публикаций]({{% relref "2025-02-04--anuchin_book_writing-design-scientific-publications_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ## <span class="section-num">2</span> Статьи {#статьи}
@@ -26,7 +26,7 @@ slug: "books-science-writing"
 
 ### <span class="section-num">2.1</span> Элементы статьи {#элементы-статьи}
 
--   [Gibson, B. F. (2011) Editorial: Structured abstracts: A key to enhanced information transfer]({{< relref "2025-02-22--gibson_2011_structured-abstracts_en" >}}) [<a href="#citeproc_bib_item_2">2</a>]
+-   [Gibson, B. F. (2011) Editorial: Structured abstracts: A key to enhanced information transfer]({{% relref "2025-02-22--gibson_2011_structured-abstracts_en" %}}) [<a href="#citeproc_bib_item_2">2</a>]
 
 
 ## <span class="section-num">3</span> Библиография {#библиография}

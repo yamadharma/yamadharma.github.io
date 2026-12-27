@@ -139,7 +139,7 @@ slug: "fish-shell"
 
 ## <span class="section-num">6</span> Менеджеры плагинов {#менеджеры-плагинов}
 
--   [Fish. Полезные плагины]({{< relref "2025-02-14--fish-useful-plugins" >}})
+-   [Fish. Полезные плагины]({{% relref "2025-02-14--fish-useful-plugins" %}})
 
 
 ### <span class="section-num">6.1</span> Oh My Fish {#oh-my-fish}
@@ -150,7 +150,7 @@ slug: "fish-shell"
 
 ### <span class="section-num">6.2</span> Fisher {#fisher}
 
--   [Fish. Менеджер плагинов Fisher]({{< relref "2025-02-14--fish-plugin-manager-fisher" >}})
+-   [Fish. Менеджер плагинов Fisher]({{% relref "2025-02-14--fish-plugin-manager-fisher" %}})
 -   Менеджер плагинов.
 -   Репозиторий: <https://github.com/jorgebucaran/fisher>
 

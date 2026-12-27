@@ -34,7 +34,7 @@ slug: "homm3-vcmi"
 
 ### <span class="section-num">2.2</span> Исполняемые файлы {#исполняемые-файлы}
 
--   Gentoo, репозиторий karma (см. [Gentoo. Репозиторий karma]({{< relref "2024-05-25-gentoo-karma-repository" >}})):
+-   Gentoo, репозиторий karma (см. [Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})):
 
 <!--listend-->
 

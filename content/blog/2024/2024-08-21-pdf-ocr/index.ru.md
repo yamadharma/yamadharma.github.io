@@ -21,7 +21,7 @@ slug: "pdf-ocr"
 
 ### <span class="section-num">1.1</span> OCRmyPDF {#ocrmypdf}
 
--   [Распознавание pdf. OCRmyPDF]({{< relref "2024-06-07-pdf-ocr-ocrmypdf" >}})
+-   [Распознавание pdf. OCRmyPDF]({{% relref "2024-06-07-pdf-ocr-ocrmypdf" %}})
 -   Репозиторий: <https://github.com/ocrmypdf/OCRmyPDF>
 -   Сайт: <https://ocrmypdf.readthedocs.io/>
 

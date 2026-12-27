@@ -38,4 +38,4 @@ slug: "surrogate-modeling"
 
 ## <span class="section-num">2</span> Машинное обучение {#машинное-обучение}
 
--   [Data Science и научное мышление]({{< relref "2020-10-13-data-science-scientific-thinking" >}})
+-   [Data Science и научное мышление]({{% relref "2020-10-13-data-science-scientific-thinking" %}})

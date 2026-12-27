@@ -18,6 +18,6 @@ slug: "file-deduplication-linux"
 
 ## <span class="section-num">1</span> `jdupes` {#jdupes}
 
--   [Дедупликация файлов. jdupes]({{< relref "2024-02-23-file-deduplication-jdupes" >}})
+-   [Дедупликация файлов. jdupes]({{% relref "2024-02-23-file-deduplication-jdupes" %}})
 -   Форк `fdupes`.
 -   Включает поддержку дедупликации BTRFS.

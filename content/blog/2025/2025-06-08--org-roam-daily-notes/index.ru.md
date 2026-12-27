@@ -137,7 +137,7 @@ Org-roam. Daily notes.
 
 ### <span class="section-num">6.3</span> Подход с тремя типами заметок {#подход-с-тремя-типами-заметок}
 
--   Можно адаптировать классическую систему Zettelkasten (см. [Метод Zettelkasten]({{< relref "2021-02-18-zettelkasten-method" >}})):
+-   Можно адаптировать классическую систему Zettelkasten (см. [Метод Zettelkasten]({{% relref "2021-02-18-zettelkasten-method" %}})):
     -   Fleeting notes (быстрые заметки) --- неструктурированные мысли, которые приходят в голову
     -   Literature notes --- заметки во время чтения или потребления контента
     -   Permanent notes --- всё остальное: идеи, факты, статьи, дневниковые записи

@@ -18,10 +18,10 @@ slug: "computer-science"
 
 ## <span class="section-num">1</span> Железо {#железо}
 
--   [Процессор Apple M1]({{< relref "2021-02-08-chip-apple-m1" >}})
+-   [Процессор Apple M1]({{% relref "2021-02-08-chip-apple-m1" %}})
 
 
 ## <span class="section-num">2</span> Разное {#разное}
 
--   [Системное администрирование]({{< relref "2021-04-10-system-administration" >}})
--   [Научное программирование]({{< relref "2021-08-26-scientific-programming" >}})
+-   [Системное администрирование]({{% relref "2021-04-10-system-administration" %}})
+-   [Научное программирование]({{% relref "2021-08-26-scientific-programming" %}})

@@ -49,7 +49,7 @@ Ansible. Графический интерфейс Semaphore UI.
 #### <span class="section-num">2.1.2</span> База данных {#база-данных}
 
 -   Предварительно следует установить необходимую базу данных, например, postgres.
--   [PostgreSQL. Установка]({{< relref "2025-12-11--postgresql-install" >}})
+-   [PostgreSQL. Установка]({{% relref "2025-12-11--postgresql-install" %}})
 
 
 #### <span class="section-num">2.1.3</span> Установка пакета {#установка-пакета}

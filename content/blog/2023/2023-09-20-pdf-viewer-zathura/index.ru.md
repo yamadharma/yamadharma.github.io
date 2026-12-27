@@ -370,7 +370,7 @@ Zathura --- программа просмотра pdf-файлов.
 
 ### <span class="section-num">3.1</span> Установка как приложения по умолчанию {#установка-как-приложения-по-умолчанию}
 
--   Приложение по умолчанию устанавливается с помощью _xdg-utils_ (см. [XDG. Приложения MIME]({{< relref "2023-04-02-xdg-mime-applications" >}})):
+-   Приложение по умолчанию устанавливается с помощью _xdg-utils_ (см. [XDG. Приложения MIME]({{% relref "2023-04-02-xdg-mime-applications" %}})):
     ```shell
     xdg-mime default org.pwmt.zathura.desktop application/pdf
     xdg-mime default org.pwmt.zathura.desktop image/vnd.djvu+multipage
@@ -454,7 +454,7 @@ map [fullscreen] f toggle_fullscreen
 
 ### <span class="section-num">4.3</span> Буфер обмена {#буфер-обмена}
 
--   Устанавливаем режим, при котором выделение мышью копируется в буфер обмена, а не в _x11 primary selection_ (см. [Буфер обмена]({{< relref "2025-03-11--clipboard" >}})).
+-   Устанавливаем режим, при котором выделение мышью копируется в буфер обмена, а не в _x11 primary selection_ (см. [Буфер обмена]({{% relref "2025-03-11--clipboard" %}})).
     ```conf-unix
     ## Enable copy to clipboard when selecting text with mouse
     set selection-clipboard clipboard

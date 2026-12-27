@@ -65,4 +65,4 @@ Emacs. Пакет tab-line.
 
 -   Репозиторий: <https://github.com/thread314/intuitive-tab-line-mode>
 -   Добавляет более интуитивное управление табами.
--   [Emacs. tab-line. Пакет intuitive-tab-line-mode]({{< relref "2025-10-16--emacs-intuitive-tab-line-mode" >}})
+-   [Emacs. tab-line. Пакет intuitive-tab-line-mode]({{% relref "2025-10-16--emacs-intuitive-tab-line-mode" %}})

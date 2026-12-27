@@ -24,9 +24,9 @@ slug: "video-kdenlive"
 
 ## <span class="section-num">2</span> Настройка редактора {#настройка-редактора}
 
--   [Видео. KDEnlive. Собственный профиль]({{< relref "2021-07-23-video-kdenlive-own-profile" >}})
+-   [Видео. KDEnlive. Собственный профиль]({{% relref "2021-07-23-video-kdenlive-own-profile" %}})
 
 
 ## <span class="section-num">3</span> Обработка видео {#обработка-видео}
 
--   [Видео. KDEnlive. Создание intro и outro]({{< relref "2021-07-23-video-kdenlive-creation-intro-outro" >}})
+-   [Видео. KDEnlive. Создание intro и outro]({{% relref "2021-07-23-video-kdenlive-creation-intro-outro" %}})

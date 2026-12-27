@@ -183,4 +183,4 @@ config ap group-name GROUP-NAME AP-NAME
 
 ## <span class="section-num">4</span> Обновление {#обновление}
 
--   [Контроллер Cisco WLC. Обновление программного обеспечения]({{< relref "2023-10-01-cisco-wlc-firmware-upgrade" >}})
+-   [Контроллер Cisco WLC. Обновление программного обеспечения]({{% relref "2023-10-01-cisco-wlc-firmware-upgrade" %}})

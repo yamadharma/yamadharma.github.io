@@ -21,14 +21,14 @@ slug: "books-scientific-administrative"
 
 ### <span class="section-num">1.1</span> Диссертационные советы {#диссертационные-советы}
 
--   [Аристер, Н. И. et al. (2011): Диссертационный менеджмент в вопросах и ответах]({{< relref "2023-12-10-arister_book_dissertation-management-q-a_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
--   [Аристер, Н. И., Резник, С. Д. (2011): Управление диссертационным советом Практическое пособие]({{< relref "2023-12-07-arister_book_dissertation-council-management_ru" >}}) [<a href="#citeproc_bib_item_2">2</a>]
+-   [Аристер, Н. И. et al. (2011): Диссертационный менеджмент в вопросах и ответах]({{% relref "2023-12-10-arister_book_dissertation-management-q-a_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Аристер, Н. И., Резник, С. Д. (2011): Управление диссертационным советом Практическое пособие]({{% relref "2023-12-07-arister_book_dissertation-council-management_ru" %}}) [<a href="#citeproc_bib_item_2">2</a>]
 
 
 ### <span class="section-num">1.2</span> Подготовка публикаций {#подготовка-публикаций}
 
--   [Кириллова, О. В. et al. (2017) Методические рекомендации по подготовке и оформлению научных статей в журналах, индексируемых в международных наукометрических базах данных]({{< relref "2024-08-23-kirillova_book_methodological-preparation-scientific-articles_ru" >}}) [<a href="#citeproc_bib_item_3">3</a>]
--   [Тихонова, Е. В. et al. (2023) Подготовка статьи к публикации в авторитетном журнале]({{< relref "2024-08-11-kirillova_book_preparing-article-publication_ru" >}}) [<a href="#citeproc_bib_item_4">4</a>]
+-   [Кириллова, О. В. et al. (2017) Методические рекомендации по подготовке и оформлению научных статей в журналах, индексируемых в международных наукометрических базах данных]({{% relref "2024-08-23-kirillova_book_methodological-preparation-scientific-articles_ru" %}}) [<a href="#citeproc_bib_item_3">3</a>]
+-   [Тихонова, Е. В. et al. (2023) Подготовка статьи к публикации в авторитетном журнале]({{% relref "2024-08-11-kirillova_book_preparing-article-publication_ru" %}}) [<a href="#citeproc_bib_item_4">4</a>]
 
 
 ## <span class="section-num">2</span> Библиография {#библиография}

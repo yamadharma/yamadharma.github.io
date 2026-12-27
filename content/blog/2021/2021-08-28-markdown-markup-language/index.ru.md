@@ -18,19 +18,19 @@ slug: "markdown-markup-language"
 
 ## <span class="section-num">1</span> Язык {#язык}
 
--   [Синтаксис языка Markdown]({{< relref "2020-12-08-markdown-syntax" >}})
--   [Синтаксис Markdown для генератора сайтов Hugo]({{< relref "2020-11-26-hugo-markdown" >}})
+-   [Синтаксис языка Markdown]({{% relref "2020-12-08-markdown-syntax" %}})
+-   [Синтаксис Markdown для генератора сайтов Hugo]({{% relref "2020-11-26-hugo-markdown" %}})
 
 
 ## <span class="section-num">2</span> Системы {#системы}
 
--   [Pandoc]({{< relref "2021-08-28-pandoc" >}})
--   [Система Quarto]({{< relref "2025-03-22--quarto-system" >}})
+-   [Pandoc]({{% relref "2021-08-28-pandoc" %}})
+-   [Система Quarto]({{% relref "2025-03-22--quarto-system" %}})
 
 
 ## <span class="section-num">3</span> Утилиты {#утилиты}
 
--   [Markdown. Утилита markitdown]({{< relref "2026-03-27--markdown-markitdown" >}})
+-   [Markdown. Утилита markitdown]({{% relref "2026-03-27--markdown-markitdown" %}})
 
 
 ## <span class="section-num">4</span> Ресурсы {#ресурсы}

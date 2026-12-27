@@ -62,7 +62,7 @@ slug: "research-mininet-stand-preparation"
     ```shell
     ssh -Y mininet@192.168.x.y
     ```
--   Настройте вход по ключу (см. [Ключи ssh]({{< relref "2022-02-17-ssh-keys" >}})):
+-   Настройте вход по ключу (см. [Ключи ssh]({{% relref "2022-02-17-ssh-keys" %}})):
     ```shell
     ssh-copy-id mininet@192.168.x.y
     ```

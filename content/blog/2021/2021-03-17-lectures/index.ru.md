@@ -15,5 +15,5 @@ slug: "lectures"
 
 {{< toc >}}
 
--   [Структура лекционного занятия]({{< relref "2021-03-17-lectures-structure" >}})
--   [Критериальное оценивание докладов]({{< relref "2020-12-08-criteria-assessment-presentation" >}})
+-   [Структура лекционного занятия]({{% relref "2021-03-17-lectures-structure" %}})
+-   [Критериальное оценивание докладов]({{% relref "2020-12-08-criteria-assessment-presentation" %}})

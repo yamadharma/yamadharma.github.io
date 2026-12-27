@@ -95,4 +95,4 @@ slug: "jujutsu-vcs"
 
 ## <span class="section-num">4</span> Соотнесение с git {#соотнесение-с-git}
 
--   [Сравнение Git и Jujutsu]({{< relref "2025-10-13--comparison-git-jujutsu" >}})
+-   [Сравнение Git и Jujutsu]({{% relref "2025-10-13--comparison-git-jujutsu" %}})

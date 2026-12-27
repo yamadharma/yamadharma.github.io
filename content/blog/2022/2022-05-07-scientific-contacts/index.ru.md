@@ -18,8 +18,8 @@ slug: "scientific-contacts"
 
 ## <span class="section-num">1</span> Контакты по научной работе {#контакты-по-научной-работе}
 
--   [Научные контакты. Горбунов Илья]({{< relref "2022-05-07-scientific-contacts-gorbunov-ilya" >}})
--   [Научные контакты. Соболевский Роберт]({{< relref "2022-06-20-scientific-contacts-sobolewski-robert" >}})
--   [Научные контакты. Блашке Давид]({{< relref "2022-06-20-scientific-contacts-blaschke-david" >}})
--   [Научные контакты. Кореньков Владимир Васильевич]({{< relref "2023-07-10-scientific-contacts-korenkov-vladimir-vasilievich" >}})
--   [Хачумов Вячеслав Михайлович]({{< relref "2024-07-04-khachumov-vyacheslav-mikhailovich" >}})
+-   [Научные контакты. Горбунов Илья]({{% relref "2022-05-07-scientific-contacts-gorbunov-ilya" %}})
+-   [Научные контакты. Соболевский Роберт]({{% relref "2022-06-20-scientific-contacts-sobolewski-robert" %}})
+-   [Научные контакты. Блашке Давид]({{% relref "2022-06-20-scientific-contacts-blaschke-david" %}})
+-   [Научные контакты. Кореньков Владимир Васильевич]({{% relref "2023-07-10-scientific-contacts-korenkov-vladimir-vasilievich" %}})
+-   [Хачумов Вячеслав Михайлович]({{% relref "2024-07-04-khachumov-vyacheslav-mikhailovich" %}})

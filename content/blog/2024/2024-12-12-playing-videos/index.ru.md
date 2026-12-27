@@ -29,7 +29,7 @@ slug: "playing-videos"
 
 ### <span class="section-num">1.2</span> Установка как приложение по умолчанию {#установка-как-приложение-по-умолчанию}
 
--   Можно установить mpv как просмотрщик по умолчанию (см. [XDG. Приложения MIME]({{< relref "2023-04-02-xdg-mime-applications" >}})).
+-   Можно установить mpv как просмотрщик по умолчанию (см. [XDG. Приложения MIME]({{% relref "2023-04-02-xdg-mime-applications" %}})).
 -   Проверим, какие ассоциации актуальны:
     ```shell
     cat /usr/share/applications/mpv.desktop | grep -i MimeType | cut -d "=" -f 2 | tr ';' '\n' | xargs -l1 xdg-mime query default

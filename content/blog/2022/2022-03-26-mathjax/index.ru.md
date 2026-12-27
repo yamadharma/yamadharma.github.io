@@ -9,7 +9,7 @@ draft: false
 slug: "mathjax"
 ---
 
-_MathJax_ есть библиотека JavaScript, отображающая математические обозначения в веб-броузерах с использованием разметки MathML, LaTeX (см. [Система TeX]({{< relref "2021-04-23-tex" >}})) и ASCIIMathML (см. [AsciiMath]({{< relref "2021-10-25-asciimath" >}})).
+_MathJax_ есть библиотека JavaScript, отображающая математические обозначения в веб-броузерах с использованием разметки MathML, LaTeX (см. [Система TeX]({{% relref "2021-04-23-tex" %}})) и ASCIIMathML (см. [AsciiMath]({{% relref "2021-10-25-asciimath" %}})).
 
 <!--more-->
 

@@ -18,7 +18,7 @@ slug: "preparing-documents-reading"
 
 ## <span class="section-num">1</span> Преобразование формата {#преобразование-формата}
 
--   [Преобразование djvu в pdf]({{< relref "2024-07-26-convert-djvu-pdf" >}})
+-   [Преобразование djvu в pdf]({{% relref "2024-07-26-convert-djvu-pdf" %}})
 
 
 ## <span class="section-num">2</span> Чистка документа {#чистка-документа}
@@ -68,7 +68,7 @@ slug: "preparing-documents-reading"
 
 ## <span class="section-num">3</span> Распознавание документа {#распознавание-документа}
 
--   [Распознавание pdf]({{< relref "2024-08-21-pdf-ocr" >}})
+-   [Распознавание pdf]({{% relref "2024-08-21-pdf-ocr" %}})
 
 
 ## <span class="section-num">4</span> Создание оглавления {#создание-оглавления}

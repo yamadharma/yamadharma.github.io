@@ -21,7 +21,7 @@ slug: "cataloging-books"
 
 ### <span class="section-num">1.1</span> Calibre {#calibre}
 
--   [Каталогизатор книг Calibre]({{< relref "2025-02-04--calibre-book-cataloger" >}})
+-   [Каталогизатор книг Calibre]({{% relref "2025-02-04--calibre-book-cataloger" %}})
 -   Операционные системы: GNU/Linux, Windows, macOS, BSD.
 -   При импорте книг, все файлы будут скопированы в каталог с базой (автор отказывается менять это решение).
 

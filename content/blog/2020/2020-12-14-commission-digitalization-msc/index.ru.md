@@ -25,9 +25,9 @@ slug: "commission-digitalization-msc"
 
 ### <span class="section-num">2.1</span> Магистратура "Data Science" {#магистратура-data-science}
 
--   Содержание программы по Data Science [Магистратура Data Science]({{< relref "2020-12-14-msc-data-science" >}})
+-   Содержание программы по Data Science [Магистратура Data Science]({{% relref "2020-12-14-msc-data-science" %}})
 
 
 ## <span class="section-num">3</span> Подготовка материалов для цифровой магистратуры {#подготовка-материалов-для-цифровой-магистратуры}
 
--   [Подготовка презентации к записи для edX]({{< relref "2021-04-14-preparing-presentations-records-edx" >}})
+-   [Подготовка презентации к записи для edX]({{% relref "2021-04-14-preparing-presentations-records-edx" %}})

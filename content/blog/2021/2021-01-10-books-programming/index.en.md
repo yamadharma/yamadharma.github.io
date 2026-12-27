@@ -27,7 +27,7 @@ List of books on programming.
 
 ## <span class="section-num">3</span> For beginners {#for-beginners}
 
--   [Kapanoglu, S. (2022): Street Coder. The rules to break and how to break them]({{< relref "2023-07-14-kapanoglu_book_street-coder_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Kapanoglu, S. (2022): Street Coder. The rules to break and how to break them]({{% relref "2023-07-14-kapanoglu_book_street-coder_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 ## Литература
 

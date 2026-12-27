@@ -35,23 +35,23 @@ slug: "introduction-scientific-programming"
 
 ### <span class="section-num">2.1</span> Язык разметки Markdown {#язык-разметки-markdown}
 
--   Синтаксис языка Markdown [Синтаксис языка Markdown]({{< relref "2020-12-08-markdown-syntax" >}}).
+-   Синтаксис языка Markdown [Синтаксис языка Markdown]({{% relref "2020-12-08-markdown-syntax" %}}).
 -   Использование `pandoc`.
 
 
 ### <span class="section-num">2.2</span> Система контроля версий Git {#система-контроля-версий-git}
 
--   Использование Git [Система контроля версий git]({{< relref "2020-12-07-git-cvs" >}}).
+-   Использование Git [Система контроля версий git]({{% relref "2020-12-07-git-cvs" %}}).
 
 
 ### <span class="section-num">2.3</span> Написание научных программ {#написание-научных-программ}
 
--   Языки научного программирования [Языки научного программирования]({{< relref "2020-10-30-scientific-programming-languages" >}}).
+-   Языки научного программирования [Языки научного программирования]({{% relref "2020-10-30-scientific-programming-languages" %}}).
 
 
 ## <span class="section-num">3</span> Лабораторные работы {#лабораторные-работы}
 
-Лабораторные работы составляются в соответствии с унифицированной структурой (см. [Структура лабораторной работы]({{< relref "2021-01-16-laboratory-work-structure" >}})).
+Лабораторные работы составляются в соответствии с унифицированной структурой (см. [Структура лабораторной работы]({{% relref "2021-01-16-laboratory-work-structure" %}})).
 
 
 ## <span class="section-num">4</span> Практические результаты {#практические-результаты}
@@ -59,10 +59,10 @@ slug: "introduction-scientific-programming"
 
 ### <span class="section-num">4.1</span> Личный сайт-визитка научника {#личный-сайт-визитка-научника}
 
--   Генератор сайтов Hugo [Генератор статических сайтов Hugo]({{< relref "2020-12-07-hugo-site-generator" >}}).
+-   Генератор сайтов Hugo [Генератор статических сайтов Hugo]({{% relref "2020-12-07-hugo-site-generator" %}}).
 
 
 ## <span class="section-num">5</span> Ссылки {#ссылки}
 
--   Критерии оценивания выступлений [Критериальное оценивание докладов]({{< relref "2020-12-08-criteria-assessment-presentation" >}})
--   Электронные учебные курсы [Преобразование учебных курсов в электронные курсы]({{< relref "2020-10-14-conversion-courses-to-e-learning" >}})
+-   Критерии оценивания выступлений [Критериальное оценивание докладов]({{% relref "2020-12-08-criteria-assessment-presentation" %}})
+-   Электронные учебные курсы [Преобразование учебных курсов в электронные курсы]({{% relref "2020-10-14-conversion-courses-to-e-learning" %}})

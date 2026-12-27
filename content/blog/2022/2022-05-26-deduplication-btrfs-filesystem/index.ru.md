@@ -30,7 +30,7 @@ slug: "deduplication-btrfs-filesystem"
 
 ### <span class="section-num">2.2</span> bees {#bees}
 
--   [Дедупликация btrfs. Bees]({{< relref "2022-05-28-deduplication-btrfs-filesystem-bees" >}})
+-   [Дедупликация btrfs. Bees]({{% relref "2022-05-28-deduplication-btrfs-filesystem-bees" %}})
 -   Уровень дедупликации: блочный.
 -   Работает как демон.
 -   Использую для дедупликации файловой системы.
@@ -45,4 +45,4 @@ slug: "deduplication-btrfs-filesystem"
 ## <span class="section-num">3</span> Дедупликация на уровне файлов {#дедупликация-на-уровне-файлов}
 
 -   Некоторые утилиты для дедупликации на уровне файлов поддерживают файловую систему _btrfs_.
--   [Дедупликация файлов в Linux]({{< relref "2022-05-26-file-deduplication-linux" >}})
+-   [Дедупликация файлов в Linux]({{% relref "2022-05-26-file-deduplication-linux" %}})

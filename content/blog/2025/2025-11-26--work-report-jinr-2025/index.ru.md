@@ -2,9 +2,9 @@
 title: "Отчёт по работе в ОИЯИ за 2025"
 author: ["Dmitry S. Kulyabov"]
 date: 2025-11-26T15:56:00+03:00
-lastmod: 2025-11-26T18:21:00+03:00
+lastmod: 2026-11-25T19:07:00+03:00
 draft: false
-slug: "work-report-jinr-2024"
+slug: "work-report-jinr-2025"
 ---
 
 Отчёт по работе в ОИЯИ за 2025.
@@ -80,7 +80,7 @@ slug: "work-report-jinr-2024"
   <div class="csl-entry"><a id="citeproc_bib_item_6"></a>6.	Belicheva, D.M. Using NeuralPDE.jl to solve differential equations / D.M. Belicheva, E.A. Demidova, K.A. Shtepa и др. // Discrete and Continuous Models and Applied Computational Science. – 2025. – Т. 33. – № 3. – Сс. 284–298. DOI: <a href="https://doi.org/10.22363/2658-4670-2025-33-3-284-298">10.22363/2658-4670-2025-33-3-284-298</a>.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_7"></a>7.	Baklashov, A.S. Statistical and density-based clustering techniques in the context of anomaly detection in network systems: A comparative analysis / A.S. Baklashov, D.S. Kulyabov // Discrete and Continuous Models and Applied Computational Science. – 2025. – Т. 33. – Statistical and density-based clustering techniques in the context of anomaly detection in network systems. – № 1. – Сс. 27–45. DOI: <a href="https://doi.org/10.22363/2658-4670-2025-33-1-27-45">10.22363/2658-4670-2025-33-1-27-45</a>.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_8"></a>8.	Kulyabov, D.S. Abstract structure / D.S. Kulyabov, L.A. Sevastianov. – [Электронный ресурс] // Discrete and Continuous Models and Applied Computational Science. – 2025. – Т. 33. – № 1. – Сс. 5–9. – Режим доступа: <a href="https://journals.rudn.ru/miph/article/download/44729/24873">https://journals.rudn.ru/miph/article/download/44729/24873</a> (дата обращения: 27.07.2025).</div>
-  <div class="csl-entry"><a id="citeproc_bib_item_9"></a>9.	Kulyabov, D.S. Using generative artificial intelligence / D.S. Kulyabov, L.A. Sevastianov. – [Электронный ресурс] // Discrete and Continuous Models and Applied Computational Science. – 2025. – Т. 33. – № 2. – Сс. 125–129. – Режим доступа: <a href="https://journals.rudn.ru/miph/article/download/45251/25137">https://journals.rudn.ru/miph/article/download/45251/25137</a> (дата обращения: 27.07.2025).</div>
+  <div class="csl-entry"><a id="citeproc_bib_item_9"></a>9.	Kulyabov, D.S. Using generative artificial intelligence / D.S. Kulyabov, L.A. Sevastianov // Discrete and Continuous Models and Applied Computational Science. – 2025. – Т. 33. – № 2. – Сс. 125–129. DOI: <a href="https://doi.org/10.22363/2658-4670-2025-33-2-125-129">10.22363/2658-4670-2025-33-2-125-129</a>.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_10"></a>10.	Kulyabov, D.S. Typesetting tables / D.S. Kulyabov, A.V. Korolkova, L.A. Sevastianov, Y.P. Rybakov // Discrete and Continuous Models and Applied Computational Science. – 2025. – Т. 33. – № 3. – Сс. 235–241. DOI: <a href="https://doi.org/10.22363/2658-4670-2025-33-3-235-241">10.22363/2658-4670-2025-33-3-235-241</a>.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_11"></a>11.	Баклашов, А.С. КластАнализ / А.С. Баклашов, Д.С. Кулябов. – Федеральное государственное автономное образовательное учреждение высшего образования «Российский университет дружбы народов имени Патриса Лумумбы» (РУДН), 2025. – Режим доступа: <a href="https://www1.fips.ru/registers-doc-view/fips_servlet?DB=EVM&DocNumber=2025661652">https://www1.fips.ru/registers-doc-view/fips_servlet?DB=EVM&#38;DocNumber=2025661652</a> (дата обращения: 25.05.2025). – [Электронный ресурс].</div>
 </div>

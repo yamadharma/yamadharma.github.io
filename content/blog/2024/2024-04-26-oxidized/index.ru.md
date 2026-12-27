@@ -293,7 +293,7 @@ slug: "oxidized"
 
 ## <span class="section-num">4</span> Подключение к LibreNMS {#подключение-к-librenms}
 
--   Подключим oxidized к LibreNMS (см. [Система мониторинга LibreNMS]({{< relref "2023-03-20-librenms-monitoring-system" >}}))
+-   Подключим oxidized к LibreNMS (см. [Система мониторинга LibreNMS]({{% relref "2023-03-20-librenms-monitoring-system" %}}))
 
 
 ### <span class="section-num">4.1</span> Общая информация {#общая-информация}

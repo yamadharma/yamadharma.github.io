@@ -23,11 +23,11 @@ Tiller M. M. Modelica by Example. --- URL: <http://libgen.li/item/index.php?md5=
 ## Backlinks {#backlinks}
 
 
-### [Прочитанные книги. 2021]({{< relref "2021-01-06-books-2021" >}}) {#прочитанные-книги-dot-2021}
+### [Прочитанные книги. 2021]({{% relref "2021-01-06-books-2021" %}}) {#прочитанные-книги-dot-2021}
 
-<span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 21:39] </span></span> [Tiller M. M. - Modelica by Example]({{< relref "2021-01-10-tiller-modelica-by-example" >}})
+<span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 21:39] </span></span> [Tiller M. M. - Modelica by Example]({{% relref "2021-01-10-tiller-modelica-by-example" %}})
 
 
-### [Книги. Программирование]({{< relref "2021-01-10-books-programming" >}}) {#книги-dot-программирование}
+### [Книги. Программирование]({{% relref "2021-01-10-books-programming" %}}) {#книги-dot-программирование}
 
-<span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 21:39] </span></span> [Tiller M. M. - Modelica by Example]({{< relref "2021-01-10-tiller-modelica-by-example" >}})
+<span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 21:39] </span></span> [Tiller M. M. - Modelica by Example]({{% relref "2021-01-10-tiller-modelica-by-example" %}})

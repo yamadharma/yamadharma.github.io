@@ -35,7 +35,7 @@ slug: "scientific-journal-business-models"
 
 ### <span class="section-num">2.1</span> Примеры {#примеры}
 
--   [Издательство MDPI]({{< relref "2022-01-17-mdpi-publishing-house" >}})
+-   [Издательство MDPI]({{% relref "2022-01-17-mdpi-publishing-house" %}})
 
 
 ## <span class="section-num">3</span> Гибридная модель {#гибридная-модель}

@@ -34,7 +34,7 @@ slug: "might-magic"
 
 ## <span class="section-num">2</span> Игры в той же Вселенной {#игры-в-той-же-вселенной}
 
--   [Heroes of Might and Magic]({{< relref "2022-06-07-homm" >}})
+-   [Heroes of Might and Magic]({{% relref "2022-06-07-homm" %}})
 
 
 ## <span class="section-num">3</span> Моды {#моды}

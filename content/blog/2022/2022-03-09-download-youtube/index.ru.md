@@ -41,7 +41,7 @@ slug: "download-youtube"
 
 ### <span class="section-num">2.2</span> Windows {#windows}
 
--   C использованием [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})
+-   C использованием [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})
     ```shell
     choco install yt-dlp
     ```

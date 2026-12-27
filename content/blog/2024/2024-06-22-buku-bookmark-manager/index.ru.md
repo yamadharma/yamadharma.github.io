@@ -144,7 +144,7 @@ slug: "buku-bookmark-manager"
 ### <span class="section-num">4.1</span> Emacs {#emacs}
 
 -   ebuku - Interface to the buku Web bookmark manager.
--   [Emacs. Пакет ebuku]({{< relref "2024-06-22-emacs-ebuku" >}})
+-   [Emacs. Пакет ebuku]({{% relref "2024-06-22-emacs-ebuku" %}})
 
 
 ### <span class="section-num">4.2</span> Броузеры {#броузеры}
@@ -178,7 +178,7 @@ slug: "buku-bookmark-manager"
     1.  Установка
 
         -   Gentoo:
-            -   оверлей karma ([Gentoo. Репозиторий karma]({{< relref "2024-05-25-gentoo-karma-repository" >}})):
+            -   оверлей karma ([Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})):
                 ```shell
                 emerge -v www-misc/bukubrow
                 ```

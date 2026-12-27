@@ -24,14 +24,14 @@ slug: "gadget"
 
 ## <span class="section-num">3</span> Программная часть {#программная-часть}
 
--   [Программы на Android]({{< relref "2023-06-26-android-apps" >}})
--   [Телефон. Программы]({{< relref "2024-04-18-phone-applications" >}})
--   [Планшет. Программы]({{< relref "2024-04-18-tablet-applications" >}})
+-   [Программы на Android]({{% relref "2023-06-26-android-apps" %}})
+-   [Телефон. Программы]({{% relref "2024-04-18-phone-applications" %}})
+-   [Планшет. Программы]({{% relref "2024-04-18-tablet-applications" %}})
 
 
 ## <span class="section-num">4</span> Переферия {#переферия}
 
--   [Наушники]({{< relref "2024-10-04-headphones" >}})
+-   [Наушники]({{% relref "2024-10-04-headphones" %}})
 
 
 ## <span class="section-num">5</span> Разное покупки {#разное-покупки}

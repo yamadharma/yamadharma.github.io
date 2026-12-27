@@ -30,12 +30,12 @@ slug: "git-hosting-gitea"
 
 ## <span class="section-num">3</span> Установка и настройка {#установка-и-настройка}
 
--   [Установка gitea]({{< relref "2023-10-29-install-gitea" >}})
+-   [Установка gitea]({{% relref "2023-10-29-install-gitea" %}})
 
 
 ## <span class="section-num">4</span> Миграция {#миграция}
 
--   [Миграция с bitbucket на gitea]({{< relref "2023-10-31-migration-bitbucket-gitea" >}})
+-   [Миграция с bitbucket на gitea]({{% relref "2023-10-31-migration-bitbucket-gitea" %}})
 
 
 ## <span class="section-num">5</span> Использование {#использование}
@@ -43,4 +43,4 @@ slug: "git-hosting-gitea"
 
 ## <span class="section-num">6</span> Утилиты {#утилиты}
 
--   [Взаимодействие с gitea из командной строки]({{< relref "2023-11-11-interacting-gitea-command-line" >}})
+-   [Взаимодействие с gitea из командной строки]({{% relref "2023-11-11-interacting-gitea-command-line" %}})

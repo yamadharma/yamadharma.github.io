@@ -21,7 +21,7 @@ slug: "supercomputer-rudn"
 
 ### <span class="section-num">1.1</span> VPN {#vpn}
 
--   Первоначально необходимо подключиться к сети суперкомпьютера через VPN (см. [VPN. L2TP+IPsec. Подключение клиента]({{< relref "2023-02-05-l2tp-ipsec-vpn-client-setup" >}})).
+-   Первоначально необходимо подключиться к сети суперкомпьютера через VPN (см. [VPN. L2TP+IPsec. Подключение клиента]({{% relref "2023-02-05-l2tp-ipsec-vpn-client-setup" %}})).
 -   Сервера VPN:
     -   `rudn1.hpcg.ru`;
     -   `rudn2.hpcg.ru`.

@@ -34,4 +34,4 @@ Emacs. Диаграммы Ганта.
 
 ## <span class="section-num">4</span> На основе taskjuggler {#на-основе-taskjuggler}
 
--   [Emacs. Экспорт в taskjuggler]({{< relref "2025-09-05--emacs-export-taskjuggler" >}})
+-   [Emacs. Экспорт в taskjuggler]({{% relref "2025-09-05--emacs-export-taskjuggler" %}})

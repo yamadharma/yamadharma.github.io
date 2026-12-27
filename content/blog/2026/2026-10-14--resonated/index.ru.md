@@ -19,9 +19,9 @@ slug: "resonated"
 
 ## <span class="section-num">1</span> Видео {#видео}
 
--   [Семь красных линий]({{< relref "2026-10-14--seven-red-lines" >}})
+-   [Семь красных линий]({{% relref "2026-10-14--seven-red-lines" %}})
 
 
 ## <span class="section-num">2</span> Юмор {#юмор}
 
--   [Хатуль мадан]({{< relref "2026-10-17--scientific-cat" >}})
+-   [Хатуль мадан]({{% relref "2026-10-17--scientific-cat" %}})

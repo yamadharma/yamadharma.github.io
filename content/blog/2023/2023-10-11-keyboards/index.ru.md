@@ -18,27 +18,27 @@ slug: "keyboards"
 
 ## <span class="section-num">1</span> Форматы {#форматы}
 
--   [Раздельные клавиатуры]({{< relref "2024-03-27-split-keyboards" >}})
--   [Формфакторы клавиатуры]({{< relref "2024-03-27-keyboard-shapes" >}})
--   [Физические раскладки клавиатур]({{< relref "2024-03-27-physical-keyboard-layouts" >}})
+-   [Раздельные клавиатуры]({{% relref "2024-03-27-split-keyboards" %}})
+-   [Формфакторы клавиатуры]({{% relref "2024-03-27-keyboard-shapes" %}})
+-   [Физические раскладки клавиатур]({{% relref "2024-03-27-physical-keyboard-layouts" %}})
 
 
 ## <span class="section-num">2</span> Раскладки {#раскладки}
 
--   [Раскладки клавиатур]({{< relref "2024-03-27-keymap" >}})
--   [Программное управление раскладкой клавиатуры]({{< relref "2024-03-27-software-keymap-control" >}})
+-   [Раскладки клавиатур]({{% relref "2024-03-27-keymap" %}})
+-   [Программное управление раскладкой клавиатуры]({{% relref "2024-03-27-software-keymap-control" %}})
 
 
 ## <span class="section-num">3</span> Составляющие {#составляющие}
 
--   [Клавиатура. Свичи]({{< relref "2025-08-26--keyboard-switches" >}})
+-   [Клавиатура. Свичи]({{% relref "2025-08-26--keyboard-switches" %}})
 
 
 ## <span class="section-num">4</span> Магазины {#магазины}
 
 -   <https://keychron-russia.com/>
 -   <https://geekboards.ru/>
--   [Клавиатуры. Ergohaven]({{< relref "2024-08-11-keyboards-ergohaven" >}})
+-   [Клавиатуры. Ergohaven]({{% relref "2024-08-11-keyboards-ergohaven" %}})
     -   Российские производители.
     -   Делают кастомные клавиатуры своей разработки.
     -   Выпускают малыми партиями.

@@ -18,4 +18,4 @@ slug: "grants-implementation"
 
 ## <span class="section-num">1</span> 2023 {#2023}
 
--   [Грант РУДН 021934-0-000]({{< relref "2023-07-15-grant-rudn-021934-0-000" >}})
+-   [Грант РУДН 021934-0-000]({{% relref "2023-07-15-grant-rudn-021934-0-000" %}})

@@ -52,7 +52,7 @@ slug: "rclone"
 
 #### <span class="section-num">2.2.3</span> Mail.ru Cloud {#mail-dot-ru-cloud}
 
--   В качестве пароля необходимо использовать пароль для внешнего приложения (см. [Пароли mail.ru]({{< relref "2022-10-27-mail-ru-passwords" >}})).
+-   В качестве пароля необходимо использовать пароль для внешнего приложения (см. [Пароли mail.ru]({{% relref "2022-10-27-mail-ru-passwords" %}})).
 
 
 ## <span class="section-num">3</span> Использование {#использование}

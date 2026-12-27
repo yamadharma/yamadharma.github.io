@@ -186,7 +186,7 @@ content/
 
 ## <span class="section-num">6</span> Миграция многоязычного сайта на page bundle {#миграция-многоязычного-сайта-на-page-bundle}
 
--   [Hugo. Использование page bundle]({{< relref "2026-03-03--hugo-page-bundle" >}})
+-   [Hugo. Использование page bundle]({{% relref "2026-03-03--hugo-page-bundle" %}})
 
 
 ### <span class="section-num">6.1</span> Конфигурация языков (`languages.yaml`) {#конфигурация-языков--languages-dot-yaml}

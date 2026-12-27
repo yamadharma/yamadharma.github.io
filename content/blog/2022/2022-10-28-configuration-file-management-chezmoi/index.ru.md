@@ -66,7 +66,7 @@ slug: "configuration-file-management-chezmoi"
                 snap install chezmoi --classic
                 ```
 -   Windows
-    -   установка посредством Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})):
+    -   установка посредством Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})):
         ```shell
         choco install chezmoi
         ```
@@ -334,7 +334,7 @@ slug: "configuration-file-management-chezmoi"
 -   Создайте репозиторий `dotfiles` для хранения конфигурационных файлов.
 -   Для определённости будем использовать <https://github.com>.
 -   Поддерживается хранение ваших конфигурационных файлов как в общедоступных, так и в частных репозиториях.
--   Создать репозиторий можно вручную или из командной строки (см. [github: утилиты командной строки]({{< relref "2021-08-04-github-command-line-utilities" >}})):
+-   Создать репозиторий можно вручную или из командной строки (см. [github: утилиты командной строки]({{% relref "2021-08-04-github-command-line-utilities" %}})):
     ```shell
     gh repo create dotfiles --private
     ```

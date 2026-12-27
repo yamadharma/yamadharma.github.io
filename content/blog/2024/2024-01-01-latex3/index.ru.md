@@ -18,4 +18,4 @@ slug: "latex3"
 
 ## <span class="section-num">1</span> Элементы языка {#элементы-языка}
 
--   [LaTeX3. Работа с ключами]({{< relref "2025-10-10--latex3-keys" >}})
+-   [LaTeX3. Работа с ключами]({{% relref "2025-10-10--latex3-keys" %}})

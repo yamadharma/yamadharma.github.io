@@ -26,4 +26,4 @@ slug: "neovim-editor"
 
 ## <span class="section-num">2</span> Конфигурация {#конфигурация}
 
--   [NeoVim. Конфигурирование]({{< relref "2025-01-28--neovim-configuring" >}})
+-   [NeoVim. Конфигурирование]({{% relref "2025-01-28--neovim-configuring" %}})

@@ -39,5 +39,5 @@ slug: "launcher"
 
 ### <span class="section-num">3.1</span> Fuzzel {#fuzzel}
 
--   [Лаунчеры. Fuzzel]({{< relref "2024-08-11-launcher-fuzzel" >}})
+-   [Лаунчеры. Fuzzel]({{% relref "2024-08-11-launcher-fuzzel" %}})
 -   Для среды Wayland.

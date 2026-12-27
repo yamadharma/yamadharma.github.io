@@ -38,4 +38,4 @@ slug: "gantt-charts"
 
 ## <span class="section-num">3</span> Реализации {#реализации}
 
--   [Emacs. Диаграммы Ганта]({{< relref "2024-12-10-emacs-gantt-charts" >}})
+-   [Emacs. Диаграммы Ганта]({{% relref "2024-12-10-emacs-gantt-charts" %}})

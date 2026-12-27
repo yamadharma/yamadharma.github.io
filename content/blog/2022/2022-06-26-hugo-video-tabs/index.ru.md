@@ -21,7 +21,7 @@ slug: "hugo-video-tabs"
 -   Из-за проблем с _Youtube_ было принято решение размещать видео параллельно на _RuTube_.
 -   Размещение видеофайлов последовательно выглядит несколько громоздко и несколько смущает пользователя.
 -   Принято решение размещать видео с разных хостингов на вкладках.
--   Релизация строится на добавлении сокращений для вкладок (см. [Hugo. Вкладки]({{< relref "2022-06-26-hugo-tabbed-view" >}})).
+-   Релизация строится на добавлении сокращений для вкладок (см. [Hugo. Вкладки]({{% relref "2022-06-26-hugo-tabbed-view" %}})).
 
 
 ## <span class="section-num">2</span> Вкладки bootstrap {#вкладки-bootstrap}
@@ -29,7 +29,7 @@ slug: "hugo-video-tabs"
 
 ### <span class="section-num">2.1</span> Реализация {#реализация}
 
--   Релизация строится на добавлении сокращений для вкладок bootsrap (см. [Hugo. Вкладки bootstrap]({{< relref "2025-07-03--hugo-tabbed-view-bootstrap" >}})).
+-   Релизация строится на добавлении сокращений для вкладок bootsrap (см. [Hugo. Вкладки bootstrap]({{% relref "2025-07-03--hugo-tabbed-view-bootstrap" %}})).
 -   Проблема: При использовании сокращения `tab` отображается не видеоплеер, а код.
 -   Причина: Код внутри сокращения обрабатывается как Markdown.
 -   Путь решения: Нужно запретить обработку кода внутри сокращения.
@@ -121,7 +121,7 @@ slug: "hugo-video-tabs"
 ### <span class="section-num">3.1</span> Общая информация {#общая-информация}
 
 -   Из-за перехода с Bootstrap на Tailwind пришлось сменить реализацию вкладок.
--   Использовал вкладки jQuery (см. [Hugo. Вкладки jquery]({{< relref "2025-07-03--hugo-tabbed-view-jquery" >}})).
+-   Использовал вкладки jQuery (см. [Hugo. Вкладки jquery]({{% relref "2025-07-03--hugo-tabbed-view-jquery" %}})).
 
 
 ### <span class="section-num">3.2</span> Использование {#использование}
@@ -149,11 +149,11 @@ slug: "hugo-video-tabs"
     {{</* /tabs */>}}
     ```
 -   Здесь используются сокращения для видео:
-    -   [Hugo shortcode. Видео на VK Video]({{< relref "2023-08-24-hugo-shortcode-vkvideo" >}})
-    -   [Сокращение для видео Rutube для Hugo]({{< relref "2022-04-04-shortcode-video-rutube-hugo" >}})
-    -   [Сокращение для видео Платформа для Hugo]({{< relref "2024-11-09-shortcode-video-plvideo-hugo" >}})
+    -   [Hugo shortcode. Видео на VK Video]({{% relref "2023-08-24-hugo-shortcode-vkvideo" %}})
+    -   [Сокращение для видео Rutube для Hugo]({{% relref "2022-04-04-shortcode-video-rutube-hugo" %}})
+    -   [Сокращение для видео Платформа для Hugo]({{% relref "2024-11-09-shortcode-video-plvideo-hugo" %}})
 
 
 ### <span class="section-num">3.3</span> Оптимизация использования {#оптимизация-использования}
 
--   [Org-mode. Экспорт ссылок на видео в Hugo]({{< relref "2025-07-03--org-mode-video-export-hugo" >}})
+-   [Org-mode. Экспорт ссылок на видео в Hugo]({{% relref "2025-07-03--org-mode-video-export-hugo" %}})

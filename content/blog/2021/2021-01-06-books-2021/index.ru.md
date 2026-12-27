@@ -17,11 +17,11 @@ slug: "books-2021"
 
 ## <span class="section-num">1</span> Список книг {#список-книг}
 
--   <span class="timestamp-wrapper"><span class="timestamp">[2021-01-06 Ср 11:25] </span></span> [Хоссенфельдер, С. (2021): Уродливая Вселенная Как поиски красоты заводят физиков в тупик]({{< relref "2021-01-06-hossenfelder_book_lost-math_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
--   <span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 19:49] </span></span> [Чёрт И. - Анатомия шоу-бизнеса]({{< relref "2021-01-10-chert-anatomy-show-business" >}})
--   <span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 21:39] </span></span> [Tiller M. M. - Modelica by Example]({{< relref "2021-01-10-tiller-modelica-by-example" >}})
--   <span class="timestamp-wrapper"><span class="timestamp">[2021-09-12 Вс 14:19] </span></span> [Липкин, А. И. (2014): Основания физики Взгляд из теоретической физики]({{< relref "2024-01-27-lipkin_book_foundations-physics-theoretical-physics-view_ru" >}}) [<a href="#citeproc_bib_item_2">2</a>]
--   <span class="timestamp-wrapper"><span class="timestamp">[2021-10-15 Пт 10:38] </span></span> [Липкин, А. И. (2001): Основания современного естествознания Модельный взгляд на физику, синергетику, химию]({{< relref "2024-01-27-lipkin_book_foundations-modern-natural-science_ru" >}}) [<a href="#citeproc_bib_item_3">3</a>]
+-   <span class="timestamp-wrapper"><span class="timestamp">[2021-01-06 Ср 11:25] </span></span> [Хоссенфельдер, С. (2021): Уродливая Вселенная Как поиски красоты заводят физиков в тупик]({{% relref "2021-01-06-hossenfelder_book_lost-math_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   <span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 19:49] </span></span> [Чёрт И. - Анатомия шоу-бизнеса]({{% relref "2021-01-10-chert-anatomy-show-business" %}})
+-   <span class="timestamp-wrapper"><span class="timestamp">[2021-01-09 Сб 21:39] </span></span> [Tiller M. M. - Modelica by Example]({{% relref "2021-01-10-tiller-modelica-by-example" %}})
+-   <span class="timestamp-wrapper"><span class="timestamp">[2021-09-12 Вс 14:19] </span></span> [Липкин, А. И. (2014): Основания физики Взгляд из теоретической физики]({{% relref "2024-01-27-lipkin_book_foundations-physics-theoretical-physics-view_ru" %}}) [<a href="#citeproc_bib_item_2">2</a>]
+-   <span class="timestamp-wrapper"><span class="timestamp">[2021-10-15 Пт 10:38] </span></span> [Липкин, А. И. (2001): Основания современного естествознания Модельный взгляд на физику, синергетику, химию]({{% relref "2024-01-27-lipkin_book_foundations-modern-natural-science_ru" %}}) [<a href="#citeproc_bib_item_3">3</a>]
 
 
 ## <span class="section-num">2</span> Библиография {#библиография}

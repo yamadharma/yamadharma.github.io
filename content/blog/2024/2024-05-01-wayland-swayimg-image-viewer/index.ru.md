@@ -43,7 +43,7 @@ Wayland. Просмотрщик изображений Swayimg.
 
 ### <span class="section-num">2.1</span> Gentoo {#gentoo}
 
--   Репозиторий guru (см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})).
+-   Репозиторий guru (см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})).
 -   Установка репозитория:
     ```shell
     eselect repository enable guru
@@ -134,7 +134,7 @@ Wayland. Просмотрщик изображений Swayimg.
 
 ## <span class="section-num">5</span> Установка по умолчанию {#установка-по-умолчанию}
 
--   Можно установить swayimg как просмотрщик по умолчанию (см. [XDG. Приложения MIME]({{< relref "2023-04-02-xdg-mime-applications" >}})).
+-   Можно установить swayimg как просмотрщик по умолчанию (см. [XDG. Приложения MIME]({{% relref "2023-04-02-xdg-mime-applications" %}})).
 -   Проверим, какие ассоциации актуальны:
     ```shell
     cat /usr/share/applications/swayimg.desktop | grep -i MimeType | cut -d "=" -f 2 | tr ';' '\n' | xargs -l1 xdg-mime query default

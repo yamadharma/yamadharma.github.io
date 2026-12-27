@@ -18,7 +18,7 @@ slug: "btrfs-recovery"
 
 ## <span class="section-num">1</span> Предварительная подготовка {#предварительная-подготовка}
 
--   Подготовьте флеш-диск (см. [Загрузочная флешка]({{< relref "2021-04-10-bootable-usb-stick" >}}))
+-   Подготовьте флеш-диск (см. [Загрузочная флешка]({{% relref "2021-04-10-bootable-usb-stick" %}}))
 -   Поместите на него образ SystemRescueCD (<https://www.system-rescue.org/>).
 
 

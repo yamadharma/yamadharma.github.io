@@ -31,7 +31,7 @@ slug: "midnight-commander-file-manager"
 
 ### <span class="section-num">2.1</span> Windows {#windows}
 
--   Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})):
+-   Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})):
     ```shell
     choco install openssh -y
     choco install mc --package-parameters='/modifypath' -y

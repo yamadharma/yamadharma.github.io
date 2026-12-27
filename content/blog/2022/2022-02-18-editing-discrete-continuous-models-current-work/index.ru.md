@@ -18,7 +18,7 @@ slug: "editing-discrete-continuous-models-current-work"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [PKI OJS. Конфигурация e-mail]({{< relref "2024-11-09-pki-ojs-email-config" >}})
+-   [PKI OJS. Конфигурация e-mail]({{% relref "2024-11-09-pki-ojs-email-config" %}})
 
 
 ## <span class="section-num">2</span> 2022 {#2022}
@@ -26,7 +26,7 @@ slug: "editing-discrete-continuous-models-current-work"
 
 ### <span class="section-num">2.1</span> Включение в список индексации Scopus {#включение-в-список-индексации-scopus}
 
--   [Редактирование. Discrete and Continuous Models. Scopus]({{< relref "2023-05-10-editing-discrete-continuous-models-scopus" >}})
+-   [Редактирование. Discrete and Continuous Models. Scopus]({{% relref "2023-05-10-editing-discrete-continuous-models-scopus" %}})
 
 
 ## <span class="section-num">3</span> 2024 {#2024}

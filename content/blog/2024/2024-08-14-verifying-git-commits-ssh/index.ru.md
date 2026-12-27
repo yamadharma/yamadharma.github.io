@@ -30,11 +30,11 @@ slug: "verifying-git-commits-ssh"
     ```shell
     ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519-git -C "your_email@example.com"
     ```
--   Добавляем ключ в агент (см. [Агенты для хранения ключей]({{< relref "2024-08-22-key-storage-agent" >}})):
+-   Добавляем ключ в агент (см. [Агенты для хранения ключей]({{% relref "2024-08-22-key-storage-agent" %}})):
     ```shell
     ssh-add ~/.ssh/id_ed25519-git
     ```
--   Добавьте ключ в учётную запись github (см. [github: утилиты командной строки]({{< relref "2021-08-04-github-command-line-utilities" >}})):
+-   Добавьте ключ в учётную запись github (см. [github: утилиты командной строки]({{% relref "2021-08-04-github-command-line-utilities" %}})):
     ```shell
     gh ssh-key add ~/.ssh/id_ed25519-git.pub --title your_email@example.com
     gh ssh-key add ~/.ssh/id_ed25519-git.pub --title your_email@example.com --type signing
@@ -48,7 +48,7 @@ slug: "verifying-git-commits-ssh"
     git config --global commit.gpgsign true
     git config --global gpg.format ssh
     ```
--   Получим список ключей (используя агент хранения ключей, [Агенты для хранения ключей]({{< relref "2024-08-22-key-storage-agent" >}})):
+-   Получим список ключей (используя агент хранения ключей, [Агенты для хранения ключей]({{% relref "2024-08-22-key-storage-agent" %}})):
     ```shell
     ssh-add -L
     ```

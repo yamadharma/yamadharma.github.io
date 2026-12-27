@@ -84,7 +84,7 @@ slug: "homm"
 
 #### <span class="section-num">2.2.1</span> VCMI {#vcmi}
 
--   [Homm3. VCMI]({{< relref "2025-03-08--homm3-vcmi" >}})
+-   [Homm3. VCMI]({{% relref "2025-03-08--homm3-vcmi" %}})
 -   Проект по созданию открытого игрового движка для Heroes of Might and Magic III.
 -   Важной целью проекта является поддержка модов: возможность добавлять в игру новые города, героев, монстров, артефакты и заклинания без ограничений и конфликтов.
 
@@ -139,7 +139,7 @@ slug: "homm"
 
 3.  In the Wake of Gods (WoG/ERA)
 
-    -   [Homm3. Мод. In the Wake of Gods]({{< relref "2024-05-03-homm3-mod-wog" >}})
+    -   [Homm3. Мод. In the Wake of Gods]({{% relref "2024-05-03-homm3-mod-wog" %}})
 
     <!--list-separator-->
 

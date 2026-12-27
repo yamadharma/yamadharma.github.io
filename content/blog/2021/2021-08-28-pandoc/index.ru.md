@@ -41,12 +41,12 @@ slug: "pandoc"
 
 ## <span class="section-num">2</span> Реализации {#реализации}
 
--   [Система Quarto]({{< relref "2025-03-22--quarto-system" >}})
+-   [Система Quarto]({{% relref "2025-03-22--quarto-system" %}})
 
 
 ## <span class="section-num">3</span> Разное {#разное}
 
--   [Фильтры pandoc]({{< relref "2021-08-28-pandoc-filters" >}})
+-   [Фильтры pandoc]({{% relref "2021-08-28-pandoc-filters" %}})
 
 
 ## <span class="section-num">4</span> Ресурсы {#ресурсы}

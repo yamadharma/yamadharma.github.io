@@ -9,7 +9,7 @@ draft: false
 slug: "emacs-pass"
 ---
 
-Пакет для работы с менеджером паролей pass (см. [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}})).
+Пакет для работы с менеджером паролей pass (см. [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}})).
 
 <!--more-->
 
@@ -54,7 +54,7 @@ slug: "emacs-pass"
 
 ### <span class="section-num">2.2</span> Поддержка 2FA/OTP {#поддержка-2fa-otp}
 
--   Работает через расширение `pass-otp` (см. [Менеджер паролей pass. Одноразовые пароли]({{< relref "2023-08-24-password-manager-pass-one-time-passwords" >}})).
+-   Работает через расширение `pass-otp` (см. [Менеджер паролей pass. Одноразовые пароли]({{% relref "2023-08-24-password-manager-pass-one-time-passwords" %}})).
 -   `o i`: вставьте URI ключа OTP в новую запись (как в `pass otp insert`);
 -   `o a`: добавить URI ключа OTP к существующей записи (как в `pass otp append`);
 -   `o s`: сделайте снимок экрана QR-кода OTP и добавьте соответствующий URI к существующей записи;

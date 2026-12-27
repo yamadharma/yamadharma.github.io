@@ -9,7 +9,7 @@ draft: false
 slug: "conference-template-ceur-ws"
 ---
 
-Подготовка материалов конференции для публикации в репозитории конференций CEUR-WS (см. [Репозиторий конференций CEUR-WS]({{< relref "2021-09-18-ceur-ws-conference-repository" >}})).
+Подготовка материалов конференции для публикации в репозитории конференций CEUR-WS (см. [Репозиторий конференций CEUR-WS]({{% relref "2021-09-18-ceur-ws-conference-repository" %}})).
 
 <!--more-->
 

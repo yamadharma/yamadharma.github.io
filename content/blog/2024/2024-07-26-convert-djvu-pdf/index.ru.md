@@ -123,4 +123,4 @@ slug: "convert-djvu-pdf"
 
 ## <span class="section-num">4</span> Утилиты {#утилиты}
 
--   [Конвертация djvu в pdf. dpsprep]({{< relref "2025-04-29--convert-djvu-pdf-dpsprep" >}})
+-   [Конвертация djvu в pdf. dpsprep]({{% relref "2025-04-29--convert-djvu-pdf-dpsprep" %}})

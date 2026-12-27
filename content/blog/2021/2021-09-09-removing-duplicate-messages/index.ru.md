@@ -88,7 +88,7 @@ slug: "removing-duplicate-messages"
     ```shell
     rm -f /tmp/idcache; for i in cur/*; do reformail -D $((1024*1024*10)) /tmp/idcache <$i && rm $i; done
     ```
--   Скрипт, удаляющий дубликаты во всех ящиках, синхронизируемых с помощью _mbsync_ (см. [Почта. Синхронизация. mbsync]({{< relref "2021-01-22-mail-synchronization-mbsync" >}}))
+-   Скрипт, удаляющий дубликаты во всех ящиках, синхронизируемых с помощью _mbsync_ (см. [Почта. Синхронизация. mbsync]({{% relref "2021-01-22-mail-synchronization-mbsync" %}}))
     ```shell
     #!/bin/bash
     # NAME: dedup-mailbox

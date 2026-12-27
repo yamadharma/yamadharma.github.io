@@ -33,7 +33,7 @@ Netbox. Плагин для DNS.
 
 ## <span class="section-num">2</span> Установка {#установка}
 
--   [NetBox. Плагины]({{< relref "2024-07-22-netbox-plugins" >}})
+-   [NetBox. Плагины]({{% relref "2024-07-22-netbox-plugins" %}})
 -   Включите плагин в `/opt/netbox/netbox/netbox/configuration.py`:
     ```yaml
     PLUGINS = [

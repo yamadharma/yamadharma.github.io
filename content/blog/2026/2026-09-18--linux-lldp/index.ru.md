@@ -228,7 +228,7 @@ nmcli device lldp list ifname eth0
 
 ### <span class="section-num">4.3</span> Декларативная настройка через `nmstate` {#декларативная-настройка-через-nmstate}
 
--   [Nmstate. Декларативное управление сетевыми настройками]({{< relref "2026-09-12--nmstate-declarative-network-configuration" >}})
+-   [Nmstate. Декларативное управление сетевыми настройками]({{% relref "2026-09-12--nmstate-declarative-network-configuration" %}})
 
 -   Пример YAML-файла для включения LLDP на интерфейсе (`enable-lldp.yml`):
     ```yaml

@@ -39,7 +39,7 @@ slug: "kitty-terminal-emulator"
 
 ## <span class="section-num">3</span> Приёмы работы {#приёмы-работы}
 
--   [Kitty. Работа без мышки]({{< relref "2026-04-18--kitty-mouseless" >}})
+-   [Kitty. Работа без мышки]({{% relref "2026-04-18--kitty-mouseless" %}})
 
 
 ## <span class="section-num">4</span> Конфигурация {#конфигурация}

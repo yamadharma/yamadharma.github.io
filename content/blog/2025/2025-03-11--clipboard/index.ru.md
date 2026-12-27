@@ -48,7 +48,7 @@ slug: "clipboard"
 
 ### <span class="section-num">3.3</span> wl-clipboard {#wl-clipboard}
 
--   [Буфер обмена. wl-clipboard]({{< relref "2025-03-11--clipboard-wl-clipboard" >}})
+-   [Буфер обмена. wl-clipboard]({{% relref "2025-03-11--clipboard-wl-clipboard" %}})
 -   Простой инструмент копирования и вставки для композиторов Wayland.
 -   Репозиторий: <https://github.com/bugaevc/wl-clipboard>
 
@@ -58,4 +58,4 @@ slug: "clipboard"
 
 ## <span class="section-num">5</span> Приложения {#приложения}
 
--   [Emacs. xclip]({{< relref "2025-03-12--emacs-xclip" >}})
+-   [Emacs. xclip]({{% relref "2025-03-12--emacs-xclip" %}})

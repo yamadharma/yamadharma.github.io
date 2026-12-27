@@ -18,12 +18,12 @@ Proxmox. Сервер Seafile.
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [Файловое хранилище Seafile]({{< relref "2025-04-08--seafile-file-server" >}})
+-   [Файловое хранилище Seafile]({{% relref "2025-04-08--seafile-file-server" %}})
 
 
 ## <span class="section-num">2</span> Установка {#установка}
 
--   Будем устанавливать в контейнер LXC с помощью скрипта (см. [Proxmox. Вспомогательные скрипты]({{< relref "2024-06-04-proxmox-helper-scripts" >}})):
+-   Будем устанавливать в контейнер LXC с помощью скрипта (см. [Proxmox. Вспомогательные скрипты]({{% relref "2024-06-04-proxmox-helper-scripts" %}})):
     ```shell
     bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/seafile.sh)"
     ```
@@ -87,7 +87,7 @@ Proxmox. Сервер Seafile.
 ## <span class="section-num">4</span> Подключение через обратный прокси {#подключение-через-обратный-прокси}
 
 -   Будем использовать Nginx Proxy Manager.
--   [Обратный прокси-сервер Nginx Proxy Manager]({{< relref "2025-04-12--nginx-proxy-manager" >}})
+-   [Обратный прокси-сервер Nginx Proxy Manager]({{% relref "2025-04-12--nginx-proxy-manager" %}})
 -   Будем использовать настройки из шаблона <https://github.com/draga79/seafile-docker>.
 -   После установки настроим proxy:
     -   <https://seafile.example.com/> -&gt; ip-address:8000

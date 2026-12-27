@@ -2,7 +2,7 @@
 title: "Динамическое обновление DNS-сервера BIND при помощи Kea DHCP"
 author: ["Dmitry S. Kulyabov"]
 date: 2024-06-18T11:23:00+03:00
-lastmod: 2026-09-17T18:10:00+03:00
+lastmod: 2026-11-24T21:29:00+03:00
 tags: ["sysadmin", "network", "linux"]
 categories: ["computer-science"]
 draft: false
@@ -105,7 +105,7 @@ slug: "dynamically-updating-bind-dns-kea-dhcp"
 
 -   Настройка происходит в файле `/etc/kea/kea-dhcp-ddns.conf`.
 -   Файл будет иметь следующий вид:
-    ```js
+    ```json-js
     {
         "DhcpDdns":
         {
@@ -186,11 +186,13 @@ slug: "dynamically-updating-bind-dns-kea-dhcp"
 
 -   Настройка происходит в файле `/etc/kea/kea-dhcp4.conf`.
 -   Включим динамическое обновление:
-    ```js
+    ```json-js
     "dhcp-ddns": {
-        "enable-updates": true
+        "enable-updates": true,
+        "server-ip": "127.0.0.1",
+        "server-port": 53001
     },
-
+    "ddns-send-updates": true,
     "ddns-qualifying-suffix": "local.zone",
     "ddns-override-client-update": true,
     ```

@@ -2,7 +2,7 @@
 title: "Научно-исследовательская деятельность"
 author: ["Dmitry S. Kulyabov"]
 date: 2021-02-01T20:18:00+03:00
-lastmod: 2026-10-14T20:58:00+03:00
+lastmod: 2026-11-04T20:36:00+03:00
 tags: ["MOC", "research"]
 categories: ["science"]
 draft: false
@@ -21,22 +21,22 @@ slug: "research"
 
 ### <span class="section-num">1.1</span> Алгоритмы активного управления очередью {#алгоритмы-активного-управления-очередью}
 
--   [Алгоритм Random early detection]({{< relref "2023-09-12-random-early-detection" >}})
+-   [Алгоритм Random early detection]({{% relref "2023-09-12-random-early-detection" %}})
 
 
 ### <span class="section-num">1.2</span> Геометризация полевых теорий {#геометризация-полевых-теорий}
 
--   [Геометризация электродинамики]({{< relref "2022-04-06-geometrization-electrodynamics" >}})
+-   [Геометризация электродинамики]({{% relref "2022-04-06-geometrization-electrodynamics" %}})
 
 
 ### <span class="section-num">1.3</span> Гиперболические распределения {#гиперболические-распределения}
 
--   [Закон Матфея]({{< relref "2025-09-22--matthew-law" >}})
+-   [Закон Матфея]({{% relref "2025-09-22--matthew-law" %}})
 
 
 ### <span class="section-num">1.4</span> История науки {#история-науки}
 
--   [История науки]({{< relref "2021-02-04-history-science" >}})
+-   [История науки]({{% relref "2021-02-04-history-science" %}})
 
 
 ### <span class="section-num">1.5</span> Кинетические уравнения {#кинетические-уравнения}
@@ -44,51 +44,51 @@ slug: "research"
 
 ### <span class="section-num">1.6</span> Компьютерные науки {#компьютерные-науки}
 
--   [Computer science]({{< relref "2021-02-08-computer-science" >}})
--   [Языки разметки]({{< relref "2021-10-14-markup-languages" >}})
+-   [Computer science]({{% relref "2021-02-08-computer-science" %}})
+-   [Языки разметки]({{% relref "2021-10-14-markup-languages" %}})
 
 
 ### <span class="section-num">1.7</span> Математическое моделирование {#математическое-моделирование}
 
--   [Научное программирование]({{< relref "2021-08-26-scientific-programming" >}})
--   [Математическое моделирование]({{< relref "2021-02-21-mathematical-modeling" >}})
--   [Методы машинного обучения]({{< relref "2024-02-17-machine-learning-methods" >}})
+-   [Научное программирование]({{% relref "2021-08-26-scientific-programming" %}})
+-   [Математическое моделирование]({{% relref "2021-02-21-mathematical-modeling" %}})
+-   [Методы машинного обучения]({{% relref "2024-02-17-machine-learning-methods" %}})
 
 
 ### <span class="section-num">1.8</span> Методика науки {#методика-науки}
 
--   [Научно-исследовательская деятельность. Методические заметки]({{< relref "2021-02-22-research-methodical-notes" >}})
+-   [Научно-исследовательская деятельность. Методические заметки]({{% relref "2021-02-22-research-methodical-notes" %}})
 
 
 ### <span class="section-num">1.9</span> Научное письмо {#научное-письмо}
 
--   [Научная писанина]({{< relref "2022-08-25-scientific-writing" >}})
+-   [Научная писанина]({{% relref "2022-08-25-scientific-writing" %}})
 
 
 ### <span class="section-num">1.10</span> Философия науки {#философия-науки}
 
--   [Социологические заметки]({{< relref "2021-10-23-sociological-notes" >}})
+-   [Социологические заметки]({{% relref "2021-10-23-sociological-notes" %}})
 
 
 ### <span class="section-num">1.11</span> Частная теория относительности {#частная-теория-относительности}
 
--   [Модель Кэли--Кляйна]({{< relref "2024-11-05-cayley-klein-model" >}})
+-   [Модель Кэли--Кляйна]({{% relref "2024-11-05-cayley-klein-model" %}})
 
 
 ### <span class="section-num">1.12</span> Кватернионы {#кватернионы}
 
--   [Винтовое исчисление]({{< relref "2026-07-01--screw-theory" >}})
--   [Проективная геометрия]({{< relref "2026-10-14--projective-geometry" >}})
+-   [Винтовое исчисление]({{% relref "2026-07-01--screw-theory" %}})
+-   [Проективная геометрия]({{% relref "2026-10-14--projective-geometry" %}})
 
 
 ### <span class="section-num">1.13</span> Не занимаюсь, но просмотрел {#не-занимаюсь-но-просмотрел}
 
--   [Вещественная квантовая механика]({{< relref "2026-07-03--real-quantum-mechanics" >}})
+-   [Вещественная квантовая механика]({{% relref "2026-07-03--real-quantum-mechanics" %}})
 
 
 ### <span class="section-num">1.14</span> Моделирование электродинамики {#моделирование-электродинамики}
 
--   [Моделирование. Оптика. Волноводы]({{< relref "2026-09-20--modeling-optics-waveguides" >}})
+-   [Моделирование. Оптика. Волноводы]({{% relref "2026-09-20--modeling-optics-waveguides" %}})
 
 
 ## <span class="section-num">2</span> Публикации {#публикации}
@@ -96,14 +96,15 @@ slug: "research"
 
 ### <span class="section-num">2.1</span> Общая информация {#общая-информация}
 
--   [Выплаты за публикации]({{< relref "2024-09-27-payouts-articles" >}})
--   [Научные индексы цитирования]({{< relref "2024-10-01-science-citation-index" >}})
+-   [Выплаты за публикации]({{% relref "2024-09-27-payouts-articles" %}})
+-   [Научные индексы цитирования]({{% relref "2024-10-01-science-citation-index" %}})
+-   [Порядок подготовки экспертного заключения для публикаций (РУДН)]({{% relref "2026-11-04--preparing-expert-opinion-rudn" %}})
 
 
 ### <span class="section-num">2.2</span> Мои публикации {#мои-публикации}
 
--   [Научные статьи]({{< relref "2021-08-23-science-articles" >}})
--   [Регистрация программ для ЭВМ]({{< relref "2023-05-16-registration-computer-programs" >}})
+-   [Научные статьи]({{% relref "2021-08-23-science-articles" %}})
+-   [Регистрация программ для ЭВМ]({{% relref "2023-05-16-registration-computer-programs" %}})
 
 
 ### <span class="section-num">2.3</span> Списки публикаций {#списки-публикаций}
@@ -113,7 +114,7 @@ slug: "research"
 
 ## <span class="section-num">3</span> Опыт участия в работе советов {#опыт-участия-в-работе-советов}
 
--   [Диссертационный совет]({{< relref "2021-02-03-doctoral-committee" >}})
+-   [Диссертационный совет]({{% relref "2021-02-03-doctoral-committee" %}})
 
 
 ## <span class="section-num">4</span> Научное руководство {#научное-руководство}
@@ -121,11 +122,11 @@ slug: "research"
 
 ## <span class="section-num">5</span> Научные проекты {#научные-проекты}
 
--   [Исследования. Mininet]({{< relref "2021-08-08-research-mininet" >}})
--   [Исследования. Суррогатное моделирование]({{< relref "2022-06-20-research-surrogate-modeling" >}})
--   [Исследования. Протокол Vanet]({{< relref "2023-10-07-research-vanet-protocol" >}})
--   [Подготовка проекта Умный оптический транспорт]({{< relref "2026-03-01--project-smart-optical-transport" >}})
--   [Исследования. Большие данные]({{< relref "2026-09-19--research-big-data" >}})
+-   [Исследования. Mininet]({{% relref "2021-08-08-research-mininet" %}})
+-   [Исследования. Суррогатное моделирование]({{% relref "2022-06-20-research-surrogate-modeling" %}})
+-   [Исследования. Протокол Vanet]({{% relref "2023-10-07-research-vanet-protocol" %}})
+-   [Подготовка проекта Умный оптический транспорт]({{% relref "2026-03-01--project-smart-optical-transport" %}})
+-   [Исследования. Большие данные]({{% relref "2026-09-19--research-big-data" %}})
 
 
 ## <span class="section-num">6</span> Исследования в ОИЯИ {#исследования-в-оияи}
@@ -133,26 +134,26 @@ slug: "research"
 
 ### <span class="section-num">6.1</span> Общая информация {#общая-информация}
 
--   [Моя работа. ОИЯИ]({{< relref "2025-11-26--my-job-jinr" >}})
+-   [Моя работа. ОИЯИ]({{% relref "2025-11-26--my-job-jinr" %}})
 
 
 ### <span class="section-num">6.2</span> Планы {#планы}
 
--   [Проекты с Дубной]({{< relref "2021-02-11-projects-dubna" >}})
--   [План работ в ОИЯИ]({{< relref "2022-06-22-work-plan-jinr" >}})
+-   [Проекты с Дубной]({{% relref "2021-02-11-projects-dubna" %}})
+-   [План работ в ОИЯИ]({{% relref "2022-06-22-work-plan-jinr" %}})
 
 
 ### <span class="section-num">6.3</span> Отчёты {#отчёты}
 
--   [Отчёт по работе в ОИЯИ за 2022]({{< relref "2022-12-11-work-report-jinr-2022" >}})
--   [Отчёт по работе в ОИЯИ за 2023]({{< relref "2023-11-30-work-report-jinr-2023" >}})
--   [Отчёт по работе в ОИЯИ за 2024]({{< relref "2024-03-21-work-report-jinr-2024" >}})
--   [Отчёт по работе в ОИЯИ за 2025]({{< relref "2025-11-26--work-report-jinr-2024" >}})
+-   [Отчёт по работе в ОИЯИ за 2022]({{% relref "2022-12-11-work-report-jinr-2022" %}})
+-   [Отчёт по работе в ОИЯИ за 2023]({{% relref "2023-11-30-work-report-jinr-2023" %}})
+-   [Отчёт по работе в ОИЯИ за 2024]({{% relref "2024-03-21-work-report-jinr-2024" %}})
+-   [Отчёт по работе в ОИЯИ за 2025]({{% relref "2025-11-26--work-report-jinr-2025" %}})
 
 
 ## <span class="section-num">7</span> Научная группа {#научная-группа}
 
--   [Научная деятельность нашей группы]({{< relref "2021-09-05-scientific-activity-our-group" >}})
+-   [Научная деятельность нашей группы]({{% relref "2021-09-05-scientific-activity-our-group" %}})
 
 
 ## <span class="section-num">8</span> Гранты {#гранты}
@@ -160,8 +161,8 @@ slug: "research"
 
 ### <span class="section-num">8.1</span> Общая информация {#общая-информация}
 
--   [Как ссылаться на грант]({{< relref "2023-07-14-how-specify-grant" >}})
--   [Поиск грантов]({{< relref "2023-12-18-finding-grants" >}})
+-   [Как ссылаться на грант]({{% relref "2023-07-14-how-specify-grant" %}})
+-   [Поиск грантов]({{% relref "2023-12-18-finding-grants" %}})
 
 
 ### <span class="section-num">8.2</span> Выполненные гранты {#выполненные-гранты}
@@ -180,12 +181,12 @@ slug: "research"
 
 ### <span class="section-num">8.3</span> Подготовка грантов {#подготовка-грантов}
 
--   [Подготовка грантов]({{< relref "2021-10-09-grants-preparation" >}})
+-   [Подготовка грантов]({{% relref "2021-10-09-grants-preparation" %}})
 
 
 ### <span class="section-num">8.4</span> Выполнение грантов {#выполнение-грантов}
 
--   [Выполнение грантов]({{< relref "2023-07-15-grants-implementation" >}})
+-   [Выполнение грантов]({{% relref "2023-07-15-grants-implementation" %}})
 
 
 ## <span class="section-num">9</span> Научные журналы {#научные-журналы}
@@ -193,33 +194,33 @@ slug: "research"
 
 ### <span class="section-num">9.1</span> Научные издательства {#научные-издательства}
 
--   [Издательство MDPI]({{< relref "2022-01-17-mdpi-publishing-house" >}})
+-   [Издательство MDPI]({{% relref "2022-01-17-mdpi-publishing-house" %}})
 
 
 ### <span class="section-num">9.2</span> Научные журналы {#научные-журналы}
 
--   [Журнал Mathematics]({{< relref "2021-07-15-journal-mathematics" >}})
--   [Редактирование. Discrete and Continuous Models]({{< relref "2021-02-26-editing-discrete-continuous-models" >}})
+-   [Журнал Mathematics]({{% relref "2021-07-15-journal-mathematics" %}})
+-   [Редактирование. Discrete and Continuous Models]({{% relref "2021-02-26-editing-discrete-continuous-models" %}})
 
 
 ### <span class="section-num">9.3</span> Где публиковаться {#где-публиковаться}
 
--   [Специальность 1.2.2. Где публиковаться]({{< relref "2023-11-22-specialty-1_2_2-where-publish" >}})
+-   [Специальность 1.2.2. Где публиковаться]({{% relref "2023-11-22-specialty-1_2_2-where-publish" %}})
 
 
 ## <span class="section-num">10</span> Конференции {#конференции}
 
--   [Участие в научных конференциях]({{< relref "2023-05-06-scientific-conferences-participation" >}})
+-   [Участие в научных конференциях]({{% relref "2023-05-06-scientific-conferences-participation" %}})
 
 
 ## <span class="section-num">11</span> Научные семинары {#научные-семинары}
 
--   [Научный семинар Математическое моделирование]({{< relref "2022-02-18-workshop-mathematical-modeling" >}})
+-   [Научный семинар Математическое моделирование]({{% relref "2022-02-18-workshop-mathematical-modeling" %}})
 
 
 ## <span class="section-num">12</span> Контакты {#контакты}
 
--   [Научные контакты]({{< relref "2022-05-07-scientific-contacts" >}})
+-   [Научные контакты]({{% relref "2022-05-07-scientific-contacts" %}})
 
 
 ## <span class="section-num">13</span> Библиометрические показатели {#библиометрические-показатели}
@@ -290,7 +291,7 @@ slug: "research"
 
 ### <span class="section-num">14.1</span> arXiv.org {#arxiv-dot-org}
 
--   [Репозиторий препринтов arXiv.org]({{< relref "2026-07-21--preprint-repository-arxiv-org" >}})
+-   [Репозиторий препринтов arXiv.org]({{% relref "2026-07-21--preprint-repository-arxiv-org" %}})
 -   arXiv: <http://arxiv.org/a/kulyabov_d_1>
 -   Мои категорий arXiv (разрешено поручительство).
     -   cs.MS (Mathematical Software) --- Математическое программное обеспечение.

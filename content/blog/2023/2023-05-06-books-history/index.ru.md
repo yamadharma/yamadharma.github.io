@@ -21,7 +21,7 @@ slug: "books-history"
 
 ### <span class="section-num">1.1</span> 2023 {#2023}
 
--   <span class="timestamp-wrapper"><span class="timestamp">[2021-01-01 Пт 13:53] </span></span> [Гаранина, М. Б. (2021): Записки исторической сплетницы]({{< relref "2021-01-01-garanina_book_notes-historical-gossip_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   <span class="timestamp-wrapper"><span class="timestamp">[2021-01-01 Пт 13:53] </span></span> [Гаранина, М. Б. (2021): Записки исторической сплетницы]({{% relref "2021-01-01-garanina_book_notes-historical-gossip_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ## <span class="section-num">2</span> Темы {#темы}
@@ -29,7 +29,7 @@ slug: "books-history"
 
 ### <span class="section-num">2.1</span> Средневековье {#средневековье}
 
--   [Гаранина, М. Б. (2021): Записки исторической сплетницы]({{< relref "2021-01-01-garanina_book_notes-historical-gossip_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Гаранина, М. Б. (2021): Записки исторической сплетницы]({{% relref "2021-01-01-garanina_book_notes-historical-gossip_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ## <span class="section-num">3</span> Библиография {#библиография}

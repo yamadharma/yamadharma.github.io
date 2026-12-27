@@ -312,6 +312,6 @@ slug: "course-mathematical-modeling"
 
 ## <span class="section-num">4</span> Оценивание {#оценивание}
 
--   [Критериальное оценивание лабораторных работ]({{< relref "2020-10-12-criteria-based-assessment-laboratory-work" >}})
--   [Критериальное оценивание докладов]({{< relref "2020-12-08-criteria-assessment-presentation" >}})
--   [Критериальное оценивание групповых проектов]({{< relref "2025-02-06--criterion-based-assessment-group-projects" >}})
+-   [Критериальное оценивание лабораторных работ]({{% relref "2020-10-12-criteria-based-assessment-laboratory-work" %}})
+-   [Критериальное оценивание докладов]({{% relref "2020-12-08-criteria-assessment-presentation" %}})
+-   [Критериальное оценивание групповых проектов]({{% relref "2025-02-06--criterion-based-assessment-group-projects" %}})

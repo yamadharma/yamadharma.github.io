@@ -32,9 +32,9 @@ menu:
 
 ## <span class="section-num">2</span> Общая информация {#общая-информация}
 
--   [Маршрутизация. VyOS]({{< relref "2022-06-03-routing-vyos" >}})
--   [Сборка образа VyOS]({{< relref "2023-07-06-vyos-build" >}})
--   [Сборка образа VyOS. Репозиторий]({{< relref "2023-07-16-vyos-build-repository" >}})
+-   [Маршрутизация. VyOS]({{% relref "2022-06-03-routing-vyos" %}})
+-   [Сборка образа VyOS]({{% relref "2023-07-06-vyos-build" %}})
+-   [Сборка образа VyOS. Репозиторий]({{% relref "2023-07-16-vyos-build-repository" %}})
 -   Сайты:
     -   Сайт: <https://vyos.net/>.
     -   Снепшоты: <https://vyos.net/get/nightly-builds/>.

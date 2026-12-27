@@ -18,12 +18,12 @@ Fish. Полезные плагины.
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   Для установки можно использовать Fisher (см. [Fish. Менеджер плагинов Fisher]({{< relref "2025-02-14--fish-plugin-manager-fisher" >}})).
+-   Для установки можно использовать Fisher (см. [Fish. Менеджер плагинов Fisher]({{% relref "2025-02-14--fish-plugin-manager-fisher" %}})).
 
 
 ## <span class="section-num">2</span> Поддержка git flow {#поддержка-git-flow}
 
--   [Рабочий процесс Gitflow]({{< relref "2021-04-18-gitflow-workflow" >}})
+-   [Рабочий процесс Gitflow]({{% relref "2021-04-18-gitflow-workflow" %}})
 
 
 ### <span class="section-num">2.1</span> plugin-git-flow {#plugin-git-flow}
@@ -80,7 +80,7 @@ Fish. Полезные плагины.
 ### <span class="section-num">4.1</span> PatrickF1/fzf.fish {#patrickf1-fzf-dot-fish}
 
 -   Репозиторий: <https://github.com/PatrickF1/fzf.fish>
--   [Fish. Плагин PatrickF1/fzf.fish]({{< relref "2025-02-27--fish-plugins-patrickf1-fzf-fish" >}})
+-   [Fish. Плагин PatrickF1/fzf.fish]({{% relref "2025-02-27--fish-plugins-patrickf1-fzf-fish" %}})
 -   Установка пререквизитов:
     ```shell
     emerge app-shells/fish
@@ -88,7 +88,7 @@ Fish. Полезные плагины.
     emerge sys-apps/bat
     emerge sys-apps/fd
     ```
--   Установка (системный пакет, репозиторий `guru`, см. [Gentoo. Дополнительные репозитории]({{< relref "2023-10-01-gentoo-additional-repositories" >}})):
+-   Установка (системный пакет, репозиторий `guru`, см. [Gentoo. Дополнительные репозитории]({{% relref "2023-10-01-gentoo-additional-repositories" %}})):
     ```shell
     fisher install PatrickF1/fzf.fish
     ```

@@ -2,7 +2,7 @@
 title: "Организация рабочего каталога"
 author: ["Dmitry S. Kulyabov"]
 date: 2021-08-01T15:51:00+03:00
-lastmod: 2026-07-02T16:54:00+03:00
+lastmod: 2026-12-05T21:12:00+03:00
 categories: ["self-management"]
 draft: false
 slug: "organization-working-directory"
@@ -20,9 +20,9 @@ slug: "organization-working-directory"
 
 ### <span class="section-num">1.1</span> Общая информация {#общая-информация}
 
--   [Подходы к организации структуры файлов]({{< relref "2025-10-05--approaches-organizing-file-structure" >}})
+-   [Подходы к организации структуры файлов]({{% relref "2025-10-05--approaches-organizing-file-structure" %}})
 -   Все свои рабочие материалы держу в каталоге `~/work`.
--   Этот каталог синхронизируется на все мои компьютеры (см. [Синхронизация файлов с помощью syncthing]({{< relref "2021-08-01-synchronizing-files-syncthing" >}})).
+-   Этот каталог синхронизируется на все мои компьютеры (см. [Синхронизация файлов с помощью syncthing]({{% relref "2021-08-01-synchronizing-files-syncthing" %}})).
 -   Для работ, не предназначенных для синхронизации на все компьютеры, используется каталог `~/work-local`.
     -   Возможно использование для временных файлов, очень больших файлов и т.д.
 
@@ -94,3 +94,9 @@ slug: "organization-working-directory"
 
 
 #### <span class="section-num">1.3.14</span> typo {#typo}
+
+
+## <span class="section-num">2</span> Утилиты {#утилиты}
+
+-   [Набор скриптов для организации домашнего каталога homedir-kit]({{% relref "2026-12-05--scripts-organizing-home-directory-homedir-kit" %}})
+-   [Управление файлами конфигурации. Домашний каталог. Chezmoi]({{% relref "2022-10-28-configuration-file-management-chezmoi" %}})

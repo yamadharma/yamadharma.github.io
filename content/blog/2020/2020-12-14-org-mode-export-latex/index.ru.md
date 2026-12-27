@@ -15,7 +15,7 @@ slug: "org-mode-export-latex"
 
 {{< toc >}}
 
-Общие настройки экспорта из org-mode описаны в [Org-mode. Экспорт]({{< relref "2020-12-10-org-mode-export" >}}).
+Общие настройки экспорта из org-mode описаны в [Org-mode. Экспорт]({{% relref "2020-12-10-org-mode-export" %}}).
 
 
 ## <span class="section-num">1</span> Параметры экспорта {#параметры-экспорта}

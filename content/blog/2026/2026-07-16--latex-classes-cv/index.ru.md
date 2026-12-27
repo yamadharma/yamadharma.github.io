@@ -29,7 +29,7 @@ LaTeX. Классы для резюме.
 
 -   Подходит для большинства профессиональных и академических резюме.
 -   Предлагает несколько готовых стилей (`classic`, `casual`, `banking` и др.) и цветовых тем.
--   Не поддерживает BibLaTeX (см. [bibtex vs biblatex]({{< relref "2022-09-11-bibtex-biblatex" >}})).
+-   Не поддерживает BibLaTeX (см. [bibtex vs biblatex]({{% relref "2022-09-11-bibtex-biblatex" %}})).
 
 
 ### <span class="section-num">2.2</span> koma-moderncvclassic {#koma-moderncvclassic}

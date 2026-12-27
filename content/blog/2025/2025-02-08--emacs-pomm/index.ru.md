@@ -20,8 +20,8 @@ Emacs. Пакет pomm.
 
 -   Страница: <https://sqrtminusone.xyz/packages/pomm/>
 -   Репозиторий: <https://github.com/SqrtMinusOne/pomm.el>
--   Реализация техник _Pomodoro_ (см. [Метод pomodoro]({{< relref "2022-12-18-pomodoro" >}})) и _Third Time_.
--   Управление на основе transient (см.  [Emacs. Пакет transient]({{< relref "2024-10-26-emacs-transient" >}})).
+-   Реализация техник _Pomodoro_ (см. [Метод pomodoro]({{% relref "2022-12-18-pomodoro" %}})) и _Third Time_.
+-   Управление на основе transient (см.  [Emacs. Пакет transient]({{% relref "2024-10-26-emacs-transient" %}})).
 
 
 ## <span class="section-num">2</span> Использование {#использование}

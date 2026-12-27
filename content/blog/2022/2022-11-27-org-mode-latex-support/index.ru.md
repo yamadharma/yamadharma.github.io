@@ -21,11 +21,11 @@ Org-mode. Поддержка LaTeX.
 
 ## <span class="section-num">2</span> Форматирование уравнений {#форматирование-уравнений}
 
--   [Org-mode. Нумерация уравнений LaTeX]({{< relref "2022-11-27-org-mode-latex-equation-numbering" >}})
--   [Org-mode. Предпросмотр TeX]({{< relref "2024-01-06-org-mode-latex-preview" >}})
+-   [Org-mode. Нумерация уравнений LaTeX]({{% relref "2022-11-27-org-mode-latex-equation-numbering" %}})
+-   [Org-mode. Предпросмотр TeX]({{% relref "2024-01-06-org-mode-latex-preview" %}})
 
 
 ## <span class="section-num">3</span> Экспорт {#экспорт}
 
--   [Org-mode. Экспорт в LaTeX]({{< relref "2020-12-14-org-mode-export-latex" >}})
--   [Org-mode. Презентации. Beamer]({{< relref "2021-06-16-org-mode-prezentation-beamer" >}})
+-   [Org-mode. Экспорт в LaTeX]({{% relref "2020-12-14-org-mode-export-latex" %}})
+-   [Org-mode. Презентации. Beamer]({{% relref "2021-06-16-org-mode-prezentation-beamer" %}})

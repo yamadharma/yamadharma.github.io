@@ -18,14 +18,14 @@ slug: "scientific-programming"
 
 ## <span class="section-num">1</span> Общие вопросы {#общие-вопросы}
 
--   [Научное программное обеспечение]({{< relref "2021-08-25-scientific-software" >}})
+-   [Научное программное обеспечение]({{% relref "2021-08-25-scientific-software" %}})
 
 
 ## <span class="section-num">2</span> Языки научного программирования {#языки-научного-программирования}
 
--   [Язык программирования Octave]({{< relref "2021-08-26-octave-programming-language" >}})
+-   [Язык программирования Octave]({{% relref "2021-08-26-octave-programming-language" %}})
 
 
 ## <span class="section-num">3</span> Разные разработки {#разные-разработки}
 
--   [Телеграм-бот на python]({{< relref "2023-12-18-telegram-bot-python" >}})
+-   [Телеграм-бот на python]({{% relref "2023-12-18-telegram-bot-python" %}})

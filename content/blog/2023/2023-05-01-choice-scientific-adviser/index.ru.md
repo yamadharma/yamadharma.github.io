@@ -2,7 +2,7 @@
 title: "Выбор научного руководителя"
 author: ["Dmitry S. Kulyabov"]
 date: 2023-05-01T10:52:00+03:00
-lastmod: 2024-10-02T14:12:00+03:00
+lastmod: 2026-11-18T21:47:00+03:00
 tags: ["science-being"]
 categories: ["science"]
 draft: false
@@ -17,6 +17,8 @@ slug: "choice-scientific-adviser"
 
 
 ## <span class="section-num">1</span> Роль научного руководителя {#роль-научного-руководителя}
+
+-   [Научный руководитель и научный консультант]({{% relref "2026-11-18--scientific-supervisor-consultant" %}})
 
 
 ### <span class="section-num">1.1</span> Формальная роль научного руководителя {#формальная-роль-научного-руководителя}

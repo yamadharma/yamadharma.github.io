@@ -65,12 +65,12 @@ slug: "mail-synchronization-mbsync"
     </div>
 -   Делаем конфигурационный файл для _mbsync_. Файл называется `~/.config/isyncrc`.
 -   Чтобы не хранить пароли в конфигурационном файле (оператор `Pass`) будем использовать хранение пароля, совместимое с _emacs_ (с использованием оператора `PassCmd`):
-    -   в файле `~/.authinfo.gpg` (см. [Emacs. Почта. Парольная аутентификация]({{< relref "2021-01-22-mail-password-authentication" >}})):
+    -   в файле `~/.authinfo.gpg` (см. [Emacs. Почта. Парольная аутентификация]({{% relref "2021-01-22-mail-password-authentication" %}})):
         -   структура команды:
             ```conf-unix
             PassCmd "gpg -q --for-your-eyes-only --no-tty -d ~/.authinfo.gpg | awk '/machine account@example.com/ {print $6}'"
             ```
-    -   в менеджере паролей _pass_ (см. [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}})):
+    -   в менеджере паролей _pass_ (см. [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}})):
 
         -   структура команды:
 
@@ -104,13 +104,13 @@ slug: "mail-synchronization-mbsync"
     Timeout 120
     ```
 -   Вместо `pass` можно использовать `gopass`. При последовательном запуске нескольких `pass` утилита может не находить ключ _pgp_.
--   Папки IMAP можно получить либо через web-интерфейс, либо в командной строке (см. [Запросы по протоколу imap из командной строки]({{< relref "2024-04-13-imap-queries-command-line" >}}))
+-   Папки IMAP можно получить либо через web-интерфейс, либо в командной строке (см. [Запросы по протоколу imap из командной строки]({{% relref "2024-04-13-imap-queries-command-line" %}}))
 
 
 #### <span class="section-num">3.4.1</span> Gmail {#gmail}
 
 -   <https://www.google.com/intl/ru/gmail/about/>
--   [Почта. Google. Настройка почтового клиента]({{< relref "2021-07-06-mail-google-configuring-mail-client" >}})
+-   [Почта. Google. Настройка почтового клиента]({{% relref "2021-07-06-mail-google-configuring-mail-client" %}})
 -   Из-за структуры тегов Gmail необходимо явно задавать названия почтовых ящиков в директивах `Far` и `Near`.
 -   Синхронизацию папки `Отправленные` можно отключить. Google сохраняет всю электронную почту в папке `Все сообщения`. В результате можно получить локальные дубликаты.
 -   Рекомендуется на сайте Gmail настроить в пункте `Настройки > Пересылка и POP/IMAP > Доступ по протоколу IMAP` (`Settings` &gt; `Forwarding and POP/IMAP` &gt; `IMAP Access`):
@@ -118,7 +118,7 @@ slug: "mail-synchronization-mbsync"
     -   ~~отметить `Автоматическое стирание выключено (ожидать, пока клиент не обновит данные на сервере)` (`Turn Auto Expunge Off`)~~;
     -   отметить `Архивировать сообщение (по умолчанию)` (`Archive message (default)`).
     -   ~~отметить `Отправить письмо в корзину` (`Send email to trash`)~~.
--   При использовании двуфакторной аутентификации (2FA) необходимо использовать _пароль приложения_ (см. [Почта. Подключение к Google]({{< relref "2020-12-25-mail-google-connect" >}})).
+-   При использовании двуфакторной аутентификации (2FA) необходимо использовать _пароль приложения_ (см. [Почта. Подключение к Google]({{% relref "2020-12-25-mail-google-connect" %}})).
     ```conf-unix
     # IMAPAccount (gmail)
 
@@ -337,9 +337,9 @@ slug: "mail-synchronization-mbsync"
 #### <span class="section-num">3.4.5</span> Yandex {#yandex}
 
 -   <https://yandex.ru/>
--   [Почта. Yandex. Настройка почтового клиента]({{< relref "2021-07-04-mail-yandex-configuring-mail-client" >}})
+-   [Почта. Yandex. Настройка почтового клиента]({{% relref "2021-07-04-mail-yandex-configuring-mail-client" %}})
 -   Пароли приложений
-    -   При подключении паролей приложений обычные пароли использовать не получится. Придётся сгенерить пароль приложения (см. [Почта. Yandex. Пароли приложений]({{< relref "2021-11-01-mail-yandex-application-passwords" >}})).
+    -   При подключении паролей приложений обычные пароли использовать не получится. Придётся сгенерить пароль приложения (см. [Почта. Yandex. Пароли приложений]({{% relref "2021-11-01-mail-yandex-application-passwords" %}})).
     -   Для паролей `pass`:
         -   Пароль для приложения почты можно назвать `account@yandex.ru@apppassword@mail`.
         -   Пароль для smtp следует именовать как `account@yandex.ru@smtp.yandex.ru` (это тот же пароль для почтового приложения).
@@ -382,9 +382,9 @@ slug: "mail-synchronization-mbsync"
 
 #### <span class="section-num">3.4.6</span> Mail.ru {#mail-dot-ru}
 
--   [Почта. Mail.ru. Настройка почтового клиента]({{< relref "2021-07-04-mail-mail-ru-configuring-mail-client" >}})
+-   [Почта. Mail.ru. Настройка почтового клиента]({{% relref "2021-07-04-mail-mail-ru-configuring-mail-client" %}})
 -   Пароли приложений
-    -   При подключении паролей приложений обычные пароли использовать не получится. Придётся сгенерить пароль приложения (см. [Пароли mail.ru]({{< relref "2022-10-27-mail-ru-passwords" >}})).
+    -   При подключении паролей приложений обычные пароли использовать не получится. Придётся сгенерить пароль приложения (см. [Пароли mail.ru]({{% relref "2022-10-27-mail-ru-passwords" %}})).
     -   Для паролей `pass`:
         -   Пароль для приложения почты можно назвать `account@mail.ru@apppassword@mail`.
         -   Пароль для smtp следует именовать как `account@mail.ru@smtp.mail.ru` (это тот же пароль для почтового приложения).
@@ -473,8 +473,8 @@ slug: "mail-synchronization-mbsync"
 
 #### <span class="section-num">3.4.7</span> Office365 {#office365}
 
--   [Почта. Office365. Настройка почтового клиента]({{< relref "2021-07-04-mail-office365-configuring-mail-client" >}})
--   Названия IMAP-ящиков даётся в модифицированной кодировке UTF-7 (см. [Почта. Кодировка папок IMAP]({{< relref "2021-07-04-mail-imap-folder-encoding" >}})).
+-   [Почта. Office365. Настройка почтового клиента]({{% relref "2021-07-04-mail-office365-configuring-mail-client" %}})
+-   Названия IMAP-ящиков даётся в модифицированной кодировке UTF-7 (см. [Почта. Кодировка папок IMAP]({{% relref "2021-07-04-mail-imap-folder-encoding" %}})).
 
 <!--list-separator-->
 
@@ -570,13 +570,13 @@ slug: "mail-synchronization-mbsync"
               smtpmail-smtp-service 587)
         ```
 
-        -   Для smtp следует именовать пароль _pass_ как `account@example.com@smtp.office365.com` (см. [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}})).
+        -   Для smtp следует именовать пароль _pass_ как `account@example.com@smtp.office365.com` (см. [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}})).
 
 <!--list-separator-->
 
 2.  Аутентификация _Oauth2_ с _DavMail_
 
-    -   Аутентификацию _oauth2_ можно настроить с помощью _DavMail_ (см. [DavMail]({{< relref "2022-04-10-davmail" >}})).
+    -   Аутентификацию _oauth2_ можно настроить с помощью _DavMail_ (см. [DavMail]({{% relref "2022-04-10-davmail" %}})).
     -   Сначала настройте _DavMail_ аутентификацией `O365Interactive` или `O365Manual`, а потом переключите в режим `O365Modern`.
     -   В конфигурации меняется блок аутентификации:
         ```conf-unix
@@ -602,12 +602,12 @@ slug: "mail-synchronization-mbsync"
               smtpmail-smtp-service 1025)
         ```
 
-        -   Для smtp следует именовать пароль _pass_ как `account@example.com@localhost` (см. [Менеджер паролей pass]({{< relref "2021-04-28-password-manager-pass" >}})).
+        -   Для smtp следует именовать пароль _pass_ как `account@example.com@localhost` (см. [Менеджер паролей pass]({{% relref "2021-04-28-password-manager-pass" %}})).
 
 
 #### <span class="section-num">3.4.8</span> Yahoo.com {#yahoo-dot-com}
 
--   [Почта. Yahoo.com. Настройка почтового клиента]({{< relref "2022-04-26-mail-yahoo-com-configuring-mail-client" >}})
+-   [Почта. Yahoo.com. Настройка почтового клиента]({{% relref "2022-04-26-mail-yahoo-com-configuring-mail-client" %}})
 -   Конфигурация:
     ```conf-unix
     ## IMAPAccount (Yahoo.com)
@@ -696,7 +696,7 @@ slug: "mail-synchronization-mbsync"
 ### <span class="section-num">4.1</span> Настройка синхронизации {#настройка-синхронизации}
 
 -   Будем настраивать синхронизацию нескольких учётных записей.
--   Для хранения паролей будем использовать аутентификацию, совместимую с emacs (например, файл формата `.authinfo`) (см. [Emacs. Почта. Парольная аутентификация]({{< relref "2021-01-22-mail-password-authentication" >}})).
+-   Для хранения паролей будем использовать аутентификацию, совместимую с emacs (например, файл формата `.authinfo`) (см. [Emacs. Почта. Парольная аутентификация]({{% relref "2021-01-22-mail-password-authentication" %}})).
 
 
 ### <span class="section-num">4.2</span> Запуск из командной строки {#запуск-из-командной-строки}
@@ -769,7 +769,7 @@ slug: "mail-synchronization-mbsync"
 ### <span class="section-num">5.1</span> Удаление дубликатов {#удаление-дубликатов}
 
 -   При копировании могут возникать дубликаты сообщений.
--   Их можно удалить (см. [Почта. Удаление дубликатов сообщений из локальных почтовых ящиков]({{< relref "2021-09-09-removing-duplicate-messages" >}})).
+-   Их можно удалить (см. [Почта. Удаление дубликатов сообщений из локальных почтовых ящиков]({{% relref "2021-09-09-removing-duplicate-messages" %}})).
 
 
 ## <span class="section-num">6</span> Перенос почтовых файлов на другую машину {#перенос-почтовых-файлов-на-другую-машину}

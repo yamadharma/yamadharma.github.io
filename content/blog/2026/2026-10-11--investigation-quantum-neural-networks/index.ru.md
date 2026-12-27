@@ -16,7 +16,7 @@ slug: "investigation-quantum-neural-networks"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   [Квантовые нейронные сети]({{< relref "2026-10-11--quantum-neural-networks" >}})
+-   [Квантовые нейронные сети]({{% relref "2026-10-11--quantum-neural-networks" %}})
 -   Использование квантовых нейронных сетей для моделирования.
 
 
@@ -157,7 +157,7 @@ slug: "investigation-quantum-neural-networks"
 
 ## <span class="section-num">3</span> Планы работ {#планы-работ}
 
--   Следует использовать структуру IMRAD ([Структура IMRAD]({{< relref "2024-01-05-imrad-structure" >}})):
+-   Следует использовать структуру IMRAD ([Структура IMRAD]({{% relref "2024-01-05-imrad-structure" %}})):
     -   теория;
     -   методика и инструменты;
     -   эксперимент и результаты

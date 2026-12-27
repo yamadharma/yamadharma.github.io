@@ -21,14 +21,14 @@ slug: "landau-lev-davidovich-biography"
 
 ### <span class="section-num">1.1</span> Книги, посвящённые Ландау {#книги-посвящённые-ландау}
 
--   [Горобец, Б. С. (2009): Круг Ландау]({{< relref "2013-05-05-gorobets_book-mv_landau-entourage_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Горобец, Б. С. (2009): Круг Ландау]({{% relref "2013-05-05-gorobets_book-mv_landau-entourage_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 -   Наверное самая фундаментальная на сегодняшний день книга о Ландау.
 -   Начинайте читать про Ландау с этой книги.
 
 
 ### <span class="section-num">1.2</span> Школа Ландау {#школа-ландау}
 
--   [Каганов, М. И. (1998): Школа Ландау: что я о ней думаю]({{< relref "2015-12-13-kaganov_book_landau-school_ru" >}}) [<a href="#citeproc_bib_item_2">2</a>].
+-   [Каганов, М. И. (1998): Школа Ландау: что я о ней думаю]({{% relref "2015-12-13-kaganov_book_landau-school_ru" %}}) [<a href="#citeproc_bib_item_2">2</a>].
 
 
 ## <span class="section-num">2</span> Библиография {#библиография}

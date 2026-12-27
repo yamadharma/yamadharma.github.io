@@ -37,7 +37,7 @@ slug: "keymap-control-kanata"
 
 ### <span class="section-num">2.1</span> Gentoo {#gentoo}
 
--   Репозиторий karma (см. [Gentoo. Репозиторий karma]({{< relref "2024-05-25-gentoo-karma-repository" >}})):
+-   Репозиторий karma (см. [Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})):
     ```shell
     emerge app-misc/kanata
     ```
@@ -343,8 +343,8 @@ slug: "keymap-control-kanata"
 
 ## <span class="section-num">6</span> Примеры конфигураций {#примеры-конфигураций}
 
--   [kanata. Клавиша Caps Lock]({{< relref "2025-05-06--kanata-capslock" >}})
--   [kanata. Русская раскладка]({{< relref "2025-04-21--kanata-russian-layout" >}})
--   [Пример конфигурации раскладки клавиатуры]({{< relref "2025-04-23--kanata-configuration-example" >}})
--   [kanata. Настройка Home Row Mods]({{< relref "2025-05-01--kanata-home-row-mods" >}})
--   [kanata. Настройка Caps Word]({{< relref "2025-05-05--kanata-capsword" >}})
+-   [kanata. Клавиша Caps Lock]({{% relref "2025-05-06--kanata-capslock" %}})
+-   [kanata. Русская раскладка]({{% relref "2025-04-21--kanata-russian-layout" %}})
+-   [Пример конфигурации раскладки клавиатуры]({{% relref "2025-04-23--kanata-configuration-example" %}})
+-   [kanata. Настройка Home Row Mods]({{% relref "2025-05-01--kanata-home-row-mods" %}})
+-   [kanata. Настройка Caps Word]({{% relref "2025-05-05--kanata-capsword" %}})

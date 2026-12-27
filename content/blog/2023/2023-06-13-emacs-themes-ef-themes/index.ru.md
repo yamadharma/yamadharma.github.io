@@ -25,7 +25,7 @@ slug: "emacs-themes-ef-themes"
     -   GitHub: <https://github.com/protesilaos/ef-themes>
     -   GitLab: <https://gitlab.com/protesilaos/ef-themes>
 -   Автор: Протесилаос Ставру
--   У автора ещё один набор тем: _modus_ (см. [Emacs. Темы. Modus-themes]({{< relref "2023-02-15-emacs-themes-modus-themes" >}}))
+-   У автора ещё один набор тем: _modus_ (см. [Emacs. Темы. Modus-themes]({{% relref "2023-02-15-emacs-themes-modus-themes" %}}))
 
 
 ## <span class="section-num">2</span> Пример конфигурации {#пример-конфигурации}

@@ -90,7 +90,7 @@ Emacs-пакет org-roam.
 
 ### <span class="section-num">2.4</span> Zettelkasten {#zettelkasten}
 
--   [Метод Zettelkasten]({{< relref "2021-02-18-zettelkasten-method" >}})
+-   [Метод Zettelkasten]({{% relref "2021-02-18-zettelkasten-method" %}})
 
 
 #### <span class="section-num">2.4.1</span> zetteldesk.el {#zetteldesk-dot-el}
@@ -108,12 +108,12 @@ Emacs-пакет org-roam.
 #### <span class="section-num">2.4.3</span> org-workbench {#org-workbench}
 
 -   Реализует систему цифровых карточек для работы в духе Zettelkasten.
--   [Emacs. Пакет org-workbench]({{< relref "2026-02-28--emacs-org-workbench" >}})
+-   [Emacs. Пакет org-workbench]({{% relref "2026-02-28--emacs-org-workbench" %}})
 
 
 ### <span class="section-num">2.5</span> Folgezettel {#folgezettel}
 
--   [Нумерация Folgezettel]({{< relref "2025-02-08--folgezettel-numbering" >}})
+-   [Нумерация Folgezettel]({{% relref "2025-02-08--folgezettel-numbering" %}})
 
 
 #### <span class="section-num">2.5.1</span> org-roam-folgezettel {#org-roam-folgezettel}
@@ -130,13 +130,13 @@ Emacs-пакет org-roam.
 #### <span class="section-num">2.5.3</span> folgezett {#folgezett}
 
 -   Репозиторий: <https://github.com/landerwells/folgezett.el>
--   [Org-roam. Пакет folgezett]({{< relref "2026-10-30--org-roam-package-folgezett" >}})
+-   [Org-roam. Пакет folgezett]({{% relref "2026-10-30--org-roam-package-folgezett" %}})
 
 
 ### <span class="section-num">2.6</span> Дневник {#дневник}
 
--   [Emacs. Пакет org-daily-reflection]({{< relref "2025-06-06--emacs-org-daily-reflection" >}})
--   [Org-roam. Daily notes]({{< relref "2025-06-08--org-roam-daily-notes" >}})
+-   [Emacs. Пакет org-daily-reflection]({{% relref "2025-06-06--emacs-org-daily-reflection" %}})
+-   [Org-roam. Daily notes]({{% relref "2025-06-08--org-roam-daily-notes" %}})
 
 
 ### <span class="section-num">2.7</span> Разные улучшения {#разные-улучшения}
@@ -177,7 +177,7 @@ Emacs-пакет org-roam.
 
 ## <span class="section-num">3</span> Особенности при использовании {#особенности-при-использовании}
 
--   [Org-roam. Экспорт в Hugo]({{< relref "2022-11-23-org-roam-hugo-export" >}})
+-   [Org-roam. Экспорт в Hugo]({{% relref "2022-11-23-org-roam-hugo-export" %}})
 
 
 ## <span class="section-num">4</span> Ресурсы {#ресурсы}

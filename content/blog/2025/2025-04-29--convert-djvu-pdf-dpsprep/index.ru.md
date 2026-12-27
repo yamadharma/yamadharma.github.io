@@ -28,7 +28,7 @@ slug: "convert-djvu-pdf-dpsprep"
 
 ### <span class="section-num">2.1</span> Gentoo {#gentoo}
 
--   Оверлей karma ([Gentoo. Репозиторий karma]({{< relref "2024-05-25-gentoo-karma-repository" >}})):
+-   Оверлей karma ([Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})):
     ```shell
     emerge dpsprep
     ```

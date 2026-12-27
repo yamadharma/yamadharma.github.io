@@ -72,7 +72,7 @@ Proxmox Backup Server.
     ```
 
     -   `tag` задаёт используемый vlan.
--   Подключим QEMU Guest Agent (см. [KVM. QEMU Guest Agent]({{< relref "2024-09-05-kvm-qemu-guest-agent" >}})):
+-   Подключим QEMU Guest Agent (см. [KVM. QEMU Guest Agent]({{% relref "2024-09-05-kvm-qemu-guest-agent" %}})):
     ```shell
     qm set 150 --agent enabled=1,fstrim_cloned_disks=1
     ```
@@ -151,7 +151,7 @@ Proxmox Backup Server.
     ```
 
 
-### <span class="section-num">3.2</span> Скрипты для тьюнинга (см. [Proxmox. Вспомогательные скрипты]({{< relref "2024-06-04-proxmox-helper-scripts" >}})) {#скрипты-для-тьюнинга--см-dot-proxmox-dot-вспомогательные-скрипты--dot-dot-notes-public-20240604133400-proxmox-вспомогательные-скрипты-dot-md}
+### <span class="section-num">3.2</span> Скрипты для тьюнинга (см. [Proxmox. Вспомогательные скрипты]({{% relref "2024-06-04-proxmox-helper-scripts" %}})) {#скрипты-для-тьюнинга--см-dot-proxmox-dot-вспомогательные-скрипты--dot-dot-notes-public-20240604133400-proxmox-вспомогательные-скрипты-dot-md}
 
 -   Proxmox Backup Server Post Install
     ```shell
@@ -170,7 +170,7 @@ Proxmox Backup Server.
 
 ### <span class="section-num">3.4</span> Безопасность {#безопасность}
 
--   Установите и настройте fail2ban (см. [fail2ban. Основные настройки]({{< relref "2023-10-30-fail2ban-basic-settings" >}})):
+-   Установите и настройте fail2ban (см. [fail2ban. Основные настройки]({{% relref "2023-10-30-fail2ban-basic-settings" %}})):
     ```shell
     apt install fail2ban
     ```
@@ -270,7 +270,7 @@ Proxmox Backup Server.
 
 #### <span class="section-num">5.1.4</span> Очистка хранилища {#очистка-хранилища}
 
--   [Ротирование бэкапов]({{< relref "2025-03-11--backup-rotation" >}})
+-   [Ротирование бэкапов]({{% relref "2025-03-11--backup-rotation" %}})
 -   _GC Schedule_ --- периодичность выполнения сборки мусора, фактически выполняет задачу дедупликации.
 -   Prune Schedule --- периодичность очистки хранилища от устаревших резервных копий.
 -   Опции очистки устаревших копий (Prune Options) можно настроить как сразу, так и потом, либо изменить в любое удобное время.

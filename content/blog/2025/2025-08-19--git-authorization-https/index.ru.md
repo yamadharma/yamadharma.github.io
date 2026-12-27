@@ -162,7 +162,7 @@ git pull
 
 #### <span class="section-num">3.3.3</span> Вариант. Хранение в менеджере паролей gopass {#вариант-dot-хранение-в-менеджере-паролей-gopass}
 
--   [gopass. Интеграция с git]({{< relref "2025-08-19--gopass-integration-git" >}})
+-   [gopass. Интеграция с git]({{% relref "2025-08-19--gopass-integration-git" %}})
 
 
 ## <span class="section-num">4</span> Рекомендации по безопасности {#рекомендации-по-безопасности}

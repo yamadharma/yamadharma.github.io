@@ -45,7 +45,7 @@ slug: "scientific-conferences-participation"
 
 ## <span class="section-num">3</span> International Conference Information and Telecommunication Technologies and Mathematical Modeling of High-Tech Systems (ITTMM) {#international-conference-information-and-telecommunication-technologies-and-mathematical-modeling-of-high-tech-systems--ittmm}
 
--   Локальная конференция (см. [Конференция ITTMM]({{< relref "2021-04-06-ittmm-conference" >}})).
+-   Локальная конференция (см. [Конференция ITTMM]({{% relref "2021-04-06-ittmm-conference" %}})).
 -   <https://events.rudn.ru/category/6/>
 
 
@@ -80,17 +80,17 @@ slug: "scientific-conferences-participation"
 
 ## <span class="section-num">4</span> Курышкинские чтения {#курышкинские-чтения}
 
--   [Курышкинские чтения]({{< relref "2024-03-27-kuryshkin-readings" >}})
+-   [Курышкинские чтения]({{% relref "2024-03-27-kuryshkin-readings" %}})
 
 
 ## <span class="section-num">5</span> Saratov Fall Meeting (SFM) {#saratov-fall-meeting--sfm}
 
--   [Конференция Saratov Fall Meeting]({{< relref "2023-07-05-conference-saratov-fall-meeting" >}})
+-   [Конференция Saratov Fall Meeting]({{% relref "2023-07-05-conference-saratov-fall-meeting" %}})
 
 
 ### <span class="section-num">5.1</span> 2023 {#2023}
 
--   [Конференция Saratov Fall Meeting 2023]({{< relref "2023-08-25-conference-saratov-fall-meeting-2023" >}})
+-   [Конференция Saratov Fall Meeting 2023]({{% relref "2023-08-25-conference-saratov-fall-meeting-2023" %}})
 
 
 ## <span class="section-num">6</span> Информационные технологии и нанотехнологии (ИТНТ) [International Conference on Information Technology and Nanotechnology (ITNT)] {#информационные-технологии-и-нанотехнологии--итнт--international-conference-on-information-technology-and-nanotechnology--itnt}
@@ -109,7 +109,7 @@ slug: "scientific-conferences-participation"
 
 ## <span class="section-num">7</span> Компьютерная алгебра [Computer Algebra] {#компьютерная-алгебра-computer-algebra}
 
--   [Конференция Computer Algebra]({{< relref "2021-06-28-conference-computer-algebra" >}})
+-   [Конференция Computer Algebra]({{% relref "2021-06-28-conference-computer-algebra" %}})
 
 
 ### <span class="section-num">7.1</span> 2021 {#2021}

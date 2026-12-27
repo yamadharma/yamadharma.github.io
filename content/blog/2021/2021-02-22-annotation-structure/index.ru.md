@@ -49,7 +49,7 @@ slug: "annotation-structure"
 
 ## <span class="section-num">3</span> Структура аннотации {#структура-аннотации}
 
--   Аннотация следует определённой структуре [<a href="#citeproc_bib_item_1">1</a>; <a href="#citeproc_bib_item_2">2</a>] (см. [Gibson, B. F. (2011) Editorial: Structured abstracts: A key to enhanced information transfer]({{< relref "2025-02-22--gibson_2011_structured-abstracts_en" >}})):
+-   Аннотация следует определённой структуре [<a href="#citeproc_bib_item_1">1</a>; <a href="#citeproc_bib_item_2">2</a>] (см. [Gibson, B. F. (2011) Editorial: Structured abstracts: A key to enhanced information transfer]({{% relref "2025-02-22--gibson_2011_structured-abstracts_en" %}})):
     -   Background (Предпосылки);
     -   Purpose (Цель);
     -   Method (Методы);

@@ -21,7 +21,7 @@ slug: "books-modeling"
 
 ### <span class="section-num">1.1</span> Статистическое моделирование {#статистическое-моделирование}
 
--   [Талеб, Н. Н. (2001) Incerto]({{< relref "2025-04-10--taleb_mvbook_incerto_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Талеб, Н. Н. (2001) Incerto]({{% relref "2025-04-10--taleb_mvbook_incerto_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ## <span class="section-num">2</span> Библиография {#библиография}

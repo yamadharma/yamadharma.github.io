@@ -1,0 +1,24 @@
+{{ $currentPage := . }}
+{{ $backlinks := slice }}
+{{ $pathBase := .File.ContentBaseName }}
+{{ $pathBaseRe := printf `["/(]%s["/)]` $pathBase }}
+
+{{ range where site.RegularPages "RelPermalink" "ne" $currentPage.RelPermalink }}
+  {{ if (findRE $pathBaseRe .RawContent 1) }}
+    {{ $backlinks = $backlinks | append . }}
+  {{ end }}
+{{ end }}
+
+{{ if $backlinks }}
+    <div class="backlinks">
+      <div class="mb-1 font-semibold tracking-tight">
+        {{ (T "backlinks") | default "Backlinks" }}
+      </div>
+      <ul class="list-disc list-inside">
+	{{ range $backlinks }}
+	<li>
+	  <a href="{{ .RelPermalink }}" class="backlink">{{ .Title }}</a></li>
+	{{ end }}
+      </ul>
+    </div>
+{{ end }}

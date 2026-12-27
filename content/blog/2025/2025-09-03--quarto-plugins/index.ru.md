@@ -29,12 +29,12 @@ Quarto. Плагины.
 
 ## <span class="section-num">3</span> Mustache {#mustache}
 
--   [Подстановка Mustache]({{< relref "2025-09-03--mustache-substitution" >}})
+-   [Подстановка Mustache]({{% relref "2025-09-03--mustache-substitution" %}})
 
 
 ### <span class="section-num">3.1</span> quarto-partials {#quarto-partials}
 
--   [Quarto. Плагин quarto-partials]({{< relref "2025-09-05--quarto-plugin-quarto-partials" >}})
+-   [Quarto. Плагин quarto-partials]({{% relref "2025-09-05--quarto-plugin-quarto-partials" %}})
 
 
 ## <span class="section-num">4</span> Форматирование кода {#форматирование-кода}
@@ -42,7 +42,7 @@ Quarto. Плагины.
 
 ### <span class="section-num">4.1</span> minted-quarto {#minted-quarto}
 
--   [Quarto. Плагин minted-quarto]({{< relref "2025-09-22--quarto-plugin-minted-quarto" >}})
+-   [Quarto. Плагин minted-quarto]({{% relref "2025-09-22--quarto-plugin-minted-quarto" %}})
 
 
 ## <span class="section-num">5</span> Диаграммы {#диаграммы}
@@ -50,7 +50,7 @@ Quarto. Плагины.
 
 ### <span class="section-num">5.1</span> pandoc-ext/diagram {#pandoc-ext-diagram}
 
--   [Quarto. Плагин pandoc-ext/diagram]({{< relref "2025-10-12--quarto-plugin-pandoc-diagram" >}})
+-   [Quarto. Плагин pandoc-ext/diagram]({{% relref "2025-10-12--quarto-plugin-pandoc-diagram" %}})
 -   Поддерживает разные реализации диаграмм.
 
 

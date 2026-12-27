@@ -16,13 +16,13 @@ slug: "research-article-structure"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   Рассматриваем 3 взгляда на структуру статьи (см. [Синтаксис, семантика, прагматика]({{< relref "2023-05-08-syntax-semantics-pragmatics" >}})).
+-   Рассматриваем 3 взгляда на структуру статьи (см. [Синтаксис, семантика, прагматика]({{% relref "2023-05-08-syntax-semantics-pragmatics" %}})).
 
 
 ## <span class="section-num">2</span> Синтаксис {#синтаксис}
 
 -   Синтаксис научной статьи строится на основе стандарта IMRAD.
--   [Структура исследовательской статьи по IMRAD]({{< relref "2024-01-21-structure-imrad-research-article" >}})
+-   [Структура исследовательской статьи по IMRAD]({{% relref "2024-01-21-structure-imrad-research-article" %}})
 
 
 ## <span class="section-num">3</span> Семантика {#семантика}

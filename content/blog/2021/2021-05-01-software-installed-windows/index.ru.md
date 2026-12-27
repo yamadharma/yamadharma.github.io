@@ -23,7 +23,7 @@ slug: "software-installed-windows"
 
 ## <span class="section-num">2</span> Базовые настройки {#базовые-настройки}
 
--   Вначале устанавливается пакетный менеджер _Chocolatey_ (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})).
+-   Вначале устанавливается пакетный менеджер _Chocolatey_ (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})).
     -   Установка проводится в PowerShell.
         -   PowerShell должен быть запущен с правами администратора.
         -   Проще всего запустить его комбинаций клавиш `Win+X`.
@@ -155,7 +155,7 @@ slug: "software-installed-windows"
 
 ### <span class="section-num">9.1</span> Средство управления версиями git {#средство-управления-версиями-git}
 
--   Установим средство управления версиями git (см. [Система контроля версий git]({{< relref "2020-12-07-git-cvs" >}})) через пакетный менеджер:
+-   Установим средство управления версиями git (см. [Система контроля версий git]({{% relref "2020-12-07-git-cvs" %}})) через пакетный менеджер:
     ```shell
     choco install git
     ```

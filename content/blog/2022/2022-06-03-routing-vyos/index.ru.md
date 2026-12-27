@@ -25,13 +25,13 @@ slug: "routing-vyos"
     -   Документация: <https://docs.vyos.io/>.
     -   Документация в `pdf`: <https://buildmedia.readthedocs.org/media/pdf/vyos/latest/vyos.pdf>.
     -   Блог: <https://blog.vyos.io/>.
--   Поддержка Vagrant (см. [Использование vagrant]({{< relref "2021-11-12-using-vagrant" >}})).
+-   Поддержка Vagrant (см. [Использование vagrant]({{% relref "2021-11-12-using-vagrant" %}})).
     -   Образы для Vagrant: <https://app.vagrantup.com/vyos/>.
     -   Плагин для Vagrant: <https://github.com/higebu/vagrant-vyos>.
 -   Форк проекта _Vyatta_.
 -   Реализовано на основе дистрибутива Debian.
 -   Система команд похожа на Juniper.
--   Подсистема маршрутизации основывается на проекте FRRouting (см. [Маршрутизация. FRRouting]({{< relref "2022-06-02-routing-frrouting" >}})).
+-   Подсистема маршрутизации основывается на проекте FRRouting (см. [Маршрутизация. FRRouting]({{% relref "2022-06-02-routing-frrouting" %}})).
 -   Можно купить аппаратную платформу, на которой возможно развернуть маршрутизатор:
     -   <https://aliexpress.ru/popular/vyos-router.html>
     -   <https://aliexpress.ru/item/1005003378019857.html>
@@ -39,7 +39,7 @@ slug: "routing-vyos"
 
 ## <span class="section-num">2</span> Модель распространения {#модель-распространения}
 
--   Можно собрать самому из исходного кода (см. [Сборка образа VyOS]({{< relref "2023-07-06-vyos-build" >}})).
+-   Можно собрать самому из исходного кода (см. [Сборка образа VyOS]({{% relref "2023-07-06-vyos-build" %}})).
 -   Образы LTS можно скачивать за плату.
     -   Для учебных заведений и некоммерческих организаций предоставляется бесплатный доступ к релизам.
 -   Образы для rolling релизов можно скачивать бесплатно.
@@ -66,7 +66,7 @@ slug: "routing-vyos"
 
 ## <span class="section-num">4</span> Конфигурирование {#конфигурирование}
 
--   [VyOS. Конфигурирование]({{< relref "2026-10-18--vyos-configuration" >}})
+-   [VyOS. Конфигурирование]({{% relref "2026-10-18--vyos-configuration" %}})
 
 
 ## <span class="section-num">5</span> Ресурсы {#ресурсы}
@@ -88,6 +88,6 @@ slug: "routing-vyos"
 
 ## <span class="section-num">7</span> Образы операционной системы {#образы-операционной-системы}
 
--   [GNS3. Образ VyOS]({{< relref "2022-07-14-gns3-vyos" >}})
--   [Сборка образа VyOS]({{< relref "2023-07-06-vyos-build" >}})
--   [Сборка образа VyOS. Репозиторий]({{< relref "2023-07-16-vyos-build-repository" >}})
+-   [GNS3. Образ VyOS]({{% relref "2022-07-14-gns3-vyos" %}})
+-   [Сборка образа VyOS]({{% relref "2023-07-06-vyos-build" %}})
+-   [Сборка образа VyOS. Репозиторий]({{% relref "2023-07-16-vyos-build-repository" %}})

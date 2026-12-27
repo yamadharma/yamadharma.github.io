@@ -18,13 +18,13 @@ slug: "moodle-learning-management-system"
 
 ## <span class="section-num">1</span> Администрирование {#администрирование}
 
--   [Moodle. Обновление]({{< relref "2024-09-15-moodle-upgrade" >}})
--   [Moodle. Администрирование. Moosh]({{< relref "2025-08-21--moodle-administration-moosh" >}})
+-   [Moodle. Обновление]({{% relref "2024-09-15-moodle-upgrade" %}})
+-   [Moodle. Администрирование. Moosh]({{% relref "2025-08-21--moodle-administration-moosh" %}})
 
 
 ## <span class="section-num">2</span> Литература {#литература}
 
--   [Тунда, В. А. &amp; Тунда, Е. А. (2015) Оценивание, принятое в рамках болонского процесса и в системе Moodle]({{< relref "2025-02-04--tunda_2015_assessment-moodle_ru" >}}) [<a href="#citeproc_bib_item_1">1</a>]
+-   [Тунда, В. А. &amp; Тунда, Е. А. (2015) Оценивание, принятое в рамках болонского процесса и в системе Moodle]({{% relref "2025-02-04--tunda_2015_assessment-moodle_ru" %}}) [<a href="#citeproc_bib_item_1">1</a>]
 
 
 ## <span class="section-num">3</span> Библиография {#библиография}

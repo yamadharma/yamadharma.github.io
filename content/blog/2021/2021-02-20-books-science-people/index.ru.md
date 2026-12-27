@@ -21,13 +21,13 @@ slug: "books-science-people"
 
 ### <span class="section-num">1.1</span> 2013 {#2013}
 
--   <span class="timestamp-wrapper"><span class="timestamp">[2013-01-03 Чт 13:17] </span></span> [Горобец Б. С. - Круг Ландау]({{< relref "2013-05-05-gorobets_book-mv_landau-entourage_ru" >}}) [NO_ITEM_DATA:gorobets_book-landau-entourage_ru; cite: <a href="#citeproc_bib_item_2">2</a>]
+-   <span class="timestamp-wrapper"><span class="timestamp">[2013-01-03 Чт 13:17] </span></span> [Горобец Б. С. - Круг Ландау]({{% relref "2013-05-05-gorobets_book-mv_landau-entourage_ru" %}}) [NO_ITEM_DATA:gorobets_book-landau-entourage_ru; cite: <a href="#citeproc_bib_item_2">2</a>]
 
 
 ### <span class="section-num">1.2</span> 2015 {#2015}
 
--   <span class="timestamp-wrapper"><span class="timestamp">[2015-12-13 Вс 19:42] </span></span> [Каганов, М. И. (1998): Школа Ландау: что я о ней думаю]({{< relref "2015-12-13-kaganov_book_landau-school_ru" >}}) [<a href="#citeproc_bib_item_3">3</a>].
--   <span class="timestamp-wrapper"><span class="timestamp">[2015-04-16 Чт 11:23] </span></span> [Ширах, Р. (2014): Ночь физиков Гейзенберг, Ган, Вайцзеккер и немецкая бомба]({{< relref "2015-04-16-schirach_book_nacht-physiker_ru" >}}) [<a href="#citeproc_bib_item_4">4</a>].
+-   <span class="timestamp-wrapper"><span class="timestamp">[2015-12-13 Вс 19:42] </span></span> [Каганов, М. И. (1998): Школа Ландау: что я о ней думаю]({{% relref "2015-12-13-kaganov_book_landau-school_ru" %}}) [<a href="#citeproc_bib_item_3">3</a>].
+-   <span class="timestamp-wrapper"><span class="timestamp">[2015-04-16 Чт 11:23] </span></span> [Ширах, Р. (2014): Ночь физиков Гейзенберг, Ган, Вайцзеккер и немецкая бомба]({{% relref "2015-04-16-schirach_book_nacht-physiker_ru" %}}) [<a href="#citeproc_bib_item_4">4</a>].
 
 
 ## <span class="section-num">2</span> Темы {#темы}
@@ -38,8 +38,8 @@ slug: "books-science-people"
 
 #### <span class="section-num">2.1.1</span> Ландау Лев Давидович {#ландау-лев-давидович}
 
--   [Горобец, Б. С. (2009): Круг Ландау]({{< relref "2013-05-05-gorobets_book-mv_landau-entourage_ru" >}}) [<a href="#citeproc_bib_item_2">2</a>]
--   [Каганов, М. И. (1998): Школа Ландау: что я о ней думаю]({{< relref "2015-12-13-kaganov_book_landau-school_ru" >}}) [<a href="#citeproc_bib_item_3">3</a>].
+-   [Горобец, Б. С. (2009): Круг Ландау]({{% relref "2013-05-05-gorobets_book-mv_landau-entourage_ru" %}}) [<a href="#citeproc_bib_item_2">2</a>]
+-   [Каганов, М. И. (1998): Школа Ландау: что я о ней думаю]({{% relref "2015-12-13-kaganov_book_landau-school_ru" %}}) [<a href="#citeproc_bib_item_3">3</a>].
 
 
 #### <span class="section-num">2.1.2</span> Эйнштейн Альберт {#эйнштейн-альберт}

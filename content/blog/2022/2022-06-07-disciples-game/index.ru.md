@@ -34,7 +34,7 @@ Disciples.
 
 ### <span class="section-num">2.2</span> Disciples II {#disciples-ii}
 
--   [Disciples II]({{< relref "2022-06-07-disciples2" >}})
+-   [Disciples II]({{% relref "2022-06-07-disciples2" %}})
 -   Disciples II: Dark Prophecy (локализована как «Disciples II. Канун Рагнарека» компанией «Руссобит-М» и как «Disciples II: Тёмное пророчество» компанией «Акелла») --- вторая игра в серии (2002-й год).
 -   Disciples II: Gallean's Return (локализована как «Disciples II: Возвращение Галлеана» компанией «Акелла») --- объединение двух дополнений к Disciples II:
     -   Disciples II: Servants of the Dark (локализована как «Disciples II: Гвардия Тьмы» компанией «Руссобит-М» и как «Disciples II: Служители тьмы» компанией «Акелла») --- дополнение к Disciples II, добавляющее две кампании из трёх миссий за фракции демонов и нежити.

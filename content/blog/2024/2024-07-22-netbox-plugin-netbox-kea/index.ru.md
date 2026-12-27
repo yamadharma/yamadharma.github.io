@@ -7,7 +7,7 @@ draft: false
 slug: "netbox-plugin-netbox-kea"
 ---
 
-Плагин для получения информации из Kea DHCP-сервера (см. [Сервер DHCP Kea]({{< relref "2024-06-18-dhcp-kea-server" >}}))
+Плагин для получения информации из Kea DHCP-сервера (см. [Сервер DHCP Kea]({{% relref "2024-06-18-dhcp-kea-server" %}}))
 
 <!--more-->
 
@@ -30,7 +30,7 @@ slug: "netbox-plugin-netbox-kea"
 
 ## <span class="section-num">2</span> Установка {#установка}
 
--   [NetBox. Плагины]({{< relref "2024-07-22-netbox-plugins" >}})
+-   [NetBox. Плагины]({{% relref "2024-07-22-netbox-plugins" %}})
 -   Включите плагин в `configuration.py`:
     ```yaml
     PLUGINS = ["netbox_kea"]
@@ -57,7 +57,7 @@ slug: "netbox-plugin-netbox-kea"
 
 ## <span class="section-num">3</span> Настройка сервера kea {#настройка-сервера-kea}
 
--   На сервере Kea должен быть подключён доступ по сети к агенту (см. [DHCP. Установка сервера DHCP Kea]({{< relref "2024-05-07-dhcp-server-installation" >}})).
+-   На сервере Kea должен быть подключён доступ по сети к агенту (см. [DHCP. Установка сервера DHCP Kea]({{% relref "2024-05-07-dhcp-server-installation" %}})).
 -   В файле конфигурации `kea-dhcp4.conf` добавьте хук:
     ```js-json
     {

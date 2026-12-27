@@ -51,7 +51,7 @@ slug: "network-management-netdisco"
 
 ### <span class="section-num">1.3</span> Сравнение с LibreNMS {#сравнение-с-librenms}
 
--   [Система мониторинга LibreNMS]({{< relref "2023-03-20-librenms-monitoring-system" >}})
+-   [Система мониторинга LibreNMS]({{% relref "2023-03-20-librenms-monitoring-system" %}})
 
 <div class="table-caption">
   <span class="table-number">&#1058;&#1072;&#1073;&#1083;&#1080;&#1094;&#1072; 1:</span>

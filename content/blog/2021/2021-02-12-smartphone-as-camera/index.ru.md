@@ -44,7 +44,7 @@ slug: "smartphone-as-camera"
 
 #### <span class="section-num">1.1.2</span> Windows {#windows}
 
--   Установка с помощью менеджера пакетов Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{< relref "2021-01-18-package-manager-windows-chocolatey" >}})).
+-   Установка с помощью менеджера пакетов Chocolatey (см. [Пакетный менеджер для Windows. Chocolatey]({{% relref "2021-01-18-package-manager-windows-chocolatey" %}})).
     ```shell
     choco install droidcamclient
     ```

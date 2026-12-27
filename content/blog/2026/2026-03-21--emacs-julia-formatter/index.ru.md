@@ -19,7 +19,7 @@ Emacs. Пакет julia-formatter.
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
 -   Репозиторий: <https://codeberg.org/FelipeLema/julia-formatter.el>
--   Использует JuliaFormatter.jl ([Julia. Форматирование кода]({{< relref "2026-03-21--julia-code-formatting" >}})).
+-   Использует JuliaFormatter.jl ([Julia. Форматирование кода]({{% relref "2026-03-21--julia-code-formatting" %}})).
 
 
 ## <span class="section-num">2</span> Базовая настройка {#базовая-настройка}

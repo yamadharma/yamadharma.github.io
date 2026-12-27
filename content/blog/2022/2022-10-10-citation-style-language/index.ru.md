@@ -45,7 +45,7 @@ slug: "citation-style-language"
 
 -   Zotero: <https://www.zotero.org/>.
 -   Mendeley: <http://mendeley.com/>.
--   Pandoc (см. [Pandoc]({{< relref "2021-08-28-pandoc" >}})) поддерживает цитаты в форматах CSL, YAML и JSON и может отображать их с использованием стилей CSL.
+-   Pandoc (см. [Pandoc]({{% relref "2021-08-28-pandoc" %}})) поддерживает цитаты в форматах CSL, YAML и JSON и может отображать их с использованием стилей CSL.
 
 
 ## <span class="section-num">3</span> Использование CSL в LaTeX {#использование-csl-в-latex}
@@ -100,4 +100,4 @@ slug: "citation-style-language"
 
 ### <span class="section-num">6.1</span> Стили CSL для библиографии ГОСТ {#стили-csl-для-библиографии-гост}
 
--   [Библиография. CSL. ГОСТ]({{< relref "2022-12-15-csl-gost" >}})
+-   [Библиография. CSL. ГОСТ]({{% relref "2022-12-15-csl-gost" %}})

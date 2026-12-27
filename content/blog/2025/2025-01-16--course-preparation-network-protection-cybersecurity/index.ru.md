@@ -18,7 +18,7 @@ slug: "course-preparation-network-protection-cybersecurity"
 
 ## <span class="section-num">1</span> Общая информация {#общая-информация}
 
--   Для практических занятий используется киберполигон Ampire (см. [Киберполигон Ampire]({{< relref "2025-04-09--ampire-training-ground" >}})).
+-   Для практических занятий используется киберполигон Ampire (см. [Киберполигон Ampire]({{% relref "2025-04-09--ampire-training-ground" %}})).
 
 
 ## <span class="section-num">2</span> Методические материалы {#методические-материалы}

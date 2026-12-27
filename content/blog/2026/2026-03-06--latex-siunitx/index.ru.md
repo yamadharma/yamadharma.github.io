@@ -135,7 +135,7 @@ LaTeX. Пакет siunitx
 
 ## <span class="section-num">6</span> Совместная работа пакета siunitx и окружения tabularray {#совместная-работа-пакета-siunitx-и-окружения-tabularray}
 
--   Можно использовать совместно с пакетом tabularray (см. [LaTeX. Пакет tabularray]({{< relref "2025-07-13--latex_пакет_tabularray" >}}))
+-   Можно использовать совместно с пакетом tabularray (см. [LaTeX. Пакет tabularray]({{% relref "2025-07-13--latex_пакет_tabularray" %}}))
 
 
 ### <span class="section-num">6.1</span> Подключение {#подключение}

@@ -64,5 +64,5 @@ slug: "scientific-school-mathematical-modeling"
 
 ## <span class="section-num">3</span> Исследования {#исследования}
 
--   [Научная школа. Научные задачи]({{< relref "2021-02-20-scientific-school-scientific-goals" >}})
--   [Научная школа. Возможные инновации]({{< relref "2022-04-07-scientific-school-possible-innovations" >}})
+-   [Научная школа. Научные задачи]({{% relref "2021-02-20-scientific-school-scientific-goals" %}})
+-   [Научная школа. Возможные инновации]({{% relref "2022-04-07-scientific-school-possible-innovations" %}})

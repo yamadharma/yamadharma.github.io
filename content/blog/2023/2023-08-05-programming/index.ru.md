@@ -18,14 +18,14 @@ slug: "programming"
 
 ## <span class="section-num">1</span> Методики программирования {#методики-программирования}
 
--   [Литературное программирование]({{< relref "2023-08-05-literate-programming" >}})
+-   [Литературное программирование]({{% relref "2023-08-05-literate-programming" %}})
 
 
 ## <span class="section-num">2</span> Языки программирования {#языки-программирования}
 
--   [Python. Особенность языка]({{< relref "2023-11-18-python-language-specifics" >}})
+-   [Python. Особенность языка]({{% relref "2023-11-18-python-language-specifics" %}})
 
 
 ## <span class="section-num">3</span> Поддержка программирования {#поддержка-программирования}
 
--   [Инкрементальный парсер tree-sitter]({{< relref "2025-11-25--incremental-parser-tree-sitter" >}})
+-   [Инкрементальный парсер tree-sitter]({{% relref "2025-11-25--incremental-parser-tree-sitter" %}})

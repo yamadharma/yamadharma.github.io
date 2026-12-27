@@ -20,7 +20,7 @@ slug: "rudn-esystem"
 
 -   Учебный портал (ТУИС --- Телекоммуникационная учебно-информационная система).
 -   Адрес: <https://esystem.rudn.ru/>.
--   Базируется на Moodle (см. [Система управления обучением Moodle]({{< relref "2024-09-15-moodle-learning-management-system" >}})).
+-   Базируется на Moodle (см. [Система управления обучением Moodle]({{% relref "2024-09-15-moodle-learning-management-system" %}})).
 
 
 ## <span class="section-num">2</span> Особенности реализации {#особенности-реализации}

@@ -153,7 +153,7 @@ Quarto. Оформление метаданных
         roles: "Conceived and designed the study, analysed the results and wrote the manuscript."
     ```
 
--   Можно использовать таксономию CRediT (см. [DCM. Авторская этика]({{< relref "2024-08-10-dcm-author-ethics" >}})):
+-   Можно использовать таксономию CRediT (см. [DCM. Авторская этика]({{% relref "2024-08-10-dcm-author-ethics" %}})):
     ```yaml
     author:
     ​  - name: Josiah Carberry
@@ -339,7 +339,7 @@ Quarto. Оформление метаданных
     ---
     ```
 
--   Если вы выбираете лицензию Creative Commons (см. [Лицензии Creative Commons]({{< relref "2021-02-22-creative-commons-licenses" >}})), вы можете просто указать аббревиатуру:
+-   Если вы выбираете лицензию Creative Commons (см. [Лицензии Creative Commons]({{% relref "2021-02-22-creative-commons-licenses" %}})), вы можете просто указать аббревиатуру:
     ```yaml
     ---
     license: "CC BY"

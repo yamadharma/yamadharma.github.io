@@ -15,4 +15,4 @@ slug: "ns3-network-simulator"
 
 @hugo:{{&lt; toc &gt;}}@@
 
--   [Установка NS-3]({{< relref "2022-10-03-ns3-installation" >}})
+-   [Установка NS-3]({{% relref "2022-10-03-ns3-installation" %}})

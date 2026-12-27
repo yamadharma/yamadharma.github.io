@@ -23,7 +23,7 @@ slug: "bibliography-managers"
 
 -   Сайт: <https://www.jabref.org/>
 -   Написан на Java.
--   [Менеджеры библиографии. Jabref]({{< relref "../2026/20261226T184800--менеджеры_библиографии_jabref.md" >}})
+-   [Менеджеры библиографии. Jabref]({{% relref "2026-12-26--bibliography-managers-jabref" %}})
 
 
 ### <span class="section-num">1.2</span> Zotero {#zotero}
@@ -56,4 +56,4 @@ slug: "bibliography-managers"
 
 ## <span class="section-num">3</span> Функционал {#функционал}
 
--   [Цитируй, пока пишешь (cite-as-you-write)]({{< relref "../2026/20261226T201200--цитируи_пока_пишешь_cite_as_you_write.md" >}})
+-   [Цитируй, пока пишешь (cite-as-you-write)]({{% relref "2026-12-26--cite-as-you-write" %}})

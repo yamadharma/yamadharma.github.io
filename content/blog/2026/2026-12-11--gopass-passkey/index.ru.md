@@ -16,4 +16,4 @@ gopass. Поддержка passkey.
 
 ## <span class="section-num">1</span> passless {#passless}
 
--   [Технология passkey. Реализация passless]({{< relref "20260704T212000--технология_passkey_реализация_passless.md" >}})
+-   [Технология passkey. Реализация passless]({{% relref "2026-07-04--passkey-passless" %}})

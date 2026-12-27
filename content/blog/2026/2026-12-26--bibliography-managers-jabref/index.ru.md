@@ -79,4 +79,4 @@ slug: "bibliography-managers-jabref"
 ### <span class="section-num">2.4</span> REST-API jablssrv (jabsrv) {#rest-api-jablssrv--jabsrv}
 
 -   jabsrv --- HTTP-сервер, реализующий REST API (Jersey + Grizzly)
-    -   реализует механизм _цитируй, пока пишешь_ ([Цитируй, пока пишешь (cite-as-you-write)]({{< relref "20261226T201200--цитируи_пока_пишешь_cite_as_you_write.md" >}})).
+    -   реализует механизм _цитируй, пока пишешь_ ([Цитируй, пока пишешь (cite-as-you-write)]({{% relref "2026-12-26--cite-as-you-write" %}})).

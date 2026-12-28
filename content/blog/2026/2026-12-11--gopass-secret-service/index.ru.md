@@ -2,7 +2,7 @@
 title: "gopass. Поддержка Secret Service"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-12-11T21:02:00+03:00
-lastmod: 2026-12-28T11:30:00+03:00
+lastmod: 2026-12-27T17:57:00+03:00
 draft: false
 slug: "gopass-secret-service"
 ---

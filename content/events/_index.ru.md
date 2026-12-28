@@ -1,5 +1,5 @@
 ---
-title: Выступления
+title: Recent & Upcoming Talks
 cms_exclude: true
 #url: talk
 

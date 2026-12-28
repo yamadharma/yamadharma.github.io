@@ -1,9 +1,3 @@
-## [1.1.16](https://github.com/yamadharma/yamadharma/compare/v1.1.15...v1.1.16) (2026-12-27)
-
-### Features
-
-* **post:** add new posts ([daf7425](https://github.com/yamadharma/yamadharma/commit/daf74254311834c278fb449e0e1981699840891d))
-
 ## [1.1.15](https://github.com/yamadharma/yamadharma/compare/v1.1.14...v1.1.15) (2026-11-01)
 
 ### Bug Fixes

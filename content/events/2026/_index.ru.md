@@ -1,4 +1,4 @@
 ---
 title: 2026
-view: card
+view: article-grid
 ---

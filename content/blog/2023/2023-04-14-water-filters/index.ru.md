@@ -2,7 +2,7 @@
 title: "Фильтры воды"
 author: ["Dmitry S. Kulyabov"]
 date: 2023-04-14T17:43:00+03:00
-lastmod: 2026-12-11T13:44:00+03:00
+lastmod: 2026-12-11T13:37:00+03:00
 tags: ["apartment"]
 categories: ["life"]
 draft: false
@@ -461,5 +461,3 @@ slug: "water-filters"
 2.  <span class="timestamp-wrapper"><span class="timestamp">[2026-12-11 Пт]</span></span>
 
     -   Померил давление.
-    -   Мерил при полном баке.
-    -   Показало 1.2 бар.

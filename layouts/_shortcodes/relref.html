@@ -1,0 +1,12 @@
+{{- $path := .Get 0 -}}
+{{- $page := site.GetPage $path -}}
+
+{{- if $page -}}
+  {{- /* 1. Добавляем ТЕКУЩУЮ страницу (.Page) в Store ЦЕЛЕВОЙ страницы ($page) */ -}}
+  {{- $page.Store.Add "backlinks" (slice .Page) -}}
+  
+  {{- /* 2. Возвращаем URL, как обычно */ -}}
+  {{- $page.RelPermalink -}}
+{{- else -}}
+  {{- errorf "relref: page not found: %s" $path -}}
+{{- end -}}

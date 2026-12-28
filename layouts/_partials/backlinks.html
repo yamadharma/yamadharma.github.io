@@ -1,0 +1,37 @@
+{{- $current := . -}}
+{{- $backlinks := slice -}}
+{{- $re := `\{\{[<%]\s*relref\s+(?:path=)?["']([^"'#]+)(?:#[^"']*)?["'][^}%>]*[>%]\}\}` -}}
+
+{{- range .Site.RegularPages -}}
+  {{- $candidate := . -}}
+  {{- if ne $candidate.RelPermalink $current.RelPermalink -}}
+    {{- $matched := false -}}
+    {{- range findRESubmatch $re $candidate.RawContent -}}
+      {{- $rawTarget := index . 1 -}}
+      {{- with $candidate.GetPage $rawTarget -}}
+        {{- if eq .RelPermalink $current.RelPermalink -}}
+          {{- $matched = true -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if $matched -}}
+      {{- $backlinks = $backlinks | append $candidate -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- with $backlinks -}}
+  <aside class="mt-10 pt-6 border-t border-gray-200 dark:border-gray-700">
+    <h2 class="text-lg font-semibold mb-3">Упоминается в материалах</h2>
+    <ul class="space-y-1.5 list-disc list-inside">
+      {{- range . -}}
+        <li>
+          <a href="{{ .RelPermalink }}" class="underline hover:opacity-80">{{ .Title }}</a>
+          {{- with .Section }}
+            <span class="text-xs opacity-60">({{ . }})</span>
+          {{- end -}}
+        </li>
+      {{- end -}}
+    </ul>
+  </aside>
+{{- end -}}

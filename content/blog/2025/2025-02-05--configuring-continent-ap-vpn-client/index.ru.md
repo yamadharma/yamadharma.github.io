@@ -108,7 +108,7 @@ apt install ztn-4.5.0-1269.ks1_amd64.deb
 
 #### <span class="section-num">4.2.2</span> Gentoo {#gentoo}
 
--   Установка из оверлея karma ([Gentoo. Репозиторий karma]({{% relref "2024-05-25-gentoo-karma-repository" %}})):
+-   Установка из оверлея karma ([Gentoo. Репозиторий karma]({{< relref "../2024/20240525205200-gentoo_репозитории_karma.md" >}})):
     ```shell
     emerge net-vpn/ztn
     ```

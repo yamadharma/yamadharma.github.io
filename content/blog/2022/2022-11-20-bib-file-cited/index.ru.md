@@ -29,7 +29,7 @@ slug: "bib-file-cited"
 
 -   CTAN: <https://ctan.org/pkg/bibexport>
 -   Поставляется в составе дистрибутива _TeX Live_.
--   Работает с полями bibtex, не поддерживает biblatex (см. [bibtex vs biblatex]({{% relref "2022-09-11-bibtex-biblatex" %}})).
+-   Работает с полями bibtex, не поддерживает biblatex (см. [bibtex vs biblatex]({{< relref "20220911202200-bibtex_vs_biblatex.md" >}})).
 -   Можно добавить свои поля.
 -   Не совместим с _biber_.
 
@@ -82,7 +82,7 @@ slug: "bib-file-cited"
 
 ### <span class="section-num">2.4</span> Jabref 5 {#jabref-5}
 
--   [Менеджеры библиографии. Jabref]({{% relref "2026-12-26--bibliography-managers-jabref" %}})
+-   [Менеджеры библиографии. Jabref]({{< relref "../2026/20261226T184800--менеджеры_библиографии_jabref.md" >}})
 -   Работает также с _biblatex_ и _biber_.
 -   Можно работать как в режиме командной строки, так и в режиме графического интерфейса.
 -   В версиях 5.10, 5.11 возникают проблемы при работе с командной строкой (<https://github.com/JabRef/jabref/issues/10380>).
@@ -107,7 +107,7 @@ slug: "bib-file-cited"
 
 ### <span class="section-num">2.5</span> Jabref 6 {#jabref-6}
 
--   [Менеджеры библиографии. Jabref]({{% relref "2026-12-26--bibliography-managers-jabref" %}})
+-   [Менеджеры библиографии. Jabref]({{< relref "../2026/20261226T184800--менеджеры_библиографии_jabref.md" >}})
 -   Работает также с _biblatex_ и _biber_.
 -   Утилита командной строки: `jabkit`:
     ```shell

@@ -2,7 +2,7 @@
 title: "Org-roam. Экспорт в Hugo slides"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-12-20T17:48:00+03:00
-lastmod: 2026-12-20T18:13:00+03:00
+lastmod: 2026-12-20T18:11:00+03:00
 tags: ["org-mode", "org-roam", "markdown", "hugo"]
 categories: ["computer-science"]
 draft: false
@@ -59,8 +59,17 @@ Org-roam. Экспорт в Hugo slides.
 
 ```
 
--   `export_hugo_custom_front_matter`
-    -   Единственный способ донести из org нестандартные поля (`event`, `location`, `slides`, вложенный `slides.theme`, вложенность в ox-hugo пишется как `:slides :theme "black"`).
+Несколько важных нюансов:
+
+-   **`EXPORT_HUGO_CUSTOM_FRONT_MATTER`** --- единственный способ донести из org нестандартные поля (`event`, `location`, `slides`, вложенный `slides.theme` --- вложенность в ox-hugo пишется как `:slides :theme "black"`).
+-   **Разделитель слайдов `---`** конфликтует с org (в org это кандидат в heading/список), поэтому тело презентации надёжнее целиком заворачивать в `#+begin_export md … #+end_export` --- оно попадёт в Markdown «как есть». Шорткоды reveal.js (`{{< slide >}}`, фрагменты, заметки) тоже кладите в этот блок.
+-   **`#+author:`** в шапке файла стоит очистить, чтобы ox-hugo не писал поле author туда, где вам не нужно.
+-   Экспорт: `C-c C-e H A` --- все поддеревья разом; точечный экспорт одного поддерева --- `C-c C-e H H`. Есть `org-hugo-auto-export-mode` --- пересборка Markdown при каждом сохранении. [`14`](https://ox-hugo.scripter.co/)
+-   В настройках Hugo нужно разрешить HTML в Markdown (`markup.goldmark.renderer: unsafe = true`), иначе содержимое из export-блоков, особенно со шорткодами, будет экранироваться.
+
+Альтернатива без ox-hugo: Hugo умеет нативно читать `.org` с front matter в org-ключах (`#+TITLE:`, `#+DATE:`), но для специфичных полей HugoBlox (вложенный `slides`, `date_end`, `event`) ox-hugo с кастомным front matter заметно удобнее --- он и был создан под Academic-тему.
+
+Могу собрать полный рабочий org-шаблон под ваш сайт с обеими страницами и виджетом «Talks» на главной --- скажите только, какой формат front matter у вас используется (TOML или YAML).
 
 
 ## <span class="section-num">2</span> Автоматическое преобразование в слайд {#автоматическое-преобразование-в-слайд}

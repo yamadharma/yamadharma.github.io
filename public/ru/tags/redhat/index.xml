@@ -1,0 +1,1614 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Redhat | Д. С. Кулябов</title><link>http://localhost:1313/ru/tags/redhat/</link><atom:link href="http://localhost:1313/ru/tags/redhat/index.xml" rel="self" type="application/rss+xml"/><description>Redhat</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><copyright>©</copyright><lastBuildDate>Thu, 19 Mar 2026 14:50:00 +0300</lastBuildDate><image><url>http://localhost:1313/media/icon_hu_6e20970f64d880d1.png</url><title>Redhat</title><link>http://localhost:1313/ru/tags/redhat/</link></image><item><title>Миграция на AlmaLinux</title><link>http://localhost:1313/ru/blog/2026/03/19/migrating-almalinux/</link><pubDate>Thu, 19 Mar 2026 14:50:00 +0300</pubDate><guid>http://localhost:1313/ru/blog/2026/03/19/migrating-almalinux/</guid><description>&lt;p&gt;Миграция на AlmaLinux.&lt;/p&gt;
+&lt;details class="print:hidden xl:hidden" &gt;
+&lt;summary&gt;Содержание&lt;/summary&gt;
+&lt;div class="text-sm"&gt;
+&lt;nav id="TableOfContents"&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#общая-информация"&gt;&lt;span class="section-num"&gt;1&lt;/span&gt; Общая информация&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#миграция"&gt;&lt;span class="section-num"&gt;1.1&lt;/span&gt; Миграция&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#этап-1-dot-подготовка-системы"&gt;&lt;span class="section-num"&gt;1.1.1&lt;/span&gt; Этап 1. Подготовка системы&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#этап-2-dot-запуск-миграции"&gt;&lt;span class="section-num"&gt;1.1.2&lt;/span&gt; Этап 2. Запуск миграции&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#этап-3-dot-завершение-и-проверка"&gt;&lt;span class="section-num"&gt;1.1.3&lt;/span&gt; Этап 3. Завершение и проверка&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#примечания"&gt;&lt;span class="section-num"&gt;1.2&lt;/span&gt; Примечания&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+&lt;/details&gt;
+&lt;h2 id="общая-информация"&gt;&lt;span class="section-num"&gt;1&lt;/span&gt; Общая информация&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Инструментарий: &lt;code&gt;almalinux-deploy&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Официальный скрипт от проекта AlmaLinux, предназначенный для автоматической конверсии систем, совместимых с Enterprise Linux (EL), в AlmaLinux.&lt;/li&gt;
+&lt;li&gt;Репозиторий:
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="миграция"&gt;&lt;span class="section-num"&gt;1.1&lt;/span&gt; Миграция&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Этапы необходимо выполнять последовательно.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="этап-1-dot-подготовка-системы"&gt;&lt;span class="section-num"&gt;1.1.1&lt;/span&gt; Этап 1. Подготовка системы&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Полное обновление системы:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf update -y
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo reboot
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Создание резервной копии.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Обеспечение стабильного подключения.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Миграция не должна прерываться.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Обязательно используйте терминальный мультиплексор, такой как &lt;code&gt;screen&lt;/code&gt; или &lt;code&gt;tmux&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="этап-2-dot-запуск-миграции"&gt;&lt;span class="section-num"&gt;1.1.2&lt;/span&gt; Этап 2. Запуск миграции&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Скачивание скрипта:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -O https://raw.githubusercontent.com/AlmaLinux/almalinux-deploy/master/almalinux-deploy.sh
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Запуск скрипта: Выполните скрипт с правами root.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-sh" data-lang="sh"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo bash almalinux-deploy.sh
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="этап-3-dot-завершение-и-проверка"&gt;&lt;span class="section-num"&gt;1.1.3&lt;/span&gt; Этап 3. Завершение и проверка&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Перезагрузка.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;После успешного завершения скрипта (вы увидите сообщение &amp;ldquo;Migration to AlmaLinux is completed&amp;rdquo;) необходимо перезагрузить систему для загрузки с ядром AlmaLinux.
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo reboot
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Проверка результата&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;После перезагрузки убедитесь, что миграция прошла успешно.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Проверьте файл релиза:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;cat /etc/almalinux-release
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Ожидаемый вывод: AlmaLinux X.Y (дата-версия)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Проверьте, что загружается ядро AlmaLinux:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo grubby --info DEFAULT &lt;span class="p"&gt;|&lt;/span&gt; grep AlmaLinux
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Вывод должен содержать &amp;#34;AlmaLinux&amp;#34; в названии ядра&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="примечания"&gt;&lt;span class="section-num"&gt;1.2&lt;/span&gt; Примечания&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Обработка репозиториев.
+&lt;ul&gt;
+&lt;li&gt;Скрипт сопоставляет репозитории для разных дистрибутивов.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Логирование и возобновление.
+&lt;ul&gt;
+&lt;li&gt;Все действия подробно логируются в файлы &lt;code&gt;/var/log/almalinux-deploy.log&lt;/code&gt; и &lt;code&gt;/var/log/almalinux-deploy.debug.log&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Если миграция прервется, её можно будет возобновить повторным запуском скрипта.&lt;/li&gt;
+&lt;li&gt;Состояние сохраняется в &lt;code&gt;/var/run/almalinux-deploy-statuses/&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Пользовательские ядра.
+&lt;ul&gt;
+&lt;li&gt;Если установлено нестандартное ядро (например, собственной сборки), оно будет помечено как стороннее, но не удалится автоматически.&lt;/li&gt;
+&lt;li&gt;В режиме Secure Boot такое ядро загрузиться не сможет, так как оно не подписано AlmaLinux.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Обновление деривативов RedHat</title><link>http://localhost:1313/ru/blog/2024/09/12/redhat-derivatives-update/</link><pubDate>Thu, 12 Sep 2024 12:48:00 +0300</pubDate><guid>http://localhost:1313/ru/blog/2024/09/12/redhat-derivatives-update/</guid><description>&lt;p&gt;Обновление деривативов RedHat.&lt;/p&gt;
+&lt;details class="print:hidden xl:hidden" &gt;
+&lt;summary&gt;Содержание&lt;/summary&gt;
+&lt;div class="text-sm"&gt;
+&lt;nav id="TableOfContents"&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#общая-информация"&gt;&lt;span class="section-num"&gt;1&lt;/span&gt; Общая информация&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#проект-elevate"&gt;&lt;span class="section-num"&gt;1.1&lt;/span&gt; Проект ELevate&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#scientific-linux-7"&gt;&lt;span class="section-num"&gt;1.1.1&lt;/span&gt; Scientific Linux 7&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#предварительные-действия"&gt;&lt;span class="section-num"&gt;1.2&lt;/span&gt; Предварительные действия&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#7-8"&gt;&lt;span class="section-num"&gt;2&lt;/span&gt; 7 → 8&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#обновление-centos-7-до-rocky-8"&gt;&lt;span class="section-num"&gt;2.1&lt;/span&gt; Обновление Centos 7 до Rocky 8&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#общая-информация"&gt;&lt;span class="section-num"&gt;2.1.1&lt;/span&gt; Общая информация&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#подготовка-к-обновлению"&gt;&lt;span class="section-num"&gt;2.1.2&lt;/span&gt; Подготовка к обновлению&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#обновление"&gt;&lt;span class="section-num"&gt;2.1.3&lt;/span&gt; Обновление&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#после-обновления"&gt;&lt;span class="section-num"&gt;2.1.4&lt;/span&gt; После обновления&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#8-9"&gt;&lt;span class="section-num"&gt;3&lt;/span&gt; 8 → 9&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#обновление-oracle-8-до-oracle-9"&gt;&lt;span class="section-num"&gt;3.1&lt;/span&gt; Обновление Oracle 8 до Oracle 9&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#общая-информация"&gt;&lt;span class="section-num"&gt;3.1.1&lt;/span&gt; Общая информация&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#подготовка-к-обновлению"&gt;&lt;span class="section-num"&gt;3.1.2&lt;/span&gt; Подготовка к обновлению&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#обновление"&gt;&lt;span class="section-num"&gt;3.1.3&lt;/span&gt; Обновление&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#после-обновления"&gt;&lt;span class="section-num"&gt;3.1.4&lt;/span&gt; После обновления&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#обновление-rocky-8-до-rocky-9"&gt;&lt;span class="section-num"&gt;3.2&lt;/span&gt; Обновление Rocky 8 до Rocky 9&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#общая-информация"&gt;&lt;span class="section-num"&gt;3.2.1&lt;/span&gt; Общая информация&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#подготовка-к-обновлению"&gt;&lt;span class="section-num"&gt;3.2.2&lt;/span&gt; Подготовка к обновлению&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#обновление"&gt;&lt;span class="section-num"&gt;3.2.3&lt;/span&gt; Обновление&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#после-обновления"&gt;&lt;span class="section-num"&gt;3.2.4&lt;/span&gt; После обновления&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#9-10"&gt;&lt;span class="section-num"&gt;4&lt;/span&gt; 9 → 10&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#обновление-alma-9-до-alma-10"&gt;&lt;span class="section-num"&gt;4.1&lt;/span&gt; Обновление Alma 9 до Alma 10&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#общая-информация"&gt;&lt;span class="section-num"&gt;4.1.1&lt;/span&gt; Общая информация&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#подготовка-к-обновлению"&gt;&lt;span class="section-num"&gt;4.1.2&lt;/span&gt; Подготовка к обновлению&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#обновление"&gt;&lt;span class="section-num"&gt;4.1.3&lt;/span&gt; Обновление&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#после-обновления"&gt;&lt;span class="section-num"&gt;4.1.4&lt;/span&gt; После обновления&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+&lt;/details&gt;
+&lt;h2 id="общая-информация"&gt;&lt;span class="section-num"&gt;1&lt;/span&gt; Общая информация&lt;/h2&gt;
+&lt;h3 id="проект-elevate"&gt;&lt;span class="section-num"&gt;1.1&lt;/span&gt; Проект ELevate&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Сайт:
+&lt;/li&gt;
+&lt;li&gt;Документация:
+&lt;/li&gt;
+&lt;li&gt;Поддерживает следующие пути обновления и миграции:
+&lt;ul&gt;
+&lt;li&gt;обновление с CentOS 6 до CentOS 7;&lt;/li&gt;
+&lt;li&gt;обновление с CentOS 7 до AlmaLinux 8, CentOS Stream 8, Euro Linux 8, Oracle Linux 8 или Rocky Linux 8;&lt;/li&gt;
+&lt;li&gt;обновление Scientific Linux 7 до AlmaLinux 8;&lt;/li&gt;
+&lt;li&gt;обновление с 8.x до 9.x в том же дистрибутиве;&lt;/li&gt;
+&lt;li&gt;миграция на Oracle Linux 9 доступна с утилитой Oracle Leapp.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="scientific-linux-7"&gt;&lt;span class="section-num"&gt;1.1.1&lt;/span&gt; Scientific Linux 7&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Scientific Linux 7 была последняя поддерживаемая версия.&lt;/li&gt;
+&lt;li&gt;Они рекомендуют обновляться на AlmaLinux:
+&lt;ul&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="предварительные-действия"&gt;&lt;span class="section-num"&gt;1.2&lt;/span&gt; Предварительные действия&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Определите версию операционной системы:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;cat /etc/os-release
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="7-8"&gt;&lt;span class="section-num"&gt;2&lt;/span&gt; 7 → 8&lt;/h2&gt;
+&lt;h3 id="обновление-centos-7-до-rocky-8"&gt;&lt;span class="section-num"&gt;2.1&lt;/span&gt; Обновление Centos 7 до Rocky 8&lt;/h3&gt;
+&lt;h4 id="общая-информация"&gt;&lt;span class="section-num"&gt;2.1.1&lt;/span&gt; Общая информация&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Будем использовать проект Elevate.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="подготовка-к-обновлению"&gt;&lt;span class="section-num"&gt;2.1.2&lt;/span&gt; Подготовка к обновлению&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Возможно, придётся заменить репозитории:
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Удалите внешние репозитории:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo yum -y remove epel-release
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo yum -y remove rpmforge-release
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo yum -y remove elrepo-release
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Обновите систему:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo yum -y upgrade
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Перегрузите машину:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo reboot
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установите пакет &lt;em&gt;elevate-release&lt;/em&gt;:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo yum install -y http://repo.almalinux.org/elevate/elevate-release-latest-el&lt;span class="k"&gt;$(&lt;/span&gt;rpm --eval %rhel&lt;span class="k"&gt;)&lt;/span&gt;.noarch.rpm
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установите утилиты для миграции:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo yum install -y leapp-upgrade leapp-data-rocky
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ul&gt;
+&lt;li&gt;Другие варианты установки: &lt;code&gt;centos&lt;/code&gt;, &lt;code&gt;almalinux&lt;/code&gt;, &lt;code&gt;eurolinux&lt;/code&gt;, &lt;code&gt;oraclelinux&lt;/code&gt;:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo yum install -y leapp-upgrade leapp-data-almalinux
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Лучше установить SELinux в &lt;code&gt;permissive&lt;/code&gt; в файле &lt;code&gt;/etc/selinux/config&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Перегрузите компьютер.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Восстановите метки SELinux:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo restorecon -vR /
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Удалите неподдерживаемые модули ядра:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo rmmod pata_acpi
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo rmmod floppy
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Проверьте возможность обновления:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo leapp preupgrade
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Отчёт находится в файле &lt;code&gt;/var/log/leapp/leapp-report.txt&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Там же находятся и рекомендации по устранению проблем.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Тут же будет список неподписанных пакетов, которые, скорее всего, вам придётся установить заново после обновления.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Также создаётся файл &lt;code&gt;/var/log/leapp/answerfile&lt;/code&gt;, где нужно подтвердить действия.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Подтвердите удаление модуля PAM PKCS#11:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo leapp answer --section remove_pam_pkcs11_module_check.confirm&lt;span class="o"&gt;=&lt;/span&gt;True
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;После исправления запустите утилиту опять. И так до устранения основных недостатков.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="обновление"&gt;&lt;span class="section-num"&gt;2.1.3&lt;/span&gt; Обновление&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;После подготовки сделайте обновление:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo leapp upgrade
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;После скачивания необходимых пакетов будет предложено перегрузить машину.&lt;/li&gt;
+&lt;li&gt;После перезагрузки начнётся процесс обновления.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="после-обновления"&gt;&lt;span class="section-num"&gt;2.1.4&lt;/span&gt; После обновления&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Удалите старые пакеты от Centos7:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;rpm -qa &lt;span class="p"&gt;|&lt;/span&gt; grep -E &lt;span class="s1"&gt;&amp;#39;el7[.-]&amp;#39;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; xargs rpm -e
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;rpm -qa &lt;span class="p"&gt;|&lt;/span&gt; grep -E &lt;span class="s1"&gt;&amp;#39;sl7[.-]&amp;#39;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; xargs rpm -e
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Выполните последующие действия либо обновляйте до следующей версии.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установите внешние репозитории:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install epel-release
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Обновите необновлённые пакеты:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf -y update
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установите удалённые пакеты, например:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install fail2ban
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now fail2ban.service
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Если используете LVM, обновите метаданные:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo vgck --updatemetadata &amp;lt;volume_group_name&amp;gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ul&gt;
+&lt;li&gt;Можно в виде скрипта:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="k"&gt;for&lt;/span&gt; i in &lt;span class="k"&gt;$(&lt;/span&gt;vgdisplay -A -c 2&amp;gt;/dev/null &lt;span class="p"&gt;|&lt;/span&gt; cut -f1 -d: &lt;span class="p"&gt;|&lt;/span&gt; xargs &lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt; &lt;span class="k"&gt;do&lt;/span&gt; sudo vgck --updatemetadata &lt;span class="si"&gt;${&lt;/span&gt;&lt;span class="nv"&gt;i&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt; &lt;span class="k"&gt;done&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установите SELinux в &lt;code&gt;enforcing&lt;/code&gt; в файле &lt;code&gt;/etc/selinux/config&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="8-9"&gt;&lt;span class="section-num"&gt;3&lt;/span&gt; 8 → 9&lt;/h2&gt;
+&lt;h3 id="обновление-oracle-8-до-oracle-9"&gt;&lt;span class="section-num"&gt;3.1&lt;/span&gt; Обновление Oracle 8 до Oracle 9&lt;/h3&gt;
+&lt;h4 id="общая-информация"&gt;&lt;span class="section-num"&gt;3.1.1&lt;/span&gt; Общая информация&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Материалы:
+&lt;ul&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="подготовка-к-обновлению"&gt;&lt;span class="section-num"&gt;3.1.2&lt;/span&gt; Подготовка к обновлению&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Обновите систему:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf update
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Установите утилиту &lt;em&gt;Leapp&lt;/em&gt;:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf install leapp-upgrade --enablerepo&lt;span class="o"&gt;=&lt;/span&gt;ol8_appstream,ol8_baseos_latest
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Лучше установить SELinux в &lt;code&gt;permissive&lt;/code&gt; в файле &lt;code&gt;/etc/selinux/config&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Перегрузите компьютер.&lt;/li&gt;
+&lt;li&gt;Восстановите метки SELinux:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo restorecon -vR /
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Удалите внешние репозитории:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf remove epel-release
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Проверьте возможность обновления:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo leapp preupgrade --oraclelinux
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Отчёт находится в файле &lt;code&gt;/var/log/leapp/leapp-report.txt&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Там же находятся и рекомендации по устранению проблем.&lt;/li&gt;
+&lt;li&gt;Тут же будет список неподписанных пакетов, которые, скорее всего, вам придётся установить заново после обновления.&lt;/li&gt;
+&lt;li&gt;Также создаётся файл &lt;code&gt;/var/log/leapp/answerfile&lt;/code&gt;, где нужно подтвердить действия.&lt;/li&gt;
+&lt;li&gt;После исправления запустите утилиту опять. И так до устранения основных недостатков.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="обновление"&gt;&lt;span class="section-num"&gt;3.1.3&lt;/span&gt; Обновление&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;После подготовки сделайте обновление:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo leapp upgrade --oraclelinux
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;После скачивания необходимых пакетов будет предложено перегрузить машину.&lt;/li&gt;
+&lt;li&gt;После перезагрузки начнётся процесс обновления.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="после-обновления"&gt;&lt;span class="section-num"&gt;3.1.4&lt;/span&gt; После обновления&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Установите внешние репозитории:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install epel-release
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Обновите необновлённые пакеты:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf -y update
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установите удалённые пакеты, например:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install fail2ban
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now fail2ban.service
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ul&gt;
+&lt;li&gt;Установите SELinux в &lt;code&gt;enforcing&lt;/code&gt; в файле &lt;code&gt;/etc/selinux/config&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Установите ядро Unbreakable Enterprise Kernel:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf -y install kernel-uek kernel-uek-modules kernel-uek-modules-extra
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="обновление-rocky-8-до-rocky-9"&gt;&lt;span class="section-num"&gt;3.2&lt;/span&gt; Обновление Rocky 8 до Rocky 9&lt;/h3&gt;
+&lt;h4 id="общая-информация"&gt;&lt;span class="section-num"&gt;3.2.1&lt;/span&gt; Общая информация&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Будем использовать проект Elevate.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="подготовка-к-обновлению"&gt;&lt;span class="section-num"&gt;3.2.2&lt;/span&gt; Подготовка к обновлению&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Возможно, придётся заменить репозитории:
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Обновите систему:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y upgrade
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Перегрузите машину:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo reboot
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установите пакет &lt;em&gt;elevate-release&lt;/em&gt;:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf install -y http://repo.almalinux.org/elevate/elevate-release-latest-el&lt;span class="k"&gt;$(&lt;/span&gt;rpm --eval %rhel&lt;span class="k"&gt;)&lt;/span&gt;.noarch.rpm
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Отменить исключение пакетов, выполненное при предыдущем обновлении:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf config-manager --save --setopt &lt;span class="nv"&gt;exclude&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="s1"&gt;&amp;#39;&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установите утилиты для миграции:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf install -y leapp-upgrade leapp-data-rocky
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ul&gt;
+&lt;li&gt;Другие варианты установки: &lt;code&gt;centos&lt;/code&gt;, &lt;code&gt;almalinux&lt;/code&gt;:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo yum install -y leapp-upgrade leapp-data-almalinux
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Лучше установить SELinux в &lt;code&gt;permissive&lt;/code&gt; в файле &lt;code&gt;/etc/selinux/config&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Перегрузите компьютер.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Восстановите метки SELinux:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo restorecon -vR /
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Удалите внешние репозитории:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf remove epel-release
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Проверьте возможность обновления:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo leapp preupgrade
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Отчёт находится в файле &lt;code&gt;/var/log/leapp/leapp-report.txt&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Там же находятся и рекомендации по устранению проблем.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Тут же будет список неподписанных пакетов, которые, скорее всего, вам придётся установить заново после обновления.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Также создаётся файл &lt;code&gt;/var/log/leapp/answerfile&lt;/code&gt;, где нужно подтвердить действия.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Общие исправления для Rocky Linux 8.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Изменение конфигурации firewalld:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo sed -i &lt;span class="s2"&gt;&amp;#34;s/^AllowZoneDrifting=.*/AllowZoneDrifting=no/&amp;#34;&lt;/span&gt; /etc/firewalld/firewalld.conf
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Удаление файла конфигурации сети для неподдерживаемого типа сетевого устройства:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;rm /etc/sysconfig/network-scripts/ifcfg-&lt;span class="o"&gt;[&lt;/span&gt;device_name&lt;span class="o"&gt;]&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Обход требования проверки устройства VDO в файле ответов:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo leapp answer --section check_vdo.no_vdo_devices&lt;span class="o"&gt;=&lt;/span&gt;True
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Удалите неподдерживаемые модули ядра:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo rmmod ip_set
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;После исправления запустите утилиту опять. И так до устранения основных недостатков.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="обновление"&gt;&lt;span class="section-num"&gt;3.2.3&lt;/span&gt; Обновление&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Обычно пакеты &lt;code&gt;make-devel&lt;/code&gt; и &lt;code&gt;rocky-logos&lt;/code&gt; приводят к сбою обновления. Удалите их:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf -y remove make-devel
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf -y remove rocky-logos
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;После подготовки сделайте обновление:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo leapp upgrade
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;После скачивания необходимых пакетов будет предложено перегрузить машину.&lt;/li&gt;
+&lt;li&gt;После перезагрузки начнётся процесс обновления.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="после-обновления"&gt;&lt;span class="section-num"&gt;3.2.4&lt;/span&gt; После обновления&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Удалите старые пакеты от Rocky Linux 8:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo rpm -qa &lt;span class="p"&gt;|&lt;/span&gt; grep -E &lt;span class="s1"&gt;&amp;#39;el8[.-]&amp;#39;&lt;/span&gt; &lt;span class="p"&gt;|&lt;/span&gt; xargs rpm -e
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Выполните последующие действия либо обновляйте до следующей версии.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установите внешние репозитории:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf config-manager --set-enabled crb
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y install epel-release
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo /usr/bin/crb &lt;span class="nb"&gt;enable&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Обновите необновлённые пакеты:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y update
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установите удалённые пакеты, например:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y install fail2ban
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now fail2ban.service
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Если используете LVM, обновите метаданные:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo vgck --updatemetadata &amp;lt;volume_group_name&amp;gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ul&gt;
+&lt;li&gt;Можно в виде скрипта:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="k"&gt;for&lt;/span&gt; i in &lt;span class="k"&gt;$(&lt;/span&gt;vgdisplay -A -c 2&amp;gt;/dev/null &lt;span class="p"&gt;|&lt;/span&gt; cut -f1 -d: &lt;span class="p"&gt;|&lt;/span&gt; xargs &lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt; &lt;span class="k"&gt;do&lt;/span&gt; sudo vgck --updatemetadata &lt;span class="si"&gt;${&lt;/span&gt;&lt;span class="nv"&gt;i&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt; &lt;span class="k"&gt;done&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установите SELinux в &lt;code&gt;enforcing&lt;/code&gt; в файле &lt;code&gt;/etc/selinux/config&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="9-10"&gt;&lt;span class="section-num"&gt;4&lt;/span&gt; 9 → 10&lt;/h2&gt;
+&lt;h3 id="обновление-alma-9-до-alma-10"&gt;&lt;span class="section-num"&gt;4.1&lt;/span&gt; Обновление Alma 9 до Alma 10&lt;/h3&gt;
+&lt;h4 id="общая-информация"&gt;&lt;span class="section-num"&gt;4.1.1&lt;/span&gt; Общая информация&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Будем использовать проект Elevate.&lt;/li&gt;
+&lt;li&gt;Возможно, придётся мигрировать на Alma Linux (
+).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="подготовка-к-обновлению"&gt;&lt;span class="section-num"&gt;4.1.2&lt;/span&gt; Подготовка к обновлению&lt;/h4&gt;
+&lt;!--list-separator--&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Проверка готовности&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Обновите систему:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y upgrade
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Перегрузите машину:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo reboot
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Проверка архитектуры процессора (CPU).
+&lt;ul&gt;
+&lt;li&gt;AlmaLinux 10 требует поддержки архитектуры &lt;code&gt;x86_64-v3&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Выполните команду, чтобы убедиться, что ваш процессор совместим.
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;/usr/lib64/ld-linux-x86-64.so.2 --help &lt;span class="p"&gt;|&lt;/span&gt; grep x86-64-v3
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Если в выводе есть &lt;code&gt;x86-64-v3 (supported, searched)&lt;/code&gt;, то система готова к обновлению.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Убедитесь, что на корневом разделе (&lt;code&gt;/&lt;/code&gt;) есть не менее 5 ГБ свободного места для загрузки и распаковки новых пакетов.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;!--list-separator--&gt;
+&lt;ol start="2"&gt;
+&lt;li&gt;
+&lt;p&gt;Установка инструментов&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Установите пакет &lt;em&gt;elevate-release&lt;/em&gt;:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf install -y http://repo.almalinux.org/elevate/elevate-release-latest-el&lt;span class="k"&gt;$(&lt;/span&gt;rpm --eval %rhel&lt;span class="k"&gt;)&lt;/span&gt;.noarch.rpm
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Отменить исключение пакетов, выполненное при предыдущем обновлении:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf config-manager --save --setopt &lt;span class="nv"&gt;exclude&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="s1"&gt;&amp;#39;&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Установите утилиты для миграции:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf install -y leapp-upgrade leapp-data-almalinux
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Лучше установить SELinux в &lt;code&gt;permissive&lt;/code&gt; в файле &lt;code&gt;/etc/selinux/config&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Перегрузите компьютер.&lt;/li&gt;
+&lt;li&gt;Восстановите метки SELinux:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo restorecon -vR /
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Удалите внешние репозитории:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y remove epel-release
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;!--list-separator--&gt;
+&lt;ol start="3"&gt;
+&lt;li&gt;
+&lt;p&gt;Проверка готовности (Preupgrade)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Проверьте возможность обновления:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo leapp preupgrade
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Отчёт находится в файле &lt;code&gt;/var/log/leapp/leapp-report.txt&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Там же находятся и рекомендации по устранению проблем.&lt;/li&gt;
+&lt;li&gt;Тут же будет список неподписанных пакетов, которые, скорее всего, вам придётся установить заново после обновления.&lt;/li&gt;
+&lt;li&gt;Также создаётся файл &lt;code&gt;/var/log/leapp/answerfile&lt;/code&gt;, где нужно подтвердить действия.
+&lt;ul&gt;
+&lt;li&gt;Ответить на них можно командой
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo leapp answer --section &amp;lt;имя_секции&amp;gt;.confirm&lt;span class="o"&gt;=&lt;/span&gt;True
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Нужно вносить исправления до тех пор, пока повторный запуск &lt;code&gt;sudo leapp preupgrade&lt;/code&gt; не покажет &lt;code&gt;0 Inhibitors&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;!--list-separator--&gt;
+&lt;ol start="4"&gt;
+&lt;li&gt;
+&lt;p&gt;Наиболее частые проблемы (ингибиторы)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Устаревшая сетевая конфигурация (Legacy network configuration).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Leapp сообщит, что обнаружены файлы в &lt;code&gt;/etc/sysconfig/network-scripts/&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Нужно мигрировать конфигурацию в формат, поддерживаемый NetworkManager.
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo nmcli con migrate
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Сами скрипты нужно удалить.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Модуль ядра &lt;code&gt;qla4xxx&lt;/code&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Может вызывать конфликт.&lt;/li&gt;
+&lt;li&gt;Нужно выгрузить модуль.
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo rmmod qla4xxx
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Репозиторий Ceph&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Файл конфигурации этого репозитория может мешать обновлению.&lt;/li&gt;
+&lt;li&gt;Нужно удалить его.
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-sh" data-lang="sh"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo rm /etc/yum.repos.d/ceph.repo
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h4 id="обновление"&gt;&lt;span class="section-num"&gt;4.1.3&lt;/span&gt; Обновление&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Обычно пакеты &lt;code&gt;make-devel&lt;/code&gt; и &lt;code&gt;rocky-logos&lt;/code&gt; приводят к сбою обновления. Удалите их:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf -y remove make-devel
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf -y remove rocky-logos
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;После подготовки сделайте обновление:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo leapp upgrade
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;После скачивания необходимых пакетов будет предложено перегрузить машину.&lt;/li&gt;
+&lt;li&gt;Выполните перезагрузку:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo reboot
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;После перезагрузки в меню GRUB автоматически будет выбран пункт &lt;code&gt;ELevate-Upgrade-Initramfs&lt;/code&gt; (или аналогичный).&lt;/li&gt;
+&lt;li&gt;Не вмешивайтесь в процесс.
+Начнется финальная фаза обновления, в ходе которой будут заменены все пакеты.&lt;/li&gt;
+&lt;li&gt;Этот этап может занять от 10 до 30 минут и более, в зависимости от производительности сервера.&lt;/li&gt;
+&lt;li&gt;На экране будет отображаться прогресс.&lt;/li&gt;
+&lt;li&gt;По окончании этого процесса сервер снова перезагрузится автоматически и загрузится уже с ядром AlmaLinux 10.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="после-обновления"&gt;&lt;span class="section-num"&gt;4.1.4&lt;/span&gt; После обновления&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Проверьте версию ОС после входа в систему:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;cat /etc/almalinux-release
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Ожидаемый вывод: AlmaLinux 10.X&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;uname -r
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Должно отображаться ядро версии 5.14.0 или новее&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Удалите оставшиеся пакеты от AlmaLinux 9.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Посмотреть список пакетов с меткой el9&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;rpm -qa &lt;span class="p"&gt;|&lt;/span&gt; grep el9
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="c1"&gt;# Удалить их все одной командой (будьте внимательны!)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf remove &lt;span class="k"&gt;$(&lt;/span&gt;rpm -qa &lt;span class="p"&gt;|&lt;/span&gt; grep el9&lt;span class="k"&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Верните SELinux в &lt;code&gt;enforcing mode&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Отредактируйте файл конфигурации:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo vi /etc/sysconfig/selinux
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установите параметр &lt;code&gt;SELINUX=enforcing&lt;/code&gt;, затем перезагрузите сервер для применения настроек.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo reboot
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установите внешние репозитории:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf config-manager --set-enabled crb
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y install epel-release
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo /usr/bin/crb &lt;span class="nb"&gt;enable&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y install almalinux-release-devel
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Обновите необновлённые пакеты:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y update
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установите удалённые пакеты, например:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y install fail2ban
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now fail2ban.service
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Если используете LVM, обновите метаданные:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo vgck --updatemetadata &amp;lt;volume_group_name&amp;gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ul&gt;
+&lt;li&gt;Можно в виде скрипта:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="k"&gt;for&lt;/span&gt; i in &lt;span class="k"&gt;$(&lt;/span&gt;vgdisplay -A -c 2&amp;gt;/dev/null &lt;span class="p"&gt;|&lt;/span&gt; cut -f1 -d: &lt;span class="p"&gt;|&lt;/span&gt; xargs &lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt; &lt;span class="k"&gt;do&lt;/span&gt; sudo vgck --updatemetadata &lt;span class="si"&gt;${&lt;/span&gt;&lt;span class="nv"&gt;i&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt; &lt;span class="k"&gt;done&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Использование vagrant. Установка Rocky Linux</title><link>http://localhost:1313/ru/blog/2023/08/20/using-vagrant-install-rocky-linux/</link><pubDate>Sun, 20 Aug 2023 19:00:00 +0300</pubDate><guid>http://localhost:1313/ru/blog/2023/08/20/using-vagrant-install-rocky-linux/</guid><description>&lt;p&gt;Установка Rocky Linux из репозитория образов Vagrant.&lt;/p&gt;
+&lt;details class="print:hidden xl:hidden" &gt;
+&lt;summary&gt;Содержание&lt;/summary&gt;
+&lt;div class="text-sm"&gt;
+&lt;nav id="TableOfContents"&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#общая-информация"&gt;&lt;span class="section-num"&gt;1&lt;/span&gt; Общая информация&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#установка-для-virtualbox"&gt;&lt;span class="section-num"&gt;2&lt;/span&gt; Установка для Virtualbox&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#скачивание-файла"&gt;&lt;span class="section-num"&gt;2.1&lt;/span&gt; Скачивание файла&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#установка-дополнения-для-vagrant"&gt;&lt;span class="section-num"&gt;2.2&lt;/span&gt; Установка дополнения для Vagrant&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#vagrantfile"&gt;&lt;span class="section-num"&gt;2.3&lt;/span&gt; Vagrantfile&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#подключение-образа"&gt;&lt;span class="section-num"&gt;2.4&lt;/span&gt; Подключение образа&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#образ-virtualbox"&gt;&lt;span class="section-num"&gt;2.5&lt;/span&gt; Образ Virtualbox&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#подключитесь-к-системе"&gt;&lt;span class="section-num"&gt;2.6&lt;/span&gt; Подключитесь к системе&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#обновление-системы"&gt;&lt;span class="section-num"&gt;2.7&lt;/span&gt; Обновление системы&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#перезагрузка-виртуальной-машины"&gt;&lt;span class="section-num"&gt;2.8&lt;/span&gt; Перезагрузка виртуальной машины&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#выключение-виртуальной-машины"&gt;&lt;span class="section-num"&gt;2.9&lt;/span&gt; Выключение виртуальной машины&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#видео"&gt;&lt;span class="section-num"&gt;2.10&lt;/span&gt; Видео&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+&lt;/details&gt;
+&lt;h2 id="общая-информация"&gt;&lt;span class="section-num"&gt;1&lt;/span&gt; Общая информация&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Будем использовать официальные образы RockyLinux:
+&lt;/li&gt;
+&lt;li&gt;Для определённости выберем следующую версию:
+&lt;/li&gt;
+&lt;li&gt;Название образа: &lt;code&gt;rockylinux/9&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="установка-для-virtualbox"&gt;&lt;span class="section-num"&gt;2&lt;/span&gt; Установка для Virtualbox&lt;/h2&gt;
+&lt;h3 id="скачивание-файла"&gt;&lt;span class="section-num"&gt;2.1&lt;/span&gt; Скачивание файла&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Поскольку в России блокируется автоматическая скачка файла, то необходимо скачать его вручную (скачивается, поскольку этот ссылка на сайт Rocky Linux):
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;wget https://app.vagrantup.com/rockylinux/boxes/9/versions/3.0.0/providers/virtualbox.box
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Можно скачать и со страницы
+непосредственно.&lt;/li&gt;
+&lt;li&gt;Можно скачать с сайта Rocky Linux:
+.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="установка-дополнения-для-vagrant"&gt;&lt;span class="section-num"&gt;2.2&lt;/span&gt; Установка дополнения для Vagrant&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Дополнение автоматически устанавливает гостевые дополнения VirtualBox хоста в гостевой системе.&lt;/li&gt;
+&lt;li&gt;Установим дополнение, явно указав зеркало для загрузки:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;vagrant plugin install --plugin-clean-sources --plugin-source https://rubygems.org vagrant-vbguest
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="vagrantfile"&gt;&lt;span class="section-num"&gt;2.3&lt;/span&gt; Vagrantfile&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Создадим заготовку файла Vagrantfile:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;vagrant init rockylinux/9 --box-version 3.0.0
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="подключение-образа"&gt;&lt;span class="section-num"&gt;2.4&lt;/span&gt; Подключение образа&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Подключим скачанный файл образа:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;vagrant box add rockylinux/9 virtualbox.box
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="образ-virtualbox"&gt;&lt;span class="section-num"&gt;2.5&lt;/span&gt; Образ Virtualbox&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Создадим образ Virtualbox и запустим его:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;vagrant up
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="подключитесь-к-системе"&gt;&lt;span class="section-num"&gt;2.6&lt;/span&gt; Подключитесь к системе&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Войдём в консоль системы по ssh:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;vagrant ssh
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="обновление-системы"&gt;&lt;span class="section-num"&gt;2.7&lt;/span&gt; Обновление системы&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Перейдём под учётную запись &lt;code&gt;root&lt;/code&gt;:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;su -
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Пароль учётной записи &lt;code&gt;root&lt;/code&gt;: &lt;code&gt;vagrant&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Обновим установленную систему:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf update
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Установим дополнительное программное обеспечение:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install tmux
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="перезагрузка-виртуальной-машины"&gt;&lt;span class="section-num"&gt;2.8&lt;/span&gt; Перезагрузка виртуальной машины&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Выйдем из оболочки машины:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;logout&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;logout&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Перезагрузим виртуальную машину:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;vagrant reload
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="выключение-виртуальной-машины"&gt;&lt;span class="section-num"&gt;2.9&lt;/span&gt; Выключение виртуальной машины&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;После работы выключите виртуальную машину:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;vagrant halt
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="видео"&gt;&lt;span class="section-num"&gt;2.10&lt;/span&gt; Видео&lt;/h3&gt;
+&lt;link rel="stylesheet" href="http://localhost:1313/css/flick/jquery-ui.min.2145606a4147a5c2562a0afa9e996323dcbd14469acf347b81292370e967b906.css" integrity="sha256-IUVgakFHpcJWKgr6npljI9y9FEaazzR7gSkjcOlnuQY="&gt;
+&lt;script type = "text/javascript" src = "https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"&gt;
+&lt;/script&gt;
+&lt;script type = "text/javascript" src = "https://ajax.googleapis.com/ajax/libs/jqueryui/1.14.1/jquery-ui.min.js"&gt;
+&lt;/script&gt;
+&lt;script&gt;
+$(function() {
+$( "#tabs, #tabs1, #tabs2, #tabs3, #tabs4, #tabs5, #tabs6, #tabs7, #tabs8" ).tabs();
+});
+&lt;/script&gt;
+&lt;div id = "tabs"&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href = "#tab-1"&gt;
+&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href = "#tab-2"&gt;
+&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href = "#tab-3"&gt;
+&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div id ="tab-0"&gt;
+&lt;div class="embed video-player"&gt;
+&lt;iframe class="rutube-player" type="text/html"
+width="647" height="364"
+src="https://rutube.ru/play/embed/7ef1a4fdb0db4b4fd2edcad6bbf46f65"
+webkitAllowFullScreen mozallowfullscreen allowFullScreen
+allow="clipboard-write" frameborder="0"&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id ="tab-1"&gt;
+&lt;div class="embed video-player"&gt;
+&lt;iframe class="vkvideo-player" type="text/html"
+src="https://vkvideo.ru/video_ext.php?oid=606414976&amp;id=456239563&amp;hd=2"
+width="647" height="364" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock;" frameborder="0" allowfullscreen&gt;
+&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id ="tab-2"&gt;
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/vTkYacxvhoc?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id ="tab-3"&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+tabe widget</description></item><item><title>Автообновление систем на базе деривативов RedHat</title><link>http://localhost:1313/ru/blog/2022/09/25/redhat-based-systems-auto-update/</link><pubDate>Sun, 25 Sep 2022 09:42:00 +0300</pubDate><guid>http://localhost:1313/ru/blog/2022/09/25/redhat-based-systems-auto-update/</guid><description>&lt;p&gt;Простое автоматическое обновление на уровне хоста.&lt;/p&gt;
+&lt;details class="print:hidden xl:hidden" &gt;
+&lt;summary&gt;Содержание&lt;/summary&gt;
+&lt;div class="text-sm"&gt;
+&lt;nav id="TableOfContents"&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#прагматика"&gt;&lt;span class="section-num"&gt;1&lt;/span&gt; Прагматика&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#общая-информация"&gt;&lt;span class="section-num"&gt;2&lt;/span&gt; Общая информация&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#установка-программного-обеспечения"&gt;&lt;span class="section-num"&gt;3&lt;/span&gt; Установка программного обеспечения&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#использование-программного-обеспечения"&gt;&lt;span class="section-num"&gt;4&lt;/span&gt; Использование программного обеспечения&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+&lt;/details&gt;
+&lt;h2 id="прагматика"&gt;&lt;span class="section-num"&gt;1&lt;/span&gt; Прагматика&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Основное преимущество автоматизации обновлений заключается в том, что машины, скорее всего, будут обновляться быстрее, чаще и более равномерно, чем если бы обновления выполнялись вручную.&lt;/li&gt;
+&lt;li&gt;Хотя необходимо быть осторожным с любым решением для автоматического обновления, его стоит рассмотреть, по крайней мере, для некоторых ситуаций.&lt;/li&gt;
+&lt;li&gt;Если машина является критическим сервером, для которого нельзя допускать незапланированного простоя службы на машине, то автоматические обновления использовать не следует. В противном случае можно использовать их.&lt;/li&gt;
+&lt;li&gt;Причины использования автоматических обновлений.
+&lt;ul&gt;
+&lt;li&gt;Вы вряд ли будете применять обновления вручную по каким-либо причинам.&lt;/li&gt;
+&lt;li&gt;Машина не критична, допустимы случайные незапланированные простои.&lt;/li&gt;
+&lt;li&gt;Вы можете жить без удаленного доступа к машине, пока не сможете добраться до ее физического местоположения для решения проблем.&lt;/li&gt;
+&lt;li&gt;У вас нет незаменимых данных на машине или надлежащих резервных копий таких данных.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="общая-информация"&gt;&lt;span class="section-num"&gt;2&lt;/span&gt; Общая информация&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Документация:
+&lt;/li&gt;
+&lt;li&gt;Используются таймеры:
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;dnf-automatic.timer&lt;/code&gt; : общий таймер, операции настраиваются в файле конфигурации;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;dnf-automatic-notifyonly.timer&lt;/code&gt; : уведомление о наличии обновлений;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;dnf-automatic-download.timer&lt;/code&gt; : загрузка обновлений;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;dnf-automatic-install.timer&lt;/code&gt; : установка обновлений.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Этим таймерам соответствуют сервисы.&lt;/li&gt;
+&lt;li&gt;Конфигурационный файл: &lt;code&gt;/etc/dnf/automatic.conf&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="установка-программного-обеспечения"&gt;&lt;span class="section-num"&gt;3&lt;/span&gt; Установка программного обеспечения&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Установим пакет:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install dnf-automatic
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="использование-программного-обеспечения"&gt;&lt;span class="section-num"&gt;4&lt;/span&gt; Использование программного обеспечения&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Зададим необходимую конфигурацию в файле &lt;code&gt;/etc/dnf/automatic.conf&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Например, для автоматической установки обновлений зададим:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-gdscript3" data-lang="gdscript3"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="n"&gt;download_updates&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;yes&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="n"&gt;apply_updates&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;yes&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Запустим общий таймер:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now dnf-automatic.timer
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Проверить работу таймера можно так:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl list-timers *dnf-* --all
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Rocky Linux. Установка сервера</title><link>http://localhost:1313/ru/blog/2022/08/12/rockylinux-server-installation/</link><pubDate>Fri, 12 Aug 2022 13:57:00 +0300</pubDate><guid>http://localhost:1313/ru/blog/2022/08/12/rockylinux-server-installation/</guid><description>&lt;p&gt;Установка базисного сервера на Rocky Linux.&lt;/p&gt;
+&lt;details class="print:hidden xl:hidden" &gt;
+&lt;summary&gt;Содержание&lt;/summary&gt;
+&lt;div class="text-sm"&gt;
+&lt;nav id="TableOfContents"&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#общая-информация"&gt;&lt;span class="section-num"&gt;1&lt;/span&gt; Общая информация&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#rocky-linux"&gt;&lt;span class="section-num"&gt;1.1&lt;/span&gt; Rocky Linux&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#alma-linux"&gt;&lt;span class="section-num"&gt;1.2&lt;/span&gt; Alma Linux&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#дополнительные-стандартные-репозитории"&gt;&lt;span class="section-num"&gt;1.3&lt;/span&gt; Дополнительные стандартные репозитории&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#репозитории-сообщества"&gt;&lt;span class="section-num"&gt;1.4&lt;/span&gt; Репозитории сообщества&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#установка-образа"&gt;&lt;span class="section-num"&gt;2&lt;/span&gt; Установка образа&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#после-установки"&gt;&lt;span class="section-num"&gt;3&lt;/span&gt; После установки&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#обновления"&gt;&lt;span class="section-num"&gt;3.1&lt;/span&gt; Обновления&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#установка-локализации"&gt;&lt;span class="section-num"&gt;3.2&lt;/span&gt; Установка локализации&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#дополнительные-репозитории"&gt;&lt;span class="section-num"&gt;3.3&lt;/span&gt; Дополнительные репозитории&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#установка-часового-пояса"&gt;&lt;span class="section-num"&gt;3.4&lt;/span&gt; Установка часового пояса&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#синхронизация-времени"&gt;&lt;span class="section-num"&gt;3.5&lt;/span&gt; Синхронизация времени&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#разрешение-имён"&gt;&lt;span class="section-num"&gt;3.6&lt;/span&gt; Разрешение имён&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#systemd-resolved"&gt;&lt;span class="section-num"&gt;3.6.1&lt;/span&gt; systemd-resolved&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#повышение-комфорта-работы"&gt;&lt;span class="section-num"&gt;3.7&lt;/span&gt; Повышение комфорта работы&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#отключение-графического-интерфейса"&gt;&lt;span class="section-num"&gt;3.8&lt;/span&gt; Отключение графического интерфейса&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#безопасность"&gt;&lt;span class="section-num"&gt;3.9&lt;/span&gt; Безопасность&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#fail2ban"&gt;&lt;span class="section-num"&gt;3.9.1&lt;/span&gt; Fail2ban&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#администрирование"&gt;&lt;span class="section-num"&gt;3.10&lt;/span&gt; Администрирование&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#автоматическое-обновление"&gt;&lt;span class="section-num"&gt;3.10.1&lt;/span&gt; Автоматическое обновление&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#установка-дополнительного-программного-обеспечения"&gt;&lt;span class="section-num"&gt;4&lt;/span&gt; Установка дополнительного программного обеспечения&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#утилиты"&gt;&lt;span class="section-num"&gt;4.1&lt;/span&gt; Утилиты&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#rsync"&gt;&lt;span class="section-num"&gt;4.1.1&lt;/span&gt; rsync&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#безопасность"&gt;&lt;span class="section-num"&gt;4.2&lt;/span&gt; Безопасность&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#работа-с-let-s-encrypt"&gt;&lt;span class="section-num"&gt;4.2.1&lt;/span&gt; Работа с Let’s Encrypt&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#синхронизация-времени"&gt;&lt;span class="section-num"&gt;4.3&lt;/span&gt; Синхронизация времени&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#systemd-timesyncd"&gt;&lt;span class="section-num"&gt;4.3.1&lt;/span&gt; systemd-timesyncd&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#сервер-сетевого-времени"&gt;&lt;span class="section-num"&gt;4.3.2&lt;/span&gt; Сервер сетевого времени&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#вариации-на-тему-стека-lamp--linux-apache-mysql-php"&gt;&lt;span class="section-num"&gt;4.4&lt;/span&gt; Вариации на тему стека LAMP (Linux, Apache, MySQL, PHP)&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#apache"&gt;&lt;span class="section-num"&gt;4.4.1&lt;/span&gt; Apache&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#php"&gt;&lt;span class="section-num"&gt;4.4.2&lt;/span&gt; PHP&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#mysql"&gt;&lt;span class="section-num"&gt;4.4.3&lt;/span&gt; Mysql&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#администрирование"&gt;&lt;span class="section-num"&gt;4.5&lt;/span&gt; Администрирование&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#резервное-копирование"&gt;&lt;span class="section-num"&gt;4.5.1&lt;/span&gt; Резервное копирование&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#файловые-системы"&gt;&lt;span class="section-num"&gt;4.6&lt;/span&gt; Файловые системы&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#glusterfs"&gt;&lt;span class="section-num"&gt;4.6.1&lt;/span&gt; GlusterFS&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#dns-сервера"&gt;&lt;span class="section-num"&gt;4.7&lt;/span&gt; DNS сервера&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#контроль-версий"&gt;&lt;span class="section-num"&gt;4.8&lt;/span&gt; Контроль версий&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#git"&gt;&lt;span class="section-num"&gt;4.8.1&lt;/span&gt; git&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#cvs"&gt;&lt;span class="section-num"&gt;4.8.2&lt;/span&gt; cvs&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#средства-разработки"&gt;&lt;span class="section-num"&gt;4.9&lt;/span&gt; Средства разработки&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#виртуализация-и-контейнеры"&gt;&lt;span class="section-num"&gt;4.10&lt;/span&gt; Виртуализация и контейнеры&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#podman"&gt;&lt;span class="section-num"&gt;4.10.1&lt;/span&gt; podman&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#docker"&gt;&lt;span class="section-num"&gt;4.10.2&lt;/span&gt; docker&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+&lt;/details&gt;
+&lt;h2 id="общая-информация"&gt;&lt;span class="section-num"&gt;1&lt;/span&gt; Общая информация&lt;/h2&gt;
+&lt;h3 id="rocky-linux"&gt;&lt;span class="section-num"&gt;1.1&lt;/span&gt; Rocky Linux&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Rocky Linux &amp;mdash; сборка RedHat Linux, пришедший на смену Centos (см.
+).&lt;/li&gt;
+&lt;li&gt;Сайт:
+.&lt;/li&gt;
+&lt;li&gt;Образы:
+&lt;ul&gt;
+&lt;li&gt;
+;&lt;/li&gt;
+&lt;li&gt;
+.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="alma-linux"&gt;&lt;span class="section-num"&gt;1.2&lt;/span&gt; Alma Linux&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Альтернативная сборка RedHat Linux (см.
+).&lt;/li&gt;
+&lt;li&gt;Сайт:
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="дополнительные-стандартные-репозитории"&gt;&lt;span class="section-num"&gt;1.3&lt;/span&gt; Дополнительные стандартные репозитории&lt;/h3&gt;
+&lt;div class="table-caption"&gt;
+&lt;span class="table-number"&gt;&amp;#1058;&amp;#1072;&amp;#1073;&amp;#1083;&amp;#1080;&amp;#1094;&amp;#1072; 1:&lt;/span&gt;
+Стандартные дополнительные репозитории
+&lt;/div&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Repository&lt;/th&gt;
+&lt;th&gt;Rocky 8&lt;/th&gt;
+&lt;th&gt;Rocky 9&lt;/th&gt;
+&lt;th&gt;Включён&lt;/th&gt;
+&lt;th&gt;Примечание&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Extras&lt;/td&gt;
+&lt;td&gt;Yes&lt;/td&gt;
+&lt;td&gt;Yes&lt;/td&gt;
+&lt;td&gt;Yes&lt;/td&gt;
+&lt;td&gt;Дополнительные функции, не нарушающие совместимость исходного кода&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Plus&lt;/td&gt;
+&lt;td&gt;Yes&lt;/td&gt;
+&lt;td&gt;Yes&lt;/td&gt;
+&lt;td&gt;No&lt;/td&gt;
+&lt;td&gt;Либо заменяет стандартный компонент, либо под одну архитектуру&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;RT (real time)&lt;/td&gt;
+&lt;td&gt;Yes&lt;/td&gt;
+&lt;td&gt;Yes&lt;/td&gt;
+&lt;td&gt;No&lt;/td&gt;
+&lt;td&gt;Пакеты для&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;NFV&lt;/td&gt;
+&lt;td&gt;Yes&lt;/td&gt;
+&lt;td&gt;TBD&lt;/td&gt;
+&lt;td&gt;No&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;SAP / SAP HANA&lt;/td&gt;
+&lt;td&gt;No&lt;/td&gt;
+&lt;td&gt;TBD&lt;/td&gt;
+&lt;td&gt;No&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Devel / devel&lt;/td&gt;
+&lt;td&gt;Yes&lt;/td&gt;
+&lt;td&gt;Yes&lt;/td&gt;
+&lt;td&gt;No&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3 id="репозитории-сообщества"&gt;&lt;span class="section-num"&gt;1.4&lt;/span&gt; Репозитории сообщества&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Дополнительные пакеты для Enterprise Linux (EPEL):
+&lt;ul&gt;
+&lt;li&gt;документация:
+;&lt;/li&gt;
+&lt;li&gt;наиболее часто используемй репозиторий;&lt;/li&gt;
+&lt;li&gt;сборки пакетов Fedora для каждого поддерживаемого корпоративного Linux;&lt;/li&gt;
+&lt;li&gt;пакеты не заменяют базовые;&lt;/li&gt;
+&lt;li&gt;установка:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf config-manager --set-enabled crb
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install epel-release
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Репозиторий Community Enterprise Linux (ELRepo):
+&lt;ul&gt;
+&lt;li&gt;фокусируется на более новых ядрах и пакетах драйверов kmod для улучшения поддержки оборудования;&lt;/li&gt;
+&lt;li&gt;репозитории ядра должны быть включены для его использования;&lt;/li&gt;
+&lt;li&gt;установка:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install elrepo-release
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;RPM Fusion:
+&lt;ul&gt;
+&lt;li&gt;программное обеспечение, которое Fedora Project или Red Hat не хотят поставлять в Enterprise Linux и Fedora;&lt;/li&gt;
+&lt;li&gt;базовые пакеты не заменяются;&lt;/li&gt;
+&lt;li&gt;установка:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install rpmfusion-free-release
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Репозиторий Remi:
+&lt;ul&gt;
+&lt;li&gt;сайт:
+;&lt;/li&gt;
+&lt;li&gt;поддерживает большую коллекцию RPM, включая, среди прочего, последние версии PHP;&lt;/li&gt;
+&lt;li&gt;это коллекция репозиториев;&lt;/li&gt;
+&lt;li&gt;документация:
+;&lt;/li&gt;
+&lt;li&gt;может конфликтовать с другими сторонними репозиториями.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;GhettoForge:
+&lt;ul&gt;
+&lt;li&gt;документация:
+;&lt;/li&gt;
+&lt;li&gt;пакеты, которых нет в других сторонних репозиториях;&lt;/li&gt;
+&lt;li&gt;пакеты, перезаписывающие базу, будут в репозитории &lt;code&gt;gf-plus&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="установка-образа"&gt;&lt;span class="section-num"&gt;2&lt;/span&gt; Установка образа&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="после-установки"&gt;&lt;span class="section-num"&gt;3&lt;/span&gt; После установки&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Здесь даны общие шаги для большей части серверов.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="обновления"&gt;&lt;span class="section-num"&gt;3.1&lt;/span&gt; Обновления&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Обновить все пакеты
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y update
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="установка-локализации"&gt;&lt;span class="section-num"&gt;3.2&lt;/span&gt; Установка локализации&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Проверьте текущую локализацию:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;localectl status
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Посмотрите доступные локализации:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;localectl list-locales
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Если нет необходимой, установите её:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y install glibc-langpack-ru
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Установите нужную локализацию:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo localectl set-locale ru_RU.UTF-8
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Проверьте текущую локализацию:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;localectl status
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="дополнительные-репозитории"&gt;&lt;span class="section-num"&gt;3.3&lt;/span&gt; Дополнительные репозитории&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Установим &lt;em&gt;EPEL&lt;/em&gt;:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf config-manager --set-enabled crb
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y install epel-release
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="установка-часового-пояса"&gt;&lt;span class="section-num"&gt;3.4&lt;/span&gt; Установка часового пояса&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Просмотрите список всех часовых поясов:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo timedatectl list-timezones
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Установите часовой пояс (например, UTC):
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo timedatectl set-timezone Etc/UTC
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="синхронизация-времени"&gt;&lt;span class="section-num"&gt;3.5&lt;/span&gt; Синхронизация времени&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Запустите демон:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now chronyd
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Проверьте работу демона &lt;code&gt;chronyd&lt;/code&gt;:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo chronyc -a tracking
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Включите сетевую синхронизацию времени:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo timedatectl set-ntp &lt;span class="nb"&gt;true&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Проверьте, работает ли он:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo timedatectl status
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="разрешение-имён"&gt;&lt;span class="section-num"&gt;3.6&lt;/span&gt; Разрешение имён&lt;/h3&gt;
+&lt;h4 id="systemd-resolved"&gt;&lt;span class="section-num"&gt;3.6.1&lt;/span&gt; systemd-resolved&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Можно установить кеширующий локальный name-server &lt;code&gt;systemd-resolved&lt;/code&gt;:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf -y install systemd-resolved
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Файл настройки: &lt;code&gt;/etc/systemd/resolved.conf&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Можно в нём ничего не менять.&lt;/li&gt;
+&lt;li&gt;Запустим службу:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now systemd-resolved.service
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Установите резольвер:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ln -snf /run/systemd/resolve/stub-resolv.conf /etc/resolv.conf
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Проверить работу можно командой:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;resolvectl
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="повышение-комфорта-работы"&gt;&lt;span class="section-num"&gt;3.7&lt;/span&gt; Повышение комфорта работы&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Программы для удобства работы в консоли:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y install tmux mc kitty-terminfo
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Программы мониторинга:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y install htop lsof btop
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Утилита для ssh:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y install mosh
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Удобство работы с bash:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y install bash-completion bash-color-prompt
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Разные утилиты:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y install wget git tar zstd 7zip
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="отключение-графического-интерфейса"&gt;&lt;span class="section-num"&gt;3.8&lt;/span&gt; Отключение графического интерфейса&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Посмотрите, в каком режиме загружается сервер:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl get-default
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Если результатом является &lt;code&gt;graphical.target&lt;/code&gt;, то отключите загрузку графического интерфейса.&lt;/li&gt;
+&lt;li&gt;Переключите на загрузку в терминальном многопользовательском режиме:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl set-default multi-user.target
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="безопасность"&gt;&lt;span class="section-num"&gt;3.9&lt;/span&gt; Безопасность&lt;/h3&gt;
+&lt;h4 id="fail2ban"&gt;&lt;span class="section-num"&gt;3.9.1&lt;/span&gt; Fail2ban&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Защита от атак:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf -y install fail2ban
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Следует сконфигурировать (см.
+) и запустить:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now fail2ban.service
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Проверьте работу:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;tail -f /var/log/fail2ban.log
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="администрирование"&gt;&lt;span class="section-num"&gt;3.10&lt;/span&gt; Администрирование&lt;/h3&gt;
+&lt;h4 id="автоматическое-обновление"&gt;&lt;span class="section-num"&gt;3.10.1&lt;/span&gt; Автоматическое обновление&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;При необходимости можно использовать автоматическое обновление (см.
+).&lt;/li&gt;
+&lt;li&gt;Установка программного обеспечения:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y install dnf-automatic
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Задаёте необходимую конфигурацию в файле &lt;code&gt;/etc/dnf/automatic.conf&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Запустите таймер:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now dnf-automatic.timer
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="установка-дополнительного-программного-обеспечения"&gt;&lt;span class="section-num"&gt;4&lt;/span&gt; Установка дополнительного программного обеспечения&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Описываются дополнительные пакеты для специализированных серверов.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="утилиты"&gt;&lt;span class="section-num"&gt;4.1&lt;/span&gt; Утилиты&lt;/h3&gt;
+&lt;h4 id="rsync"&gt;&lt;span class="section-num"&gt;4.1.1&lt;/span&gt; rsync&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Установим rsync:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install rsync
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="безопасность"&gt;&lt;span class="section-num"&gt;4.2&lt;/span&gt; Безопасность&lt;/h3&gt;
+&lt;h4 id="работа-с-let-s-encrypt"&gt;&lt;span class="section-num"&gt;4.2.1&lt;/span&gt; Работа с Let&amp;rsquo;s Encrypt&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Установим certbot:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install certbot
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Установим модуль под Apache:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install python3-certbot-apache
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Если используется Nginx, установим модуль под Nginx:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;install certbot python3-certbot-nginx
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="синхронизация-времени"&gt;&lt;span class="section-num"&gt;4.3&lt;/span&gt; Синхронизация времени&lt;/h3&gt;
+&lt;h4 id="systemd-timesyncd"&gt;&lt;span class="section-num"&gt;4.3.1&lt;/span&gt; systemd-timesyncd&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Можно использовать альтернативный метод синхронизации времени из пакета systemd.&lt;/li&gt;
+&lt;li&gt;Установите демон синхронизации:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install systemd-timesyncd
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Запустите демон:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now systemd-timesyncd
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Включите сетевую синхронизацию времени:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;timedatectl set-ntp &lt;span class="nb"&gt;true&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Проверьте, работает ли он:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;timedatectl status
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Подробная информация:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;timedatectl timesync-status
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="сервер-сетевого-времени"&gt;&lt;span class="section-num"&gt;4.3.2&lt;/span&gt; Сервер сетевого времени&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;В файле &lt;code&gt;/etc/chrony.conf&lt;/code&gt; Разрешите подключение клиентов из локальной сети:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-fallback" data-lang="fallback"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;allow 192.168.0.0/16
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Запустите сервер сетевого времени:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now chronyd
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Проверьте пулы NTP:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;chronyc sources
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Проверьте состояние синхронизации NTP:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;chronyc tracking
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Чтобы принимать входящие запросы клиентов, разрешите службу NTP через брандмауэр:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;firewall-cmd --permanent --add-service&lt;span class="o"&gt;=&lt;/span&gt;ntp
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Перезапустите брандмауэр:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;firewall-cmd --reload
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="вариации-на-тему-стека-lamp--linux-apache-mysql-php"&gt;&lt;span class="section-num"&gt;4.4&lt;/span&gt; Вариации на тему стека LAMP (Linux, Apache, MySQL, PHP)&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Устанавливается, если необходимо поддерживать приложение на PHP.&lt;/li&gt;
+&lt;li&gt;Обычно используются базы данных Mysql или Postgresql.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="apache"&gt;&lt;span class="section-num"&gt;4.4.1&lt;/span&gt; Apache&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Установка Apache:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install httpd
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Установка поддержки HTTPS:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install mod_ssl
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="php"&gt;&lt;span class="section-num"&gt;4.4.2&lt;/span&gt; PHP&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Определим, какие версии php возможно установить:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf module list php
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Установим php-8.2:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf module reset php
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf module &lt;span class="nb"&gt;enable&lt;/span&gt; php:8.2
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install php
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf -y update
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="mysql"&gt;&lt;span class="section-num"&gt;4.4.3&lt;/span&gt; Mysql&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Установим &lt;em&gt;mariadb&lt;/em&gt;:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install mariadb
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install mariadb-server
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Установим модуль для php:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install php-mysqlnd
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="администрирование"&gt;&lt;span class="section-num"&gt;4.5&lt;/span&gt; Администрирование&lt;/h3&gt;
+&lt;h4 id="резервное-копирование"&gt;&lt;span class="section-num"&gt;4.5.1&lt;/span&gt; Резервное копирование&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Для резервного копирования используется &lt;em&gt;restic&lt;/em&gt;:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install restic
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="файловые-системы"&gt;&lt;span class="section-num"&gt;4.6&lt;/span&gt; Файловые системы&lt;/h3&gt;
+&lt;h4 id="glusterfs"&gt;&lt;span class="section-num"&gt;4.6.1&lt;/span&gt; GlusterFS&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Установите пакет для последнего релиза GlusterFS (см.
+):
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install centos-release-gluster
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;Установка клиента GlusterFS:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install glusterfs
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf install glusterfs-fuse
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="dns-сервера"&gt;&lt;span class="section-num"&gt;4.7&lt;/span&gt; DNS сервера&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="контроль-версий"&gt;&lt;span class="section-num"&gt;4.8&lt;/span&gt; Контроль версий&lt;/h3&gt;
+&lt;h4 id="git"&gt;&lt;span class="section-num"&gt;4.8.1&lt;/span&gt; git&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Установите &lt;code&gt;git&lt;/code&gt;:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf -y install git
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="cvs"&gt;&lt;span class="section-num"&gt;4.8.2&lt;/span&gt; cvs&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Установите &lt;code&gt;cvs&lt;/code&gt;:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf -y install cvs
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="средства-разработки"&gt;&lt;span class="section-num"&gt;4.9&lt;/span&gt; Средства разработки&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Установим группу средств разработки:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;dnf -y group install &lt;span class="s2"&gt;&amp;#34;Development Tools&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="виртуализация-и-контейнеры"&gt;&lt;span class="section-num"&gt;4.10&lt;/span&gt; Виртуализация и контейнеры&lt;/h3&gt;
+&lt;h4 id="podman"&gt;&lt;span class="section-num"&gt;4.10.1&lt;/span&gt; podman&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="docker"&gt;&lt;span class="section-num"&gt;4.10.2&lt;/span&gt; docker&lt;/h4&gt;
+&lt;!--list-separator--&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Подготовка системы&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Может быть установлен &lt;code&gt;podman&lt;/code&gt; или старые версии Docker.&lt;/li&gt;
+&lt;li&gt;Их, возможно, нужно удалить, чтобы избежать конфликтов.
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf remove docker docker-client docker-client-latest docker-common docker-latest docker-logrotate docker-engine podman runc
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;!--list-separator--&gt;
+&lt;ol start="2"&gt;
+&lt;li&gt;
+&lt;p&gt;Добавление официального репозитория Docker&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Docker не находится в стандартных репозиториях. Нужно подключить.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Для RockyLinux 8 и 9:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Для RockyLinux 10:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf config-manager --add-repo https://download.docker.com/linux/rhel/docker-ce.repo
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;!--list-separator--&gt;
+&lt;ol start="3"&gt;
+&lt;li&gt;
+&lt;p&gt;Установка Docker&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;В минимальных образах может отсутствовать пакет &lt;code&gt;kernel-modules-extra&lt;/code&gt;, из-за чего Docker не сможет запуститься.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установите его и перезагрузитесь &lt;strong&gt;до&lt;/strong&gt; запуска Docker:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf install -y kernel-modules-extra
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Установка пакетов:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo dnf install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;!--list-separator--&gt;
+&lt;ol start="4"&gt;
+&lt;li&gt;
+&lt;p&gt;Запуск и проверка&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Запустите службу Docker и добавьте её в автозагрузку:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo systemctl &lt;span class="nb"&gt;enable&lt;/span&gt; --now docker
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;!--listend--&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Проверьте статус:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;systemctl status docker
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Проверьте версию:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker --version
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker compose version
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Запустите тестовый контейнер:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo docker run hello-world
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ul&gt;
+&lt;li&gt;Если вы увидите сообщение «Hello from Docker!», значит, установка прошла успешно.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;!--list-separator--&gt;
+&lt;ol start="5"&gt;
+&lt;li&gt;
+&lt;p&gt;Настройка прав для работы без &lt;code&gt;sudo&lt;/code&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;По умолчанию для команд Docker требуется &lt;code&gt;sudo&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Чтобы не вводить его каждый раз, добавьте вашего пользователя в группу &lt;code&gt;docker&lt;/code&gt;.
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo usermod -aG docker &lt;span class="nv"&gt;$USER&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>CentOS 8. Изменение адресов репозиториев</title><link>http://localhost:1313/ru/blog/2022/02/10/centos8-changing-repository-addresses/</link><pubDate>Thu, 10 Feb 2022 14:39:00 +0300</pubDate><guid>http://localhost:1313/ru/blog/2022/02/10/centos8-changing-repository-addresses/</guid><description>&lt;p&gt;С 31 января 2022 года установка пакетов или обновление репозиториев в CentOS8 выдаёт ошибку.&lt;/p&gt;
+&lt;details class="print:hidden xl:hidden" &gt;
+&lt;summary&gt;Содержание&lt;/summary&gt;
+&lt;div class="text-sm"&gt;
+&lt;nav id="TableOfContents"&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#centos-8"&gt;&lt;span class="section-num"&gt;1&lt;/span&gt; Centos 8&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#ошибка"&gt;&lt;span class="section-num"&gt;1.1&lt;/span&gt; Ошибка&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#причины"&gt;&lt;span class="section-num"&gt;1.2&lt;/span&gt; Причины&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#устранение"&gt;&lt;span class="section-num"&gt;1.3&lt;/span&gt; Устранение&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#scientific-linux-7"&gt;&lt;span class="section-num"&gt;2&lt;/span&gt; Scientific Linux 7&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#исправление-расположения-репозиториев"&gt;&lt;span class="section-num"&gt;2.1&lt;/span&gt; Исправление расположения репозиториев&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+&lt;/details&gt;
+&lt;h2 id="centos-8"&gt;&lt;span class="section-num"&gt;1&lt;/span&gt; Centos 8&lt;/h2&gt;
+&lt;h3 id="ошибка"&gt;&lt;span class="section-num"&gt;1.1&lt;/span&gt; Ошибка&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;При работе с репозиториями в CentOS 8 появилась ошибка:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Error: Failed to download metadata &lt;span class="k"&gt;for&lt;/span&gt; repo &lt;span class="s1"&gt;&amp;#39;repo_name&amp;#39;&lt;/span&gt;: Cannot prepare internal mirrorlist: No URLs in mirrorlist
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="причины"&gt;&lt;span class="section-num"&gt;1.2&lt;/span&gt; Причины&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;31 января 2022 года удалены все пакеты для &lt;em&gt;CentOS8&lt;/em&gt; с официальных зеркал.&lt;/li&gt;
+&lt;li&gt;Вызвано прекращением поддержки &lt;em&gt;CentOS8&lt;/em&gt; (см.
+).&lt;/li&gt;
+&lt;li&gt;Теперь они перенесены на
+.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="устранение"&gt;&lt;span class="section-num"&gt;1.3&lt;/span&gt; Устранение&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Следует обновить файлы описания репозиториев в &lt;code&gt;/etc/yum.repos.d&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Следует использовать &lt;code&gt;vault.centos.org&lt;/code&gt; вместо &lt;code&gt;mirror.centos.org&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Предлагается выполнить следующие команды:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo sed -i -e &lt;span class="s2"&gt;&amp;#34;s|mirrorlist=|#mirrorlist=|g&amp;#34;&lt;/span&gt; -e &lt;span class="s2"&gt;&amp;#34;s|#baseurl=http://mirror.centos.org|baseurl=http://vault.centos.org|g&amp;#34;&lt;/span&gt; -e &lt;span class="s2"&gt;&amp;#34;s|\$contentdir|centos|g&amp;#34;&lt;/span&gt; /etc/yum.repos.d/CentOS-*
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="scientific-linux-7"&gt;&lt;span class="section-num"&gt;2&lt;/span&gt; Scientific Linux 7&lt;/h2&gt;
+&lt;h3 id="исправление-расположения-репозиториев"&gt;&lt;span class="section-num"&gt;2.1&lt;/span&gt; Исправление расположения репозиториев&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Замените записи о репозиториях:
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;sudo sed -i -e &lt;span class="s2"&gt;&amp;#34;s|scientificlinux.org/linux/scientific/\$slreleasever|scientificlinux.org/linux/scientific/obsolete/\$slreleasever|g&amp;#34;&lt;/span&gt; -e &lt;span class="s2"&gt;&amp;#34;s|scientificlinux.org/linux/scientific/7rolling|scientificlinux.org/linux/scientific/obsolete/7rolling|g&amp;#34;&lt;/span&gt; -e &lt;span class="s2"&gt;&amp;#34;s|scientificlinux.org/linux/scientific/7x|scientificlinux.org/linux/scientific/obsolete/7x|g&amp;#34;&lt;/span&gt; /etc/yum.repos.d/sl7* /etc/yum.repos.d/sl-*
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>

@@ -184,3 +184,5 @@ gopass clone git@github.com:yourteam/passwords.git
 ### <span class="section-num">8.4</span> Secret Service API {#secret-service-api}
 
 -   [gopass. Поддержка Secret Service]({{% relref "2026-12-11--gopass-secret-service" %}})
+-   [gopass. Поддержка Secret Service](/blog/2026/12/11/gopass-secret-service/)
+

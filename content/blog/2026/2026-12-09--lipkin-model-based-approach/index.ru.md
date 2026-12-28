@@ -2,7 +2,7 @@
 title: "Модельный подход А. И. Липкина"
 author: ["Dmitry S. Kulyabov"]
 date: 2026-12-09T19:13:00+03:00
-lastmod: 2026-12-09T20:55:00+03:00
+lastmod: 2026-12-09T20:54:00+03:00
 draft: false
 slug: "lipkin-model-based-approach"
 ---
